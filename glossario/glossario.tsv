@@ -1,0 +1,2219 @@
+categoria	inglese	italiano	note	fonte
+classe	Assassin	Assassin		inglese
+classe	Bard	Bardo		acheron
+classe	Brawler	Brawler		inglese
+classe	Druid	Druido		acheron
+classe	Guardian	Guardiano		acheron
+classe	Ranger	Ranger		acheron
+classe	Rogue	Fuorilegge		acheron
+classe	Seraph	Consacrato		acheron
+classe	Sorcerer	Stregone		acheron
+classe	Warlock	Warlock		inglese
+classe	Warrior	Guerriero		acheron
+classe	Witch	Witch		inglese
+classe	Wizard	Mago		acheron
+sottoclasse	Executioners Guild	Executioners Guild	Assassin	inglese
+sottoclasse	Poisoners Guild	Poisoners Guild	Assassin	inglese
+sottoclasse	Troubadour	Trovatore	Bardo	acheron
+sottoclasse	Wordsmith	Oratore	Bardo	acheron
+sottoclasse	Juggernaut	Juggernaut	Brawler	inglese
+sottoclasse	Martial Artist	Martial Artist	Brawler	inglese
+sottoclasse	Warden of the Elements	Custode degli Elementi	Druido	acheron
+sottoclasse	Warden of Renewal	Custode del Rinnovamento	Druido	acheron
+sottoclasse	Stalwart	Valoroso	Guardiano	acheron
+sottoclasse	Vengeance	Vendicatore	Guardiano	acheron
+sottoclasse	Beastbound	Ferale	Ranger	acheron
+sottoclasse	Wayfinder	Apripista	Ranger	acheron
+sottoclasse	Nightwalker	Ombra Notturna	Fuorilegge	acheron
+sottoclasse	Syndicate	Ladro	Fuorilegge	acheron
+sottoclasse	Divine Wielder	Emissario Divino	Consacrato	acheron
+sottoclasse	Winged Sentinel	Sentinella Alata	Consacrato	acheron
+sottoclasse	Elemental Origin	Potere Elementale	Stregone	acheron
+sottoclasse	Primal Origin	Potere Primordiale	Stregone	acheron
+sottoclasse	Pact of the Endless	Pact of the Endless	Warlock	inglese
+sottoclasse	Pact of the Wrathful	Pact of the Wrathful	Warlock	inglese
+sottoclasse	Call of the Brave	Chiamata del Coraggio	Guerriero	acheron
+sottoclasse	Call of the Slayer	Chiamata dello Sterminatore	Guerriero	acheron
+sottoclasse	Hedge	Hedge	Witch	inglese
+sottoclasse	Moon	Moon	Witch	inglese
+sottoclasse	School of Knowledge	Scuola della Conoscenza	Mago	acheron
+sottoclasse	School of War	Scuola della Guerra	Mago	acheron
+dominio	Arcana	Arcano		acheron
+dominio	Blade	Lame		acheron
+dominio	Bone	Ossa		acheron
+dominio	Codex	Codice		acheron
+dominio	Dread	Dread		inglese
+dominio	Grace	Grazia		acheron
+dominio	Midnight	Mezzanotte		acheron
+dominio	Sage	Saggezza		acheron
+dominio	Splendor	Splendore		acheron
+dominio	Valor	Valore		acheron
+origine	Ancestry	Origine	termine di regola	acheron
+origine	Mixed Ancestry	Origine Mista		nostro
+origine	Aetheris	Aetheris		inglese
+origine	Clank	Clank		acheron
+origine	Drakona	Drakona		acheron
+origine	Dwarf	Nani	singolare: Nano	acheron
+origine	Elemental Kin	Elemental Kin		inglese
+origine	Earthkin	Earthkin		inglese
+origine	Emberkin	Emberkin		inglese
+origine	Skykin	Skykin		inglese
+origine	Tidekin	Tidekin		inglese
+origine	Elf	Elfi	singolare: Elfo	acheron
+origine	Faerie	Fatati	singolare: Fatato	acheron
+origine	Faun	Fauni	singolare: Fauno	acheron
+origine	Firbolg	Firbolg		acheron
+origine	Fungril	Fungril		acheron
+origine	Galapa	Galapa		acheron
+origine	Giant	Giganti	singolare: Gigante	acheron
+origine	Gnome	Gnome	singolare: Gnomo	inglese
+origine	Goblin	Goblin		acheron
+origine	Halfling	Halfling		acheron
+origine	Human	Umani	singolare: Umano	acheron
+origine	Infernis	Infernis		acheron
+origine	Katari	Katàri		acheron
+origine	Orc	Orchi	singolare: Orco	acheron
+origine	Ribbet	Ribbet		acheron
+origine	Simiah	Simiah		acheron
+comunita	Community	Comunità	termine di regola	acheron
+comunita	Highborne	Privilegiata		acheron
+comunita	Loreborne	Erudita		acheron
+comunita	Orderborne	Austera		acheron
+comunita	Ridgeborne	Montanara		acheron
+comunita	Seaborne	Marittima		acheron
+comunita	Slyborne	Bassifondi		acheron
+comunita	Underborne	Sotterranea		acheron
+comunita	Wanderborne	Nomade		acheron
+comunita	Wildborne	Forestale		acheron
+comunita	Duneborne	Duneborne		inglese
+comunita	Freeborne	Freeborne		inglese
+comunita	Frostborne	Frostborne		inglese
+comunita	Hearthborne	Hearthborne		inglese
+comunita	Reborne	Reborne		inglese
+comunita	Warborne	Warborne		inglese
+trasformazione	Transformation	Trasformazione	termine di regola	acheron
+trasformazione	Demigod	Demigod		inglese
+trasformazione	Ghost	Ghost		inglese
+trasformazione	Reanimated	Reanimated		inglese
+trasformazione	Shapeshifter	Shapeshifter		inglese
+trasformazione	Vampire	Vampire		inglese
+trasformazione	Werewolf	Werewolf		inglese
+regola	Hope	Speranza		acheron
+regola	Fear	Paura		acheron
+regola	Duality Dice	Dadi Dualità		acheron
+regola	Hope Die	Dado Speranza		acheron
+regola	Fear Die	Dado Paura		acheron
+regola	roll with Hope / with Fear	tiro con Speranza / con Paura		nostro
+regola	Critical Success	Successo Critico		acheron
+regola	Action Roll	Tiro Azione		acheron
+regola	Reaction Roll	Tiro Reazione		acheron
+regola	Attack Roll	Tiro Attacco		acheron
+regola	Damage Roll	tiro di danno		acheron
+regola	Spellcast Roll	Tiro Incantesimo		acheron
+regola	Tag Team Roll	Tiro Combinato		acheron
+regola	Group Action Roll	Tiro di Gruppo		nostro
+regola	Advantage	Vantaggio		acheron
+regola	Disadvantage	Svantaggio		acheron
+regola	Difficulty	Difficoltà		acheron
+regola	Spotlight	riflettori	"sotto i riflettori" (manuale); "to spotlight" = mettere sotto i riflettori, anche "rendere protagonista"	nostro
+regola	Golden Rule	Regola d'Oro		nostro
+regola	Session Zero	Sessione Zero		nostro
+regola	Player Character (PC)	Personaggio Giocante (PG)		nostro
+regola	Non-Player Character (NPC)	PNG		acheron
+regola	party	gruppo		acheron
+regola	GM Moves	mosse del GM	soft / hard = morbide / dure	acheron
+regola	Trait	Tratto		acheron
+regola	Agility	Agilità	tratto	acheron
+regola	Strength	Forza	tratto	acheron
+regola	Finesse	Astuzia	tratto	acheron
+regola	Instinct	Istinto	tratto	acheron
+regola	Presence	Presenza	tratto	acheron
+regola	Knowledge	Conoscenza	tratto	acheron
+regola	Spellcast Trait	Tratto da Incantatore		acheron
+regola	Evasion	Evasione		acheron
+regola	Hit Points (HP)	Punti Ferita (PF)		nostro
+regola	Stress	Stress		acheron
+regola	Armor Score	Punteggio di Armatura		acheron
+regola	Armor Slots	Caselle Armatura		acheron
+regola	Damage Thresholds	Soglie di Danno		acheron
+regola	Minor / Major / Severe damage	danni Minori / Maggiori / Gravi		nostro
+regola	Proficiency	Competenza		acheron
+regola	Experience	Esperienza		acheron
+regola	Tier	Rango		acheron
+regola	Level	Livello		acheron
+regola	Leveling Up	Salire di Livello		acheron
+regola	Multiclassing	Multiclasse		acheron
+regola	Domain Card	Carta Dominio		acheron
+regola	Loadout	Dotazione		acheron
+regola	Vault	Riserva		acheron
+regola	Recall Cost	Costo di Richiamo		acheron
+regola	Ability	Abilità	tipo di carta dominio	acheron
+regola	Spell	Incantesimo	tipo di carta dominio	acheron
+regola	Grimoire	Grimorio	tipo di carta dominio	acheron
+regola	Feature (PC)	Privilegio		acheron
+regola	Feature (adversary, weapon, armor)	Caratteristica		acheron
+regola	Hope Feature	Privilegio della Speranza		acheron
+regola	Class Features	Privilegi di Classe		acheron
+regola	Foundation Feature	Privilegi Base	sottoclasse	nostro
+regola	Specialization Feature	Specializzazione	sottoclasse	acheron
+regola	Mastery Feature	Maestria	sottoclasse	acheron
+regola	Starting Evasion	Evasione Iniziale		nostro
+regola	Starting Hit Points	Punti Ferita Iniziali		nostro
+regola	Class Items	Oggetti di Classe		nostro
+regola	Background Questions	Domande sul Background		acheron
+regola	Connections	Legami		acheron
+regola	Beastform	Forma Bestiale		acheron
+regola	Companion	Compagno		acheron
+regola	Downtime	Interludio		acheron
+regola	Short Rest	Riposo Breve		acheron
+regola	Long Rest	Riposo Lungo		acheron
+regola	Tend to Wounds	Curare Ferite	mossa di riposo	acheron
+regola	Clear Stress	Rimuovere Stress	mossa di riposo	acheron
+regola	Repair Armor	Riparare Armature	mossa di riposo	acheron
+regola	Prepare	Prepararsi	mossa di riposo	acheron
+regola	Work on a Project	Lavorare a un Progetto	mossa di riposo	acheron
+regola	Death Move	Mossa Finale		acheron
+regola	Scar	Cicatrice		nostro
+regola	Conditions	Condizioni		nostro
+regola	Hidden	Nascosto	condizione	acheron
+regola	Restrained	Trattenuto	condizione	acheron
+regola	Vulnerable	Vulnerabile	condizione	acheron
+regola	Countdown	Conto alla Rovescia		acheron
+regola	Range	portata / distanza		nostro
+regola	Melee	Mischia	portata	acheron
+regola	Very Close	Prossima	portata	acheron
+regola	Close	Ravvicinata	portata	acheron
+regola	Far	Lontana	portata	acheron
+regola	Very Far	Remota	portata	acheron
+regola	Out of Range	Fuori Portata	portata	nostro
+regola	Primary Weapon	arma primaria		acheron
+regola	Secondary Weapon	arma secondaria		acheron
+regola	Burden	Impugnatura	colonna delle tabelle armi	acheron
+regola	One-Handed / Two-Handed	A una mano / A due mani		nostro
+regola	physical / magic damage	danni fisici / magici (fis / mag)		nostro
+regola	Base Thresholds / Base Score	Soglie Base / Punteggio Base	tabelle armature	acheron
+regola	Combat Wheelchair	Sedia a Rotelle da Combattimento		nostro
+regola	Loot	Bottino		nostro
+regola	Consumables	Scorte		acheron
+regola	Gold	Oro		acheron
+regola	Handful / Bag / Chest	Manciata / Sacco / Forziere		nostro
+avversario	Adversary	Avversario		nostro
+avversario	Bruiser	Bruiser	tipo	inglese
+avversario	Horde	Horde	tipo	inglese
+avversario	Leader	Leader	tipo	inglese
+avversario	Minion	Minion	tipo	inglese
+avversario	Ranged	Ranged	tipo	inglese
+avversario	Skulk	Skulk	tipo	inglese
+avversario	Social	Social	tipo (avversario)	inglese
+avversario	Solo	Solo	tipo	inglese
+avversario	Standard	Standard	tipo	inglese
+avversario	Support	Support	tipo	inglese
+avversario	Attack Modifier	Modificatore di Attacco		nostro
+avversario	Standard Attack	Attacco Base		nostro
+avversario	Motives & Tactics	Motivazioni e Tattiche		nostro
+avversario	Action / Reaction / Passive	Azione / Reazione / Passiva	tipo di caratteristica	nostro
+avversario	Fear Feature	Privilegio della Paura		nostro
+avversario	Battle Points	Punti Battaglia		nostro
+avversario	Relentless	Relentless		inglese
+avversario	Momentum	Momentum		inglese
+ambiente	Environment	Ambiente		nostro
+ambiente	Exploration	Exploration	tipo	inglese
+ambiente	Social	Social	tipo (ambiente)	inglese
+ambiente	Traversal	Traversal	tipo	inglese
+ambiente	Event	Event	tipo	inglese
+regola	Campaign Frame	Modello di Campagna		nostro
+arma primaria	Arcane Gauntlets	Guanti Arcani		acheron
+arma primaria	Arcane Rifle	Arcane Rifle		inglese
+arma primaria	Battleaxe	Ascia da Battaglia		acheron
+arma primaria	Brass Knuckles	Brass Knuckles		inglese
+arma primaria	Brightsword	Brightsword		inglese
+arma primaria	Broadsword	Spada		acheron
+arma primaria	Casting Dagger	Casting Dagger		inglese
+arma primaria	Crossbow	Balestra		acheron
+arma primaria	Cutlass	Sciabola		acheron
+arma primaria	Dagger	Pugnale		acheron
+arma primaria	Dualstaff	Bastone Gemello		acheron
+arma primaria	Enchanted Chakram	Enchanted Chakram		inglese
+arma primaria	Glowing Rings	Anelli Splendenti	statistiche cambiate nell’SRD 2.0	acheron
+arma primaria	Greatstaff	Bordone		acheron
+arma primaria	Greatsword	Spadone		acheron
+arma primaria	Halberd	Alabarda		acheron
+arma primaria	Hallowed Axe	Ascia Consacrata		acheron
+arma primaria	Hand Runes	Rune Mistiche		acheron
+arma primaria	Katana	Katana		inglese
+arma primaria	Longbow	Arco Lungo		acheron
+arma primaria	Longsword	Spada Lunga	statistiche cambiate nell’SRD 2.0	acheron
+arma primaria	Mace	Mazza		acheron
+arma primaria	Quarterstaff	Bastone		acheron
+arma primaria	Rapier	Stocco		acheron
+arma primaria	Returning Blade	Lama Ritornante		acheron
+arma primaria	Rope Dart	Rope Dart		inglese
+arma primaria	Runelock Pistol	Runelock Pistol		inglese
+arma primaria	Scepter	Scettro		acheron
+arma primaria	Scimitar	Scimitar		inglese
+arma primaria	Shadowblade	Shadowblade		inglese
+arma primaria	Shortbow	Arco Corto		acheron
+arma primaria	Shortstaff	Verga		acheron
+arma primaria	Spear	Lancia	statistiche cambiate nell’SRD 2.0	acheron
+arma primaria	Twisted Dagger	Twisted Dagger		inglese
+arma primaria	Wand	Bacchetta		acheron
+arma primaria	Warhammer	Martello da Guerra		acheron
+arma primaria	Whipsword	Whipsword		inglese
+arma primaria	Bladed Fan	Bladed Fan		inglese
+arma primaria	Bladed Whip	Bladed Whip		inglese
+arma primaria	Blunderbuss	Blunderbuss		inglese
+arma primaria	Cane Sword	Cane Sword		inglese
+arma primaria	Casting Sword	Casting Sword		inglese
+arma primaria	Cyrurgien’s Scalpel	Cyrurgien’s Scalpel		inglese
+arma primaria	Devouring Dagger	Devouring Dagger		inglese
+arma primaria	Displacement Razor	Displacement Razor		inglese
+arma primaria	Ego Blade	Ego Blade		inglese
+arma primaria	Elder Bow	Elder Bow		inglese
+arma primaria	Enchanted Lute	Enchanted Lute		inglese
+arma primaria	Enchanted Shillelagh	Enchanted Shillelagh		inglese
+arma primaria	Finehair Bow	Finehair Bow		inglese
+arma primaria	Fury Gem	Fury Gem		inglese
+arma primaria	Gilded Falchion	Gilded Falchion		inglese
+arma primaria	Greatbow	Greatbow		inglese
+arma primaria	Hammer of Exota	Hammer of Exota		inglese
+arma primaria	Improved Arcane Gauntlets	Improved Arcane Gauntlets		inglese
+arma primaria	Improved Arcane Rifle	Improved Arcane Rifle		inglese
+arma primaria	Improved Battleaxe	Improved Battleaxe		inglese
+arma primaria	Improved Brass Knuckles	Improved Brass Knuckles		inglese
+arma primaria	Improved Brightsword	Improved Brightsword		inglese
+arma primaria	Improved Broadsword	Improved Broadsword		inglese
+arma primaria	Improved Casting Dagger	Improved Casting Dagger		inglese
+arma primaria	Improved Crossbow	Improved Crossbow		inglese
+arma primaria	Improved Cutlass	Improved Cutlass		inglese
+arma primaria	Improved Dagger	Improved Dagger		inglese
+arma primaria	Improved Dualstaff	Improved Dualstaff		inglese
+arma primaria	Improved Enchanted Chakram	Improved Enchanted Chakram		inglese
+arma primaria	Improved Glowing Rings	Improved Glowing Rings		inglese
+arma primaria	Improved Greatstaff	Improved Greatstaff		inglese
+arma primaria	Improved Greatsword	Improved Greatsword		inglese
+arma primaria	Improved Halberd	Improved Halberd		inglese
+arma primaria	Improved Hallowed Axe	Improved Hallowed Axe		inglese
+arma primaria	Improved Hand Runes	Improved Hand Runes		inglese
+arma primaria	Improved Katana	Improved Katana		inglese
+arma primaria	Improved Longbow	Improved Longbow		inglese
+arma primaria	Improved Longsword	Improved Longsword	statistiche cambiate nell’SRD 2.0	inglese
+arma primaria	Improved Mace	Improved Mace		inglese
+arma primaria	Improved Quarterstaff	Improved Quarterstaff		inglese
+arma primaria	Improved Rapier	Improved Rapier		inglese
+arma primaria	Improved Returning Blade	Improved Returning Blade		inglese
+arma primaria	Improved Rope Dart	Improved Rope Dart		inglese
+arma primaria	Improved Runelock Pistol	Improved Runelock Pistol		inglese
+arma primaria	Improved Scepter	Improved Scepter		inglese
+arma primaria	Improved Scimitar	Improved Scimitar		inglese
+arma primaria	Improved Shadowblade	Improved Shadowblade		inglese
+arma primaria	Improved Shortbow	Improved Shortbow		inglese
+arma primaria	Improved Shortstaff	Improved Shortstaff		inglese
+arma primaria	Improved Spear	Improved Spear	statistiche cambiate nell’SRD 2.0	inglese
+arma primaria	Improved Twisted Dagger	Improved Twisted Dagger		inglese
+arma primaria	Improved Wand	Improved Wand		inglese
+arma primaria	Improved Warhammer	Improved Warhammer		inglese
+arma primaria	Improved Whipsword	Improved Whipsword		inglese
+arma primaria	Javelins	Javelins		inglese
+arma primaria	Keeper's Staff	Keeper's Staff		inglese
+arma primaria	Knuckle Blades	Knuckle Blades		inglese
+arma primaria	Lance	Lance		inglese
+arma primaria	Scepter of Elias	Scepter of Elias		inglese
+arma primaria	Spellbound Bangles	Spellbound Bangles		inglese
+arma primaria	Splintershaft Bow	Splintershaft Bow		inglese
+arma primaria	Steelforged Halberd	Steelforged Halberd		inglese
+arma primaria	Urok Broadsword	Urok Broadsword		inglese
+arma primaria	Wand of Enthrallment	Wand of Enthrallment		inglese
+arma primaria	War Pick	War Pick		inglese
+arma primaria	War Scythe	War Scythe		inglese
+arma primaria	Yutari Bloodbow	Yutari Bloodbow		inglese
+arma primaria	Advanced Arcane Gauntlets	Advanced Arcane Gauntlets		inglese
+arma primaria	Advanced Arcane Rifle	Advanced Arcane Rifle		inglese
+arma primaria	Advanced Battleaxe	Advanced Battleaxe		inglese
+arma primaria	Advanced Brass Knuckles	Advanced Brass Knuckles		inglese
+arma primaria	Advanced Brightsword	Advanced Brightsword		inglese
+arma primaria	Advanced Broadsword	Advanced Broadsword		inglese
+arma primaria	Advanced Casting Dagger	Advanced Casting Dagger		inglese
+arma primaria	Advanced Crossbow	Advanced Crossbow		inglese
+arma primaria	Advanced Cutlass	Advanced Cutlass		inglese
+arma primaria	Advanced Dagger	Advanced Dagger		inglese
+arma primaria	Advanced Dualstaff	Advanced Dualstaff		inglese
+arma primaria	Advanced Enchanted Chakram	Advanced Enchanted Chakram		inglese
+arma primaria	Advanced Glowing Rings	Advanced Glowing Rings		inglese
+arma primaria	Advanced Greatstaff	Advanced Greatstaff		inglese
+arma primaria	Advanced Greatsword	Advanced Greatsword		inglese
+arma primaria	Advanced Halberd	Advanced Halberd		inglese
+arma primaria	Advanced Hallowed Axe	Advanced Hallowed Axe		inglese
+arma primaria	Advanced Hand Runes	Advanced Hand Runes		inglese
+arma primaria	Advanced Katana	Advanced Katana		inglese
+arma primaria	Advanced Longbow	Advanced Longbow		inglese
+arma primaria	Advanced Longsword	Advanced Longsword	statistiche cambiate nell’SRD 2.0	inglese
+arma primaria	Advanced Mace	Advanced Mace		inglese
+arma primaria	Advanced Quarterstaff	Advanced Quarterstaff		inglese
+arma primaria	Advanced Rapier	Advanced Rapier		inglese
+arma primaria	Advanced Returning Blade	Advanced Returning Blade		inglese
+arma primaria	Advanced Rope Dart	Advanced Rope Dart		inglese
+arma primaria	Advanced Runelock Pistol	Advanced Runelock Pistol		inglese
+arma primaria	Advanced Scepter	Advanced Scepter		inglese
+arma primaria	Advanced Scimitar	Advanced Scimitar		inglese
+arma primaria	Advanced Shadowblade	Advanced Shadowblade		inglese
+arma primaria	Advanced Shortbow	Advanced Shortbow		inglese
+arma primaria	Advanced Shortstaff	Advanced Shortstaff		inglese
+arma primaria	Advanced Spear	Advanced Spear	statistiche cambiate nell’SRD 2.0	inglese
+arma primaria	Advanced Twisted Dagger	Advanced Twisted Dagger		inglese
+arma primaria	Advanced Wand	Advanced Wand		inglese
+arma primaria	Advanced Warhammer	Advanced Warhammer		inglese
+arma primaria	Advanced Whipsword	Advanced Whipsword		inglese
+arma primaria	Arc Wand	Arc Wand		inglese
+arma primaria	Black Powder Revolver	Black Powder Revolver		inglese
+arma primaria	Bladed Star	Bladed Star		inglese
+arma primaria	Blitz Hammer	Blitz Hammer		inglese
+arma primaria	Bravesword	Bravesword		inglese
+arma primaria	Chained Scythe	Chained Scythe		inglese
+arma primaria	Crystal Spear	Crystal Spear		inglese
+arma primaria	Double Flail	Double Flail		inglese
+arma primaria	Flickerfly Blade	Flickerfly Blade		inglese
+arma primaria	Gunblade	Gunblade		inglese
+arma primaria	Hammer of Wrath	Hammer of Wrath		inglese
+arma primaria	Labrys Axe	Labrys Axe		inglese
+arma primaria	Meridian Cutlass	Meridian Cutlass		inglese
+arma primaria	Platinum Estoc	Platinum Estoc		inglese
+arma primaria	Retractable Saber	Retractable Saber		inglese
+arma primaria	Rime Scepter	Rime Scepter		inglese
+arma primaria	Rocket Maul	Rocket Maul		inglese
+arma primaria	Singing Sword	Singing Sword		inglese
+arma primaria	Soldier’s Pike	Soldier’s Pike		inglese
+arma primaria	Spiked Bow	Spiked Bow		inglese
+arma primaria	Staff of Augma	Staff of Augma		inglese
+arma primaria	Talon Blades	Talon Blades		inglese
+arma primaria	Aantari Bow	Aantari Bow		inglese
+arma primaria	Adder’s Fang	Adder’s Fang		inglese
+arma primaria	Arquebus	Arquebus		inglese
+arma primaria	Bec de Corbin	Bec de Corbin		inglese
+arma primaria	Black Powder Serpentine	Black Powder Serpentine		inglese
+arma primaria	Bloodstaff	Bloodstaff		inglese
+arma primaria	Clockwork Crossbow	Clockwork Crossbow		inglese
+arma primaria	Curved Dagger	Curved Dagger		inglese
+arma primaria	Demon’s Edge	Demon’s Edge		inglese
+arma primaria	Dual-Ended Sword	Dual-Ended Sword		inglese
+arma primaria	Ethereal Zweihänder	Ethereal Zweihänder		inglese
+arma primaria	Extended Polearm	Extended Polearm		inglese
+arma primaria	Floating Bladeshards	Floating Bladeshards		inglese
+arma primaria	Fusion Gloves	Fusion Gloves		inglese
+arma primaria	Gravity Arbalest	Gravity Arbalest		inglese
+arma primaria	Hand Cannon	Hand Cannon		inglese
+arma primaria	Impact Gauntlet	Impact Gauntlet		inglese
+arma primaria	Infinite Staff	Infinite Staff		inglese
+arma primaria	Legendary Arcane Gauntlets	Legendary Arcane Gauntlets		inglese
+arma primaria	Legendary Arcane Rifle	Legendary Arcane Rifle		inglese
+arma primaria	Legendary Battleaxe	Legendary Battleaxe		inglese
+arma primaria	Legendary Brass Knuckles	Legendary Brass Knuckles		inglese
+arma primaria	Legendary Brightsword	Legendary Brightsword		inglese
+arma primaria	Legendary Broadsword	Legendary Broadsword		inglese
+arma primaria	Legendary Casting Dagger	Legendary Casting Dagger		inglese
+arma primaria	Legendary Crossbow	Legendary Crossbow		inglese
+arma primaria	Legendary Cutlass	Legendary Cutlass		inglese
+arma primaria	Legendary Dagger	Legendary Dagger		inglese
+arma primaria	Legendary Dualstaff	Legendary Dualstaff		inglese
+arma primaria	Legendary Enchanted Chakram	Legendary Enchanted Chakram		inglese
+arma primaria	Legendary Glowing Rings	Legendary Glowing Rings	statistiche cambiate nell’SRD 2.0	inglese
+arma primaria	Legendary Greatstaff	Legendary Greatstaff		inglese
+arma primaria	Legendary Greatsword	Legendary Greatsword		inglese
+arma primaria	Legendary Halberd	Legendary Halberd		inglese
+arma primaria	Legendary Hallowed Axe	Legendary Hallowed Axe		inglese
+arma primaria	Legendary Hand Runes	Legendary Hand Runes		inglese
+arma primaria	Legendary Katana	Legendary Katana		inglese
+arma primaria	Legendary Longbow	Legendary Longbow		inglese
+arma primaria	Legendary Longsword	Legendary Longsword	statistiche cambiate nell’SRD 2.0	inglese
+arma primaria	Legendary Mace	Legendary Mace		inglese
+arma primaria	Legendary Quarterstaff	Legendary Quarterstaff		inglese
+arma primaria	Legendary Rapier	Legendary Rapier		inglese
+arma primaria	Legendary Returning Blade	Legendary Returning Blade		inglese
+arma primaria	Legendary Rope Dart	Legendary Rope Dart		inglese
+arma primaria	Legendary Runelock Pistol	Legendary Runelock Pistol		inglese
+arma primaria	Legendary Scepter	Legendary Scepter		inglese
+arma primaria	Legendary Scimitar	Legendary Scimitar		inglese
+arma primaria	Legendary Shadowblade	Legendary Shadowblade		inglese
+arma primaria	Legendary Shortbow	Legendary Shortbow		inglese
+arma primaria	Legendary Shortstaff	Legendary Shortstaff		inglese
+arma primaria	Legendary Spear	Legendary Spear	statistiche cambiate nell’SRD 2.0	inglese
+arma primaria	Legendary Twisted Dagger	Legendary Twisted Dagger		inglese
+arma primaria	Legendary Wand	Legendary Wand		inglese
+arma primaria	Legendary Warhammer	Legendary Warhammer		inglese
+arma primaria	Legendary Whipsword	Legendary Whipsword		inglese
+arma primaria	Magus Revolver	Magus Revolver		inglese
+arma primaria	Midas Scythe	Midas Scythe		inglese
+arma primaria	Ricochet Axes	Ricochet Axes		inglese
+arma primaria	Siphoning Gauntlets	Siphoning Gauntlets		inglese
+arma primaria	Sledge Axe	Sledge Axe		inglese
+arma primaria	Starmetal Blade	Starmetal Blade		inglese
+arma primaria	Storm God’s Greataxe	Storm God’s Greataxe		inglese
+arma primaria	Swinging Ropeblade	Swinging Ropeblade		inglese
+arma primaria	Sword of Light & Flame	Sword of Light & Flame		inglese
+arma primaria	Thistlebow	Thistlebow	nel manuale ITA ha un’altra caratteristica	inglese
+arma primaria	Wand of Essek	Wand of Essek	statistiche cambiate nell’SRD 2.0	inglese
+arma secondaria	Focus Runes	Focus Runes		inglese
+arma secondaria	Grappler	Rampino		acheron
+arma secondaria	Hand Crossbow	Balestra Leggera		acheron
+arma secondaria	Hatchet	Hatchet		inglese
+arma secondaria	Offhand Brass Knuckles	Offhand Brass Knuckles		inglese
+arma secondaria	Round Shield	Scudo Rotella		acheron
+arma secondaria	Rune Shield	Rune Shield		inglese
+arma secondaria	Shortsword	Spada Corta		acheron
+arma secondaria	Small Dagger	Stiletto		acheron
+arma secondaria	Throwing Knives	Throwing Knives		inglese
+arma secondaria	Tower Shield	Scudo Torre		acheron
+arma secondaria	Whip	Frusta		acheron
+arma secondaria	Collapsible Baton	Collapsible Baton		inglese
+arma secondaria	Eldritch Vambrace	Eldritch Vambrace		inglese
+arma secondaria	Improved Fighting Cloak	Improved Fighting Cloak		inglese
+arma secondaria	Improved Focus Runes	Improved Focus Runes		inglese
+arma secondaria	Improved Grappler	Improved Grappler		inglese
+arma secondaria	Improved Hand Crossbow	Improved Hand Crossbow		inglese
+arma secondaria	Improved Hatchet	Improved Hatchet		inglese
+arma secondaria	Improved Offhand Brass Knuckles	Improved Offhand Brass Knuckles		inglese
+arma secondaria	Improved Round Shield	Improved Round Shield		inglese
+arma secondaria	Improved Rune Shield	Improved Rune Shield		inglese
+arma secondaria	Improved Shortsword	Improved Shortsword		inglese
+arma secondaria	Improved Small Dagger	Improved Small Dagger		inglese
+arma secondaria	Improved Throwing Knives	Improved Throwing Knives		inglese
+arma secondaria	Improved Tower Shield	Improved Tower Shield		inglese
+arma secondaria	Improved Whip	Improved Whip		inglese
+arma secondaria	Parrying Dagger	Parrying Dagger		inglese
+arma secondaria	Razor Wire	Razor Wire		inglese
+arma secondaria	Returning Axe	Returning Axe		inglese
+arma secondaria	Segmented Staff	Segmented Staff		inglese
+arma secondaria	Spiked Shield	Spiked Shield		inglese
+arma secondaria	Advanced Fighting Cloak	Advanced Fighting Cloak		inglese
+arma secondaria	Advanced Focus Runes	Advanced Focus Runes		inglese
+arma secondaria	Advanced Grappler	Advanced Grappler		inglese
+arma secondaria	Advanced Hand Crossbow	Advanced Hand Crossbow		inglese
+arma secondaria	Advanced Hatchet	Advanced Hatchet		inglese
+arma secondaria	Advanced Offhand Brass Knuckles	Advanced Offhand Brass Knuckles		inglese
+arma secondaria	Advanced Round Shield	Advanced Round Shield		inglese
+arma secondaria	Advanced Rune Shield	Advanced Rune Shield		inglese
+arma secondaria	Advanced Shortsword	Advanced Shortsword		inglese
+arma secondaria	Advanced Small Dagger	Advanced Small Dagger		inglese
+arma secondaria	Advanced Throwing Knives	Advanced Throwing Knives		inglese
+arma secondaria	Advanced Tower Shield	Advanced Tower Shield		inglese
+arma secondaria	Advanced Whip	Advanced Whip		inglese
+arma secondaria	Buckler	Buckler		inglese
+arma secondaria	Hand Sling	Hand Sling		inglese
+arma secondaria	Powered Gauntlet	Powered Gauntlet		inglese
+arma secondaria	Soul Chain	Soul Chain		inglese
+arma secondaria	Tinker’s Hammer	Tinker’s Hammer		inglese
+arma secondaria	Vorpal Shard	Vorpal Shard		inglese
+arma secondaria	War Dart	War Dart		inglese
+arma secondaria	Blackblood Tendril	Blackblood Tendril		inglese
+arma secondaria	Braveshield	Braveshield		inglese
+arma secondaria	Echo Blade	Echo Blade		inglese
+arma secondaria	Knuckle Claws	Knuckle Claws		inglese
+arma secondaria	Legendary Fighting Cloak	Legendary Fighting Cloak		inglese
+arma secondaria	Legendary Focus Runes	Legendary Focus Runes		inglese
+arma secondaria	Legendary Grappler	Legendary Grappler		inglese
+arma secondaria	Legendary Hand Crossbow	Legendary Hand Crossbow		inglese
+arma secondaria	Legendary Hatchet	Legendary Hatchet		inglese
+arma secondaria	Legendary Offhand Brass Knuckles	Legendary Offhand Brass Knuckles		inglese
+arma secondaria	Legendary Round Shield	Legendary Round Shield		inglese
+arma secondaria	Legendary Rune Shield	Legendary Rune Shield		inglese
+arma secondaria	Legendary Shortsword	Legendary Shortsword		inglese
+arma secondaria	Legendary Small Dagger	Legendary Small Dagger		inglese
+arma secondaria	Legendary Throwing Knives	Legendary Throwing Knives		inglese
+arma secondaria	Legendary Tower Shield	Legendary Tower Shield		inglese
+arma secondaria	Legendary Whip	Legendary Whip		inglese
+arma secondaria	Möbius Orb	Möbius Orb		inglese
+arma secondaria	Primer Shard	Primer Shard		inglese
+arma secondaria	Void Needle	Void Needle		inglese
+armatura	Banded Armor	Banded Armor		inglese
+armatura	Brigandine Armor	Brigandine Armor		inglese
+armatura	Chainmail Armor	Cotta di Maglia		acheron
+armatura	Full Plate Armor	Corazza di Piastre		acheron
+armatura	Gambeson Armor	Gambesone		acheron
+armatura	Leather Armor	Corazza di Cuoio		acheron
+armatura	Mage Robes	Mage Robes		inglese
+armatura	Scale Mail Armor	Scale Mail Armor		inglese
+armatura	Elundrian Chain Armor	Elundrian Chain Armor		inglese
+armatura	Enchanter’s Robes	Enchanter’s Robes		inglese
+armatura	Gilded Sunplate	Gilded Sunplate		inglese
+armatura	Harrowbone Armor	Harrowbone Armor		inglese
+armatura	Hawkguard’s Mantle	Hawkguard’s Mantle		inglese
+armatura	Improved Banded Armor	Improved Banded Armor		inglese
+armatura	Improved Brigandine Armor	Improved Brigandine Armor		inglese
+armatura	Improved Chainmail Armor	Improved Chainmail Armor		inglese
+armatura	Improved Full Plate Armor	Improved Full Plate Armor		inglese
+armatura	Improved Gambeson Armor	Improved Gambeson Armor		inglese
+armatura	Improved Leather Armor	Improved Leather Armor		inglese
+armatura	Improved Mage Robes	Improved Mage Robes		inglese
+armatura	Improved Scale Mail Armor	Improved Scale Mail Armor		inglese
+armatura	Irontree Breastplate Armor	Irontree Breastplate Armor		inglese
+armatura	Rosewild Armor	Rosewild Armor		inglese
+armatura	Runetan Floating Armor	Runetan Floating Armor		inglese
+armatura	Spidersilk Tunic	Spidersilk Tunic		inglese
+armatura	Stormthread Habit	Stormthread Habit		inglese
+armatura	Trollhide Cuirass	Trollhide Cuirass		inglese
+armatura	Tyris Soft Armor	Tyris Soft Armor		inglese
+armatura	Wyrdwood Splint Armor	Wyrdwood Splint Armor		inglese
+armatura	Advanced Banded Armor	Advanced Banded Armor		inglese
+armatura	Advanced Brigandine Armor	Advanced Brigandine Armor		inglese
+armatura	Advanced Chainmail Armor	Advanced Chainmail Armor		inglese
+armatura	Advanced Full Plate Armor	Advanced Full Plate Armor		inglese
+armatura	Advanced Gambeson Armor	Advanced Gambeson Armor		inglese
+armatura	Advanced Leather Armor	Advanced Leather Armor		inglese
+armatura	Advanced Mage Robes	Advanced Mage Robes		inglese
+armatura	Advanced Scale Mail Armor	Advanced Scale Mail Armor		inglese
+armatura	Astral Raiment	Astral Raiment		inglese
+armatura	Bellamoi Fine Armor	Bellamoi Fine Armor		inglese
+armatura	Bladefare Armor	Bladefare Armor		inglese
+armatura	Bloodstone Plate Armor	Bloodstone Plate Armor		inglese
+armatura	Cloverweave Cloak	Cloverweave Cloak		inglese
+armatura	Deep-Forged Coral Armor	Deep-Forged Coral Armor		inglese
+armatura	Dragonscale Armor	Dragonscale Armor		inglese
+armatura	Granminster’s Finery	Granminster’s Finery		inglese
+armatura	Monett’s Cloak	Monett’s Cloak		inglese
+armatura	Runes of Fortification	Runes of Fortification		inglese
+armatura	Skywarden’s Lamellar	Skywarden’s Lamellar		inglese
+armatura	Spiked Plate Armor	Spiked Plate Armor		inglese
+armatura	Channeling Armor	Channeling Armor		inglese
+armatura	Circle-Forged Dreadplate	Circle-Forged Dreadplate		inglese
+armatura	Darkweave Shroud	Darkweave Shroud		inglese
+armatura	Dunamis Silkchain	Dunamis Silkchain		inglese
+armatura	Emberwoven Armor	Emberwoven Armor		inglese
+armatura	Full Fortified Armor	Full Fortified Armor		inglese
+armatura	Godbound Laminar	Godbound Laminar		inglese
+armatura	Hallowed Heroplate	Hallowed Heroplate		inglese
+armatura	Legendary Banded Armor	Legendary Banded Armor		inglese
+armatura	Legendary Brigandine Armor	Legendary Brigandine Armor		inglese
+armatura	Legendary Chainmail Armor	Legendary Chainmail Armor		inglese
+armatura	Legendary Full Plate Armor	Legendary Full Plate Armor		inglese
+armatura	Legendary Gambeson Armor	Legendary Gambeson Armor		inglese
+armatura	Legendary Leather Armor	Legendary Leather Armor		inglese
+armatura	Legendary Mage Robes	Legendary Mage Robes		inglese
+armatura	Legendary Scale Mail Armor	Legendary Scale Mail Armor		inglese
+armatura	Resonant Harness	Resonant Harness		inglese
+armatura	Rune-Forged Exosuit	Rune-Forged Exosuit		inglese
+armatura	Savior Chainmail	Savior Chainmail		inglese
+armatura	Veritas Opal Armor	Veritas Opal Armor		inglese
+caratteristica equip	Absorbing	Absorbing		inglese
+caratteristica equip	Accelerator	Accelerator		inglese
+caratteristica equip	Accursed	Accursed		inglese
+caratteristica equip	Aimed	Aimed		inglese
+caratteristica equip	Aquatic	Aquatic		inglese
+caratteristica equip	Attuned	Attuned		inglese
+caratteristica equip	Barrier	Barriera		acheron
+caratteristica equip	Blessed	Blessed		inglese
+caratteristica equip	Bloodthirsty	Bloodthirsty		inglese
+caratteristica equip	Bolstering	Bolstering		inglese
+caratteristica equip	Bonded	Bonded		inglese
+caratteristica equip	Bouncing	Bouncing		inglese
+caratteristica equip	Braced	Braced		inglese
+caratteristica equip	Brave	Brave		inglese
+caratteristica equip	Brutal	Brutal		inglese
+caratteristica equip	Bulky	Bulky		inglese
+caratteristica equip	Burning	Burning		inglese
+caratteristica equip	Catalytic	Catalytic		inglese
+caratteristica equip	Channeling	Channeling		inglese
+caratteristica equip	Charged	Charged		inglese
+caratteristica equip	Concussive	Concussive		inglese
+caratteristica equip	Cumbersome	Ingombrante		acheron
+caratteristica equip	Deadly	Deadly		inglese
+caratteristica equip	Deflecting	Deflecting		inglese
+caratteristica equip	Destructive	Destructive		inglese
+caratteristica equip	Devastating	Devastating		inglese
+caratteristica equip	Difficult	Difficult		inglese
+caratteristica equip	Disturbing	Disturbing		inglese
+caratteristica equip	Divine	Divine		inglese
+caratteristica equip	Double Duty	Double Duty		inglese
+caratteristica equip	Doubled Up	Doubled Up		inglese
+caratteristica equip	Draining	Draining		inglese
+caratteristica equip	Dueling	Dueling		inglese
+caratteristica equip	Enchanted	Enchanted		inglese
+caratteristica equip	Entangling	Entangling		inglese
+caratteristica equip	Eruptive	Eruptive		inglese
+caratteristica equip	Ethereal	Ethereal		inglese
+caratteristica equip	Extending	Extending		inglese
+caratteristica equip	Flexible	Flessibile		acheron
+caratteristica equip	Focused	Focused		inglese
+caratteristica equip	Follow-Up	Follow-Up		inglese
+caratteristica equip	Fortified	Fortified		inglese
+caratteristica equip	Fortune-Favored	Fortune-Favored		inglese
+caratteristica equip	Freezing	Freezing		inglese
+caratteristica equip	Ghostwalker	Ghostwalker		inglese
+caratteristica equip	Gilded	Gilded		inglese
+caratteristica equip	Gliding	Gliding		inglese
+caratteristica equip	Grappling	Grappling		inglese
+caratteristica equip	Greedy	Greedy		inglese
+caratteristica equip	Heavy	Pesante		acheron
+caratteristica equip	Hooked	Agganciato		acheron
+caratteristica equip	Hopeful	Hopeful		inglese
+caratteristica equip	Hot	Hot		inglese
+caratteristica equip	Impenetrable	Impenetrable		inglese
+caratteristica equip	Incendiary	Incendiary		inglese
+caratteristica equip	Inverted	Inverted		inglese
+caratteristica equip	Invigorating	Invigorating		inglese
+caratteristica equip	Lifestealing	Lifestealing		inglese
+caratteristica equip	Lined	Lined		inglese
+caratteristica equip	Locked On	Locked On		inglese
+caratteristica equip	Long	Long		inglese
+caratteristica equip	Magic	Magic		inglese
+caratteristica equip	Magnetic	Magnetic		inglese
+caratteristica equip	Magnificent	Magnificent		inglese
+caratteristica equip	Massive	Massiccio		acheron
+caratteristica equip	Mnemonic	Mnemonic		inglese
+caratteristica equip	Nonlethal	Nonlethal		inglese
+caratteristica equip	Omnipresent	Omnipresent		inglese
+caratteristica equip	Otherworldly	Otherworldly		inglese
+caratteristica equip	Padded	Padded		inglese
+caratteristica equip	Painful	Painful		inglese
+caratteristica equip	Paired	Accoppiato		acheron
+caratteristica equip	Parry	Parry		inglese
+caratteristica equip	Persuasive	Persuasive		inglese
+caratteristica equip	Physical	Physical		inglese
+caratteristica equip	Piercing	Piercing		inglese
+caratteristica equip	Poisonous	Poisonous		inglese
+caratteristica equip	Pompous	Pompous		inglese
+caratteristica equip	Powerful	Potente		acheron
+caratteristica equip	Protective	Protettore		acheron
+caratteristica equip	Quick	Rapido		acheron
+caratteristica equip	Quick-Striding	Quick-Striding		inglese
+caratteristica equip	Quiet	Quiet		inglese
+caratteristica equip	Rebounding	Rebounding		inglese
+caratteristica equip	Recursive	Recursive		inglese
+caratteristica equip	Reinforced	Reinforced		inglese
+caratteristica equip	Reliable	Affidabile		acheron
+caratteristica equip	Reloading	Reloading		inglese
+caratteristica equip	Resilient	Resilient		inglese
+caratteristica equip	Resplendent	Resplendent		inglese
+caratteristica equip	Retractable	Retractable		inglese
+caratteristica equip	Returning	Ritornante		acheron
+caratteristica equip	Ricochet	Ricochet		inglese
+caratteristica equip	Scary	Scary		inglese
+caratteristica equip	Self-Healing	Self-Healing		inglese
+caratteristica equip	Serrated	Serrated		inglese
+caratteristica equip	Sharp	Sharp		inglese
+caratteristica equip	Sharpwing	Sharpwing		inglese
+caratteristica equip	Sheltering	Sheltering		inglese
+caratteristica equip	Shifting	Shifting		inglese
+caratteristica equip	Startling	Snervante		acheron
+caratteristica equip	Stellar	Stellar		inglese
+caratteristica equip	Stockpiled	Stockpiled		inglese
+caratteristica equip	Targeted	Targeted		inglese
+caratteristica equip	Timeslowing	Timeslowing		inglese
+caratteristica equip	Trusty	Trusty		inglese
+caratteristica equip	Truthseeking	Truthseeking		inglese
+caratteristica equip	Venomous	Venomous		inglese
+caratteristica equip	Versatile	Versatile		acheron
+caratteristica equip	Very Heavy	Molto Pesante		acheron
+caratteristica equip	Vigilant	Vigilant		inglese
+caratteristica equip	Vitreous	Vitreous		inglese
+caratteristica equip	Volleyed	Volleyed		inglese
+caratteristica equip	Wall-Crawling	Wall-Crawling		inglese
+caratteristica equip	Warded	Warded		inglese
+oggetto	Premium Bedroll	Premium Bedroll		inglese
+oggetto	Piper Whistle	Piper Whistle		inglese
+oggetto	Charging Quiver	Charging Quiver		inglese
+oggetto	Alistair’s Torch	Alistair’s Torch		inglese
+oggetto	Speaking Orbs	Speaking Orbs		inglese
+oggetto	Manacles	Manacles		inglese
+oggetto	Arcane Cloak	Arcane Cloak		inglese
+oggetto	Woven Net	Woven Net		inglese
+oggetto	Fire Jar	Fire Jar		inglese
+oggetto	Suspended Rod	Suspended Rod		inglese
+oggetto	Glamour Stone	Glamour Stone		inglese
+oggetto	Empty Chest	Empty Chest		inglese
+oggetto	Companion Case	Companion Case		inglese
+oggetto	Piercing Arrows	Piercing Arrows		inglese
+oggetto	Valorstone	Valorstone		inglese
+oggetto	Skeleton Key	Skeleton Key		inglese
+oggetto	Arcane Prism	Arcane Prism		inglese
+oggetto	Minor Stamina Potion Recipe	Minor Stamina Potion Recipe		inglese
+oggetto	Minor Health Potion Recipe	Minor Health Potion Recipe		inglese
+oggetto	Homing Compasses	Homing Compasses		inglese
+oggetto	Corrector Sprite	Corrector Sprite		inglese
+oggetto	Gecko Gloves	Gecko Gloves		inglese
+oggetto	Lorekeeper	Lorekeeper		inglese
+oggetto	Vial of Darksmoke Recipe	Vial of Darksmoke Recipe		inglese
+oggetto	Bloodstone	Bloodstone		inglese
+oggetto	Greatstone	Greatstone		inglese
+oggetto	Glider	Glider		inglese
+oggetto	Ring of Silence	Ring of Silence		inglese
+oggetto	Calming Pendant	Calming Pendant		inglese
+oggetto	Dual Flask	Dual Flask		inglese
+oggetto	Bag of Ficklesand	Bag of Ficklesand		inglese
+oggetto	Ring of Resistance	Ring of Resistance		inglese
+oggetto	Phoenix Feather	Phoenix Feather		inglese
+oggetto	Box of Many Goods	Box of Many Goods		inglese
+oggetto	Airblade Charm	Airblade Charm		inglese
+oggetto	Portal Seed	Portal Seed		inglese
+oggetto	Paragon’s Chain	Paragon’s Chain		inglese
+oggetto	Elusive Amulet	Elusive Amulet		inglese
+oggetto	Hopekeeper Locket	Hopekeeper Locket		inglese
+oggetto	Infinite Bag	Infinite Bag		inglese
+oggetto	Stride Relic	Stride Relic		inglese
+oggetto	Bolster Relic	Bolster Relic		inglese
+oggetto	Control Relic	Control Relic		inglese
+oggetto	Attune Relic	Attune Relic		inglese
+oggetto	Charm Relic	Charm Relic		inglese
+oggetto	Enlighten Relic	Enlighten Relic		inglese
+oggetto	Honing Relic	Honing Relic		inglese
+oggetto	Flickerfly Pendant	Flickerfly Pendant		inglese
+oggetto	Lakestrider Boots	Lakestrider Boots		inglese
+oggetto	Clay Companion	Clay Companion		inglese
+oggetto	Mythic Dust Recipe	Mythic Dust Recipe		inglese
+oggetto	Shard of Memory	Shard of Memory		inglese
+oggetto	Gem of Alacrity	Gem of Alacrity		inglese
+oggetto	Gem of Might	Gem of Might		inglese
+oggetto	Gem of Precision	Gem of Precision		inglese
+oggetto	Gem of Insight	Gem of Insight		inglese
+oggetto	Gem of Audacity	Gem of Audacity		inglese
+oggetto	Gem of Sagacity	Gem of Sagacity		inglese
+oggetto	Ring of Unbreakable Resolve	Ring of Unbreakable Resolve		inglese
+oggetto	Belt of Unity	Belt of Unity		inglese
+scorta	Stride Potion	Stride Potion		inglese
+scorta	Bolster Potion	Bolster Potion		inglese
+scorta	Control Potion	Control Potion		inglese
+scorta	Attune Potion	Attune Potion		inglese
+scorta	Charm Potion	Charm Potion		inglese
+scorta	Enlighten Potion	Enlighten Potion		inglese
+scorta	Minor Health Potion	Pozione di Guarigione Minore		acheron
+scorta	Minor Stamina Potion	Pozione di Recupero Minore		acheron
+scorta	Grindletooth Venom	Grindletooth Venom		inglese
+scorta	Varik Leaves	Varik Leaves		inglese
+scorta	Vial of Moondrip	Vial of Moondrip		inglese
+scorta	Unstable Arcane Shard	Unstable Arcane Shard		inglese
+scorta	Potion of Stability	Potion of Stability		inglese
+scorta	Improved Grindletooth Venom	Improved Grindletooth Venom		inglese
+scorta	Morphing Clay	Morphing Clay		inglese
+scorta	Vial of Darksmoke	Vial of Darksmoke		inglese
+scorta	Jumping Root	Jumping Root		inglese
+scorta	Snap Powder	Snap Powder		inglese
+scorta	Health Potion	Health Potion		inglese
+scorta	Stamina Potion	Stamina Potion		inglese
+scorta	Armor Stitcher	Armor Stitcher		inglese
+scorta	Gill Salve	Gill Salve		inglese
+scorta	Replication Parchment	Replication Parchment		inglese
+scorta	Improved Arcane Shard	Improved Arcane Shard		inglese
+scorta	Major Stride Potion	Major Stride Potion		inglese
+scorta	Major Bolster Potion	Major Bolster Potion		inglese
+scorta	Major Control Potion	Major Control Potion		inglese
+scorta	Major Attune Potion	Major Attune Potion		inglese
+scorta	Major Charm Potion	Major Charm Potion		inglese
+scorta	Major Enlighten Potion	Major Enlighten Potion		inglese
+scorta	Blood of the Yorgi	Blood of the Yorgi		inglese
+scorta	Homet’s Secret Potion	Homet’s Secret Potion		inglese
+scorta	Redthorn Saliva	Redthorn Saliva		inglese
+scorta	Channelstone	Channelstone		inglese
+scorta	Mythic Dust	Mythic Dust		inglese
+scorta	Acidpaste	Acidpaste		inglese
+scorta	Hopehold Flare	Hopehold Flare		inglese
+scorta	Major Arcane Shard	Major Arcane Shard		inglese
+scorta	Featherbone	Featherbone		inglese
+scorta	Circle of the Void	Circle of the Void		inglese
+scorta	Dripfang Poison	Dripfang Poison		inglese
+scorta	Major Health Potion	Major Health Potion		inglese
+scorta	Major Stamina Potion	Major Stamina Potion		inglese
+scorta	Ogre Musk	Ogre Musk		inglese
+scorta	Wingsprout	Wingsprout		inglese
+scorta	Jar of Lost Voices	Jar of Lost Voices		inglese
+scorta	Dragonbloom Tea	Dragonbloom Tea		inglese
+scorta	Bridge Seed	Bridge Seed		inglese
+scorta	Sleeping Sap	Sleeping Sap		inglese
+scorta	Feast of Xuria	Feast of Xuria		inglese
+scorta	Bonding Honey	Bonding Honey		inglese
+scorta	Shrinking Potion	Shrinking Potion		inglese
+scorta	Growing Potion	Growing Potion		inglese
+scorta	Knowledge Stone	Knowledge Stone		inglese
+scorta	Sweet Moss	Sweet Moss		inglese
+scorta	Blinding Orb	Blinding Orb		inglese
+scorta	Death Tea	Death Tea		inglese
+scorta	Mirror of Marigold	Mirror of Marigold		inglese
+scorta	Stardrop	Stardrop		inglese
+oggetto	Caltrops	Caltrops		inglese
+oggetto	Grapnel	Grapnel		inglese
+oggetto	Ball Bearings	Ball Bearings		inglese
+oggetto	Box of Dragon Dust	Box of Dragon Dust		inglese
+oggetto	Nighthawker’s Ring	Nighthawker’s Ring		inglese
+oggetto	Elven Spyglass	Elven Spyglass		inglese
+oggetto	Gourmet Granules	Gourmet Granules		inglese
+oggetto	Collapsible Pole	Collapsible Pole		inglese
+oggetto	Blackwing Quill	Blackwing Quill		inglese
+oggetto	Silee’s Folding Knife	Silee’s Folding Knife		inglese
+oggetto	Windup Toy	Windup Toy		inglese
+oggetto	Loaded Dice	Loaded Dice		inglese
+oggetto	Hollowbark Horn	Hollowbark Horn		inglese
+oggetto	Self-Tying Rope	Self-Tying Rope		inglese
+oggetto	Thief’s Compass	Thief’s Compass		inglese
+oggetto	Traveler’s Bell	Traveler’s Bell		inglese
+oggetto	Mandragorian Torch	Mandragorian Torch		inglese
+oggetto	Boots of Supple Mystique	Boots of Supple Mystique		inglese
+oggetto	Zephyr’s Jar	Zephyr’s Jar		inglese
+oggetto	Returning Ring	Returning Ring		inglese
+oggetto	Kingfisher’s Net	Kingfisher’s Net		inglese
+oggetto	Titan’s Girdle	Titan’s Girdle		inglese
+oggetto	Iron Veil	Iron Veil		inglese
+oggetto	Furball Bag	Furball Bag		inglese
+oggetto	Whisperstep Anklet	Whisperstep Anklet		inglese
+oggetto	Enchanter’s Loupe	Enchanter’s Loupe		inglese
+oggetto	Escher’s Mirrorball	Escher’s Mirrorball		inglese
+oggetto	Cheater’s Coin	Cheater’s Coin		inglese
+oggetto	Gravewarden’s Bell	Gravewarden’s Bell		inglese
+oggetto	Reliquary of the Sightless Saint	Reliquary of the Sightless Saint		inglese
+oggetto	Map of Revelation	Map of Revelation		inglese
+oggetto	Dagginae’s Obsidian Slate	Dagginae’s Obsidian Slate		inglese
+oggetto	Gadiman’s Backpack	Gadiman’s Backpack		inglese
+oggetto	Eclipse Coin	Eclipse Coin		inglese
+oggetto	Sorcerer’s Hat	Sorcerer’s Hat		inglese
+oggetto	Ghoulskin Gloves	Ghoulskin Gloves		inglese
+oggetto	Gloves of Alacrity	Gloves of Alacrity		inglese
+oggetto	Insomniac’s Periapt	Insomniac’s Periapt		inglese
+oggetto	Wildrider’s Saddle	Wildrider’s Saddle		inglese
+oggetto	Soul-Twin Circlets	Soul-Twin Circlets		inglese
+oggetto	Namer’s Oracle	Namer’s Oracle		inglese
+oggetto	Crucible Frames	Crucible Frames		inglese
+oggetto	Two-Faced Aegis Brooch	Two-Faced Aegis Brooch		inglese
+oggetto	Knockback Bracelets	Knockback Bracelets		inglese
+oggetto	Force Disc	Force Disc		inglese
+oggetto	Molepaw Mittens	Molepaw Mittens		inglese
+oggetto	Timekeeper’s Pendant	Timekeeper’s Pendant		inglese
+oggetto	Iron Dagger Pendant	Iron Dagger Pendant		inglese
+oggetto	Collar of Ascendancy	Collar of Ascendancy		inglese
+oggetto	Temporal Sanctuary	Temporal Sanctuary		inglese
+oggetto	Hero’s Helm	Hero’s Helm		inglese
+oggetto	Rings of Friendship	Rings of Friendship		inglese
+oggetto	Rings of Camaraderie	Rings of Camaraderie		inglese
+oggetto	Rings of Alliance	Rings of Alliance		inglese
+oggetto	Phobophage’s Circlet	Phobophage’s Circlet		inglese
+oggetto	Quillshawl	Quillshawl		inglese
+oggetto	Warp Pendant	Warp Pendant		inglese
+oggetto	Portal Frames	Portal Frames		inglese
+oggetto	Communion Relic	Communion Relic		inglese
+oggetto	Augur’s Relic	Augur’s Relic		inglese
+scorta	Warding Candle	Warding Candle		inglese
+scorta	Iridian Dust	Iridian Dust		inglese
+scorta	Verglasian Seed	Verglasian Seed		inglese
+scorta	Cupbearer’s Bezoar	Cupbearer’s Bezoar		inglese
+scorta	Mossmantle Potion	Mossmantle Potion		inglese
+scorta	Lyrebird Lozenge	Lyrebird Lozenge		inglese
+scorta	Vial of Featherfall	Vial of Featherfall		inglese
+scorta	Chimeric Saliva	Chimeric Saliva		inglese
+scorta	Packet of Space Dust	Packet of Space Dust		inglese
+scorta	Pipeweed	Pipeweed		inglese
+scorta	Deathseer’s Powder	Deathseer’s Powder		inglese
+scorta	Slayer’s Salt	Slayer’s Salt		inglese
+scorta	Yakamel Milk	Yakamel Milk		inglese
+scorta	Glowmoss Mushroom	Glowmoss Mushroom		inglese
+scorta	Red Ooze Oil	Red Ooze Oil		inglese
+scorta	Instant Camp	Instant Camp		inglese
+scorta	Bundle of Spiderlegs	Bundle of Spiderlegs		inglese
+scorta	Ciscan Fog Bottle	Ciscan Fog Bottle		inglese
+scorta	Snapthorn Seed	Snapthorn Seed		inglese
+scorta	Sprite Bottle	Sprite Bottle		inglese
+scorta	Gravity Bomb	Gravity Bomb		inglese
+scorta	Gossip Flower	Gossip Flower		inglese
+scorta	Displacement Token	Displacement Token		inglese
+scorta	Night Hag’s Dust	Night Hag’s Dust		inglese
+scorta	Self-Sewing Thread	Self-Sewing Thread		inglese
+scorta	Stonemason’s Fortune	Stonemason’s Fortune		inglese
+scorta	Mnemonic Potion	Mnemonic Potion		inglese
+scorta	Salamander Salve	Salamander Salve		inglese
+scorta	Sunlight Orb	Sunlight Orb		inglese
+scorta	Moonlight Orb	Moonlight Orb		inglese
+scorta	Midas Flask	Midas Flask		inglese
+scorta	Staff of Reversal	Staff of Reversal		inglese
+scorta	Berserker’s Brew	Berserker’s Brew		inglese
+scorta	Emberite Shard	Emberite Shard		inglese
+scorta	Arcticite Shard	Arcticite Shard		inglese
+scorta	Fulgurite Shard	Fulgurite Shard		inglese
+scorta	Demiurge’s Draught	Demiurge’s Draught		inglese
+scorta	Cockerel Claw Tea	Cockerel Claw Tea		inglese
+scorta	Potion of Vigilance	Potion of Vigilance		inglese
+scorta	Cacophonous Concoction	Cacophonous Concoction		inglese
+scorta	Nightmare Mead	Nightmare Mead		inglese
+scorta	Stake of Abjuration	Stake of Abjuration		inglese
+scorta	Psychopomp’s Shroud	Psychopomp’s Shroud		inglese
+scorta	Phial of Deep Ink	Phial of Deep Ink		inglese
+scorta	Mesmer’s Tonic	Mesmer’s Tonic		inglese
+scorta	Invisibility Potion	Invisibility Potion		inglese
+scorta	Formoid Serum	Formoid Serum		inglese
+scorta	Steelskin Salve	Steelskin Salve		inglese
+scorta	Godling’s Pomelo	Godling’s Pomelo		inglese
+scorta	Snakeskin Spirit	Snakeskin Spirit		inglese
+scorta	Magic-User’s Malison	Magic-User’s Malison		inglese
+scorta	Quintessential Severant	Quintessential Severant		inglese
+scorta	Mask of the Echoed Self	Mask of the Echoed Self		inglese
+scorta	Necroprancer’s Bell	Necroprancer’s Bell		inglese
+scorta	Drakemantle	Drakemantle		inglese
+scorta	Gambler’s Fallacy	Gambler’s Fallacy		inglese
+scorta	Lionheart Tonic	Lionheart Tonic		inglese
+scorta	Tears of the Undying Hero	Tears of the Undying Hero		inglese
+scorta	Featherstep Potion	Featherstep Potion		inglese
+scorta	Sun Tree Sap	Sun Tree Sap		inglese
+scorta	Green Ooze Oil	Green Ooze Oil		inglese
+carta dominio	Rune Ward	Sigillo Runico	Arcano 1	acheron
+carta dominio	Unleash Chaos	Scatenare il Caos	Arcano 1	acheron
+carta dominio	Wall Walk	Camminare sui Muri	Arcano 1	acheron
+carta dominio	Cinder Grasp	Tocco delle Braci	Arcano 2	acheron
+carta dominio	Floating Eye	Occhio Fluttuante	Arcano 2	acheron
+carta dominio	Counterspell	Contromagia	Arcano 3	acheron
+carta dominio	Flight	Volare	Arcano 3	acheron
+carta dominio	Blink Out	Intermittenza	Arcano 4	acheron
+carta dominio	Preservation Blast	Deflagrazione Protettrice	Arcano 4	acheron
+carta dominio	Chain Lightning	Fulmine a Catena	Arcano 5	acheron
+carta dominio	Premonition	Premonizione	Arcano 5	acheron
+carta dominio	Rift Walker	Passabreccia	Arcano 6	acheron
+carta dominio	Telekinesis	Telecinesi	Arcano 6	acheron
+carta dominio	Arcana-Touched	Padronanza dell'Arcano	Arcano 7	acheron
+carta dominio	Cloaking Blast	Esplosione Ammantante	Arcano 7	acheron
+carta dominio	Arcane Reflection	Riflessione Arcana	Arcano 8	acheron
+carta dominio	Confusing Aura	Aura di Confusione	Arcano 8	acheron
+carta dominio	Earthquake	Terremoto	Arcano 9	acheron
+carta dominio	Sensory Projection	Proiezione Sensoriale	Arcano 9	acheron
+carta dominio	Adjust Reality	Piegare la Realtà	Arcano 10	acheron
+carta dominio	Falling Sky	Frattura Celeste	Arcano 10	acheron
+carta dominio	Book of Ava	Tomo di Ava	Codice 1	acheron
+carta dominio	Book of Illiat	Tomo di Illiat	Codice 1	acheron
+carta dominio	Book of Tyfar	Tomo di Tyfar	Codice 1	acheron
+carta dominio	Book of Sitil	Tomo di Sitil	Codice 2	acheron
+carta dominio	Book of Vagras	Tomo di Vagras	Codice 2	acheron
+carta dominio	Book of Korvax	Tomo di Korvax	Codice 3	acheron
+carta dominio	Book of Norai	Tomo di Norai	Codice 3	acheron
+carta dominio	Book of Exota	Tomo di Exota	Codice 4	acheron
+carta dominio	Book of Grynn	Tomo di Grynn	Codice 4	acheron
+carta dominio	Manifest Wall	Evocare Muraglia	Codice 5	acheron
+carta dominio	Teleport	Teletrasporto	Codice 5	acheron
+carta dominio	Banish	Esilio	Codice 6	acheron
+carta dominio	Sigil of Retribution	Sigillo del Castigo	Codice 6	acheron
+carta dominio	Book of Homet	Tomo di Homet	Codice 7	acheron
+carta dominio	Codex-Touched	Padronanza del Codice	Codice 7	acheron
+carta dominio	Book of Vyola	Tomo di Vyola	Codice 8	acheron
+carta dominio	Safe Haven	Rifugio Sicuro	Codice 8	acheron
+carta dominio	Book of Ronin	Tomo di Ronin	Codice 9	acheron
+carta dominio	Disintegration Wave	Onda Disgregatrice	Codice 9	acheron
+carta dominio	Book of Yarrow	Tomo di Yarrow	Codice 10	acheron
+carta dominio	Transcendent Union	Unione Trascendente	Codice 10	acheron
+carta dominio	Deft Deceiver	Astuto Ingannatore	Grazia 1	acheron
+carta dominio	Enrapture	Fascinazione	Grazia 1	acheron
+carta dominio	Inspirational Words	Parole Ispiratrici	Grazia 1	acheron
+carta dominio	Tell No Lies	Nessuna Menzogna	Grazia 2	acheron
+carta dominio	Troublemaker	Piantagrane	Grazia 2	acheron
+carta dominio	Hypnotic Shimmer	Scintillio Ipnotico	Grazia 3	acheron
+carta dominio	Invisibility	Invisibilità	Grazia 3	acheron
+carta dominio	Soothing Speech	Parole di Conforto	Grazia 4	acheron
+carta dominio	Through Your Eyes	Attraverso i Tuoi Occhi	Grazia 4	acheron
+carta dominio	Thought Delver	Lettura della Mente	Grazia 5	acheron
+carta dominio	Words of Discord	Voce della Discordia	Grazia 5	acheron
+carta dominio	Never Upstaged	Insuperabile	Grazia 6	acheron
+carta dominio	Share the Burden	Condividere l'Onere	Grazia 6	acheron
+carta dominio	Endless Charisma	Carisma Infinito	Grazia 7	acheron
+carta dominio	Grace-Touched	Padronanza della Grazia	Grazia 7	acheron
+carta dominio	Astral Projection	Proiezione Astrale	Grazia 8	acheron
+carta dominio	Mass Enrapture	Affascinare le Masse	Grazia 8	acheron
+carta dominio	Copycat	Imitazione	Grazia 9	acheron
+carta dominio	Master of the Craft	Segreti del Mestiere	Grazia 9	acheron
+carta dominio	Encore	Bis	Grazia 10	acheron
+carta dominio	Notorious	Famigerato	Grazia 10	acheron
+carta dominio	Get Back Up	Rinforzo	Lame 1	acheron
+carta dominio	Not Good Enough	Non È Abbastanza	Lame 1	acheron
+carta dominio	Whirlwind	Turbine	Lame 1	acheron
+carta dominio	A Soldier’s Bond	Cameratismo	Lame 2	acheron
+carta dominio	Reckless	Spericolato	Lame 2	acheron
+carta dominio	Scramble	Mischiare le Carte	Lame 3	acheron
+carta dominio	Versatile Fighter	Combattente Versatile	Lame 3	acheron
+carta dominio	Deadly Focus	Focus Letale	Lame 4	acheron
+carta dominio	Fortified Armor	Armatura Rinforzata	Lame 4	acheron
+carta dominio	Champion’s Edge	Vantaggio del Campione	Lame 5	acheron
+carta dominio	Vitality	Vitalità	Lame 5	acheron
+carta dominio	Battle-Hardened	Temprato dalla Battaglia	Lame 6	acheron
+carta dominio	Rage Up	Infuriarsi	Lame 6	acheron
+carta dominio	Blade-Touched	Padronanza della Lama	Lame 7	acheron
+carta dominio	Glancing Blow	Colpo di Striscio	Lame 7	acheron
+carta dominio	Battle Cry	Grido di Battaglia	Lame 8	acheron
+carta dominio	Frenzy	Frenesia	Lame 8	acheron
+carta dominio	Gore and Glory	Sangue e Gloria	Lame 9	acheron
+carta dominio	Reaper’s Strike	Fendente del Mietitore	Lame 9	acheron
+carta dominio	Battle Monster	Mastino della Guerra	Lame 10	acheron
+carta dominio	Onslaught	Massacro	Lame 10	acheron
+carta dominio	Pick and Pull	Rapidità di Mano	Mezzanotte 1	acheron
+carta dominio	Rain of Blades	Pioggia di Lame	Mezzanotte 1	acheron
+carta dominio	Uncanny Disguise	Travestimento Perfetto	Mezzanotte 1	acheron
+carta dominio	Midnight Spirit	Spirito di Mezzanotte	Mezzanotte 2	acheron
+carta dominio	Shadowbind	Legacci dell'Ombra	Mezzanotte 2	acheron
+carta dominio	Chokehold	Strangolare	Mezzanotte 3	acheron
+carta dominio	Veil of Night	Velo Notturno	Mezzanotte 3	acheron
+carta dominio	Stealth Expertise	Perizia Furtiva	Mezzanotte 4	acheron
+carta dominio	Glyph of Nightfall	Punto Debole	Mezzanotte 4	acheron
+carta dominio	Hush	Silenzio	Mezzanotte 5	acheron
+carta dominio	Phantom Retreat	Ritirata Fantasma	Mezzanotte 5	acheron
+carta dominio	Dark Whispers	Oscuri Bisbigli	Mezzanotte 6	acheron
+carta dominio	Mass Disguise	Travestimento di Massa	Mezzanotte 6	acheron
+carta dominio	Midnight-Touched	Padronanza della Mezzanotte	Mezzanotte 7	acheron
+carta dominio	Vanishing Dodge	Schivata Evanescente	Mezzanotte 7	acheron
+carta dominio	Shadowhunter	Caccia Notturna	Mezzanotte 8	acheron
+carta dominio	Spellcharge	Carica Magica	Mezzanotte 8	acheron
+carta dominio	Night Terror	Terrore Notturno	Mezzanotte 9	acheron
+carta dominio	Twilight Toll	Rintocco del Crepuscolo	Mezzanotte 9	acheron
+carta dominio	Eclipse	Eclissi	Mezzanotte 10	acheron
+carta dominio	Specter of the Dark	Spettro nel Buio	Mezzanotte 10	acheron
+carta dominio	Deft Maneuvers	Manovre Evasive	Ossa 1	acheron
+carta dominio	I See It Coming	In Arrivo	Ossa 1	acheron
+carta dominio	Untouchable	Intoccabile	Ossa 1	acheron
+carta dominio	Ferocity	Ferocia	Ossa 2	acheron
+carta dominio	Strategic Approach	Approccio Strategico	Ossa 2	acheron
+carta dominio	Brace	Risolutezza	Ossa 3	acheron
+carta dominio	Tactician	Tattiche	Ossa 3	acheron
+carta dominio	Boost	Lanciami!	Ossa 4	acheron
+carta dominio	Redirect	Ritorcere	Ossa 4	acheron
+carta dominio	Know Thy Enemy	Conosci il Tuo Nemico	Ossa 5	acheron
+carta dominio	Signature Move	Mossa Distintiva	Ossa 5	acheron
+carta dominio	Rapid Riposte	Botta e Risposta	Ossa 6	acheron
+carta dominio	Recovery	Recupero	Ossa 6	acheron
+carta dominio	Bone-Touched	Padronanza delle Ossa	Ossa 7	acheron
+carta dominio	Cruel Precision	Precisione Crudele	Ossa 7	acheron
+carta dominio	Breaking Blow	Fendente Frantumatore	Ossa 8	acheron
+carta dominio	Wrangle	Adunata	Ossa 8	acheron
+carta dominio	On the Brink	Al Limite	Ossa 9	acheron
+carta dominio	Splintering Strike	Colpo Frammentante	Ossa 9	acheron
+carta dominio	Deathrun	Corsa di Morte	Ossa 10	acheron
+carta dominio	Swift Step	Passo Lesto	Ossa 10	acheron
+carta dominio	Gifted Tracker	Segugio Infallibile	Saggezza 1	acheron
+carta dominio	Nature’s Tongue	Lingua della Natura	Saggezza 1	acheron
+carta dominio	Vicious Entangle	Rovi Maligni	Saggezza 1	acheron
+carta dominio	Conjure Swarm	Evoca Sciame	Saggezza 2	acheron
+carta dominio	Natural Familiar	Famiglio della Natura	Saggezza 2	acheron
+carta dominio	Corrosive Projectile	Dardo Corrosivo	Saggezza 3	acheron
+carta dominio	Towering Stalk	Stelo Torreggiante	Saggezza 3	acheron
+carta dominio	Death Grip	Stretta Letale	Saggezza 4	acheron
+carta dominio	Healing Field	Prato del Risanamento	Saggezza 4	acheron
+carta dominio	Thorn Skin	Pelle di Spine	Saggezza 5	acheron
+carta dominio	Wild Fortress	Fortezza della Selva	Saggezza 5	acheron
+carta dominio	Conjured Steeds	Evoca Destrieri	Saggezza 6	acheron
+carta dominio	Forager	Foraggiare	Saggezza 6	acheron
+carta dominio	Sage-Touched	Padronanza della Saggezza	Saggezza 7	acheron
+carta dominio	Wild Surge	Impeto Selvaggio	Saggezza 7	acheron
+carta dominio	Forest Sprites	Spiriti della Foresta	Saggezza 8	acheron
+carta dominio	Rejuvenation Barrier	Barriera di Rinnovamento	Saggezza 8	acheron
+carta dominio	Fane of the Wilds	Santuario della Natura	Saggezza 9	acheron
+carta dominio	Plant Dominion	Dominio Vegetale	Saggezza 9	acheron
+carta dominio	Force of Nature	Forza della Natura	Saggezza 10	acheron
+carta dominio	Tempest	Tempesta	Saggezza 10	acheron
+carta dominio	Bolt Beacon	Dardo Tracciante	Splendore 1	acheron
+carta dominio	Mending Touch	Tocco Risanatore	Splendore 1	acheron
+carta dominio	Reassurance	Rassicurare	Splendore 1	acheron
+carta dominio	Final Words	Ultime Parole	Splendore 2	acheron
+carta dominio	Healing Hands	Mani Guaritrici	Splendore 2	acheron
+carta dominio	Second Wind	Rinvigorire	Splendore 3	acheron
+carta dominio	Voice of Reason	Voce della Ragione	Splendore 3	acheron
+carta dominio	Divination	Divinazione	Splendore 4	acheron
+carta dominio	Life Ward	Salvaguardia	Splendore 4	acheron
+carta dominio	Shape Material	Plasmare	Splendore 5	acheron
+carta dominio	Smite	Castigo	Splendore 5	acheron
+carta dominio	Restoration	Ristorare	Splendore 6	acheron
+carta dominio	Zone of Protection	Aura di Protezione	Splendore 6	acheron
+carta dominio	Healing Strike	Colpo Risanante	Splendore 7	acheron
+carta dominio	Splendor-Touched	Padronanza dello Splendore	Splendore 7	acheron
+carta dominio	Shield Aura	Scudo Magico	Splendore 8	acheron
+carta dominio	Stunning Sunlight	Bagliore Solare	Splendore 8	acheron
+carta dominio	Overwhelming Aura	Aura Soverchiante	Splendore 9	acheron
+carta dominio	Salvation Beam	Bagliore di Salvezza	Splendore 9	acheron
+carta dominio	Invigoration	Ravvivare	Splendore 10	acheron
+carta dominio	Resurrection	Resurrezione	Splendore 10	acheron
+carta dominio	Blighting Strike	Blighting Strike	Dread 1	inglese
+carta dominio	Umbral Veil	Umbral Veil	Dread 1	inglese
+carta dominio	Voice of Dread	Voice of Dread	Dread 1	inglese
+carta dominio	Hideous Retribution	Hideous Retribution	Dread 2	inglese
+carta dominio	Siphon Essence	Siphon Essence	Dread 2	inglese
+carta dominio	Shared Trauma	Shared Trauma	Dread 3	inglese
+carta dominio	Terrify	Terrify	Dread 3	inglese
+carta dominio	Chains of Affliction	Chains of Affliction	Dread 4	inglese
+carta dominio	Summon Horror	Summon Horror	Dread 4	inglese
+carta dominio	Dire Strike	Dire Strike	Dread 5	inglese
+carta dominio	Spectral Mist	Spectral Mist	Dread 5	inglese
+carta dominio	Darkfire	Darkfire	Dread 6	inglese
+carta dominio	Jump Scare	Jump Scare	Dread 6	inglese
+carta dominio	Dread-Touched	Dread-Touched	Dread 7	inglese
+carta dominio	Wall of Hunger	Wall of Hunger	Dread 7	inglese
+carta dominio	Dark Army	Dark Army	Dread 8	inglese
+carta dominio	Eldritch Flesh	Eldritch Flesh	Dread 8	inglese
+carta dominio	Damnation	Damnation	Dread 9	inglese
+carta dominio	Savor the Anguish	Savor the Anguish	Dread 9	inglese
+carta dominio	Avatar of Terror	Avatar of Terror	Dread 10	inglese
+carta dominio	Invoke Torment	Invoke Torment	Dread 10	inglese
+carta dominio	Bare Bones	A Petto Nudo	Valore 1	acheron
+carta dominio	Forceful Push	Spinta Energica	Valore 1	acheron
+carta dominio	I Am Your Shield	Sono il Tuo Scudo	Valore 1	acheron
+carta dominio	Body Basher	A Peso Morto	Valore 2	acheron
+carta dominio	Bold Presence	Audacia	Valore 2	acheron
+carta dominio	Critical Inspiration	Ispirazione Tempestiva	Valore 3	acheron
+carta dominio	Lean on Me	Conta su di Me	Valore 3	acheron
+carta dominio	Goad Them On	Provocazione	Valore 4	acheron
+carta dominio	Support Tank	Bastione	Valore 4	acheron
+carta dominio	Armorer	Armaiolo	Valore 5	acheron
+carta dominio	Rousing Strike	Colpo Trascinante	Valore 5	acheron
+carta dominio	Inevitable	Ineluttabile	Valore 6	acheron
+carta dominio	Rise Up	In Piedi!	Valore 6	acheron
+carta dominio	Shrug It Off	Solo un Graffio	Valore 7	acheron
+carta dominio	Valor-Touched	Padronanza del Valore	Valore 7	acheron
+carta dominio	Full Surge	A Tutta Forza	Valore 8	acheron
+carta dominio	Ground Pound	Schianto Tellurico	Valore 8	acheron
+carta dominio	Hold the Line	Serrare i Ranghi	Valore 9	acheron
+carta dominio	Lead by Example	Guidarli con l'Esempio	Valore 9	acheron
+carta dominio	Unbreakable	Indistruttibile	Valore 10	acheron
+carta dominio	Unyielding Armor	Corazza Inviolabile	Valore 10	acheron
+avversario	Acid Burrower	Acid Burrower	Solo, Rango 1	inglese
+avversario	Adult Flickerfly	Adult Flickerfly	Solo, Rango 3	inglese
+avversario	Ahuizotl	Ahuizotl	Skulk, Rango 1	inglese
+avversario	Apprentice Assassin	Apprentice Assassin	Minion, Rango 2	inglese
+avversario	Arch-Necromancer	Arch-Necromancer	Leader, Rango 4	inglese
+avversario	Archer Guard	Archer Guard	Ranged, Rango 1	inglese
+avversario	Archer Squadron	Archer Squadron	Horde, Rango 2	inglese
+avversario	Archmage	Archmage	Solo, Rango 3	inglese
+avversario	Assassin Poisoner	Assassin Poisoner	Skulk, Rango 2	inglese
+avversario	Atototl	Atototl	Standard, Rango 1	inglese
+avversario	Banshee	Banshee	Skulk, Rango 2	inglese
+avversario	Basilisk	Basilisk	Standard, Rango 2	inglese
+avversario	Battle Box	Battle Box	Solo, Rango 2	inglese
+avversario	Bear	Bear	Bruiser, Rango 1	inglese
+avversario	Berserker Alpha	Berserker Alpha	Leader, Rango 2	inglese
+avversario	Berserker Initiate	Berserker Initiate	Standard, Rango 2	inglese
+avversario	Bladed Guard	Bladed Guard	Standard, Rango 1	inglese
+avversario	Brawny Zombie	Brawny Zombie	Bruiser, Rango 1	inglese
+avversario	Bugboar	Bugboar	Bruiser, Rango 1	inglese
+avversario	Catrin	Catrin	Social, Rango 3	inglese
+avversario	Cave Ogre	Cave Ogre	Solo, Rango 1	inglese
+avversario	Centaur Warden	Centaur Warden	Ranged, Rango 2	inglese
+avversario	Cephilith Abomination	Cephilith Abomination	Bruiser, Rango 4	inglese
+avversario	Cephilith Hatchling	Cephilith Hatchling	Minion, Rango 4	inglese
+avversario	Cephilith Novitiate	Cephilith Novitiate	Minion, Rango 4	inglese
+avversario	Cephilith Priest	Cephilith Priest	Leader, Rango 4	inglese
+avversario	Cephilith Titan	Cephilith Titan	Solo, Rango 4	inglese
+avversario	Chaos Skull	Chaos Skull	Ranged, Rango 2	inglese
+avversario	Chicken-Foot Hut	Chicken-Foot Hut	Bruiser, Rango 2	inglese
+avversario	Chimera	Chimera	Bruiser, Rango 3	inglese
+avversario	Cipactli	Cipactli	Solo, Rango 4	inglese
+avversario	Cloud Titan	Cloud Titan	Social, Rango 4	inglese
+avversario	Common Ruffian	Common Ruffian	Standard, Rango 1	inglese
+avversario	Conscript	Conscript	Minion, Rango 2	inglese
+avversario	Construct	Construct	Solo, Rango 1	inglese
+avversario	Courtesan	Courtesan	Social, Rango 2	inglese
+avversario	Courtier	Courtier	Social, Rango 1	inglese
+avversario	Crimson Lepus	Crimson Lepus	Solo, Rango 3	inglese
+avversario	Cryptimoth	Cryptimoth	Skulk, Rango 3	inglese
+avversario	Cult Adept	Cult Adept	Support, Rango 2	inglese
+avversario	Cult Fang	Cult Fang	Skulk, Rango 2	inglese
+avversario	Cult Initiate	Cult Initiate	Minion, Rango 2	inglese
+avversario	Cursed Merfolk	Cursed Merfolk	Standard, Rango 3	inglese
+avversario	Darkweave Crawler	Darkweave Crawler	Minion, Rango 1	inglese
+avversario	Darkweave Queen	Darkweave Queen	Solo, Rango 1	inglese
+avversario	Darkweave Spinner	Darkweave Spinner	Standard, Rango 1	inglese
+avversario	Darkweave Swarmlings	Darkweave Swarmlings	Horde, Rango 1	inglese
+avversario	Deep Dweller	Deep Dweller	Leader, Rango 3	inglese
+avversario	Deeproot Defender	Deeproot Defender	Bruiser, Rango 1	inglese
+avversario	Demon Lord Berzug	Demon Lord Berzug	Solo, Rango 4	inglese
+avversario	Demon of Avarice	Demon of Avarice	Support, Rango 3	inglese
+avversario	Demon of Despair	Demon of Despair	Skulk, Rango 3	inglese
+avversario	Demon of Hubris	Demon of Hubris	Leader, Rango 3	inglese
+avversario	Demon of Jealousy	Demon of Jealousy	Ranged, Rango 3	inglese
+avversario	Demon of Wrath	Demon of Wrath	Bruiser, Rango 3	inglese
+avversario	Demonic Hound Pack	Demonic Hound Pack	Horde, Rango 2	inglese
+avversario	Dire Bat	Dire Bat	Skulk, Rango 3	inglese
+avversario	Dire Pangolati	Dire Pangolati	Bruiser, Rango 2	inglese
+avversario	Dire Wolf	Dire Wolf	Skulk, Rango 1	inglese
+avversario	Doppelhound	Doppelhound	Skulk, Rango 2	inglese
+avversario	Dragon Knight	Dragon Knight	Bruiser, Rango 2	inglese
+avversario	Dragon Mother Mitera	Dragon Mother Mitera	Solo, Rango 4	inglese
+avversario	Drake	Drake	Skulk, Rango 3	inglese
+avversario	Dryad	Dryad	Leader, Rango 3	inglese
+avversario	Dullahan	Dullahan	Bruiser, Rango 3	inglese
+avversario	Electric Eels	Electric Eels	Horde, Rango 2	inglese
+avversario	Elemental Spark	Elemental Spark	Minion, Rango 3	inglese
+avversario	Elephant	Elephant	Bruiser, Rango 2	inglese
+avversario	Elite Soldier	Elite Soldier	Standard, Rango 2	inglese
+avversario	Elk	Elk	Skulk, Rango 1	inglese
+avversario	Entombed Cat Beast	Entombed Cat Beast	Solo, Rango 2	inglese
+avversario	Entombed Elite Guard	Entombed Elite Guard	Standard, Rango 2	inglese
+avversario	Entombed Empress	Entombed Empress	Leader, Rango 2	inglese
+avversario	Entombed Necropriest	Entombed Necropriest	Support, Rango 2	inglese
+avversario	Entombed Skin Beetles	Entombed Skin Beetles	Horde, Rango 2	inglese
+avversario	Entombed Stonemason	Entombed Stonemason	Minion, Rango 2	inglese
+avversario	Failed Experiment	Failed Experiment	Standard, Rango 2	inglese
+avversario	Falcon	Falcon	Skulk, Rango 1	inglese
+avversario	Fallen Shock Troop	Fallen Shock Troop	Minion, Rango 4	inglese
+avversario	Fallen Sorcerer	Fallen Sorcerer	Support, Rango 4	inglese
+avversario	Fallen Warlord: Realm-Breaker	Fallen Warlord: Realm-Breaker	Solo, Rango 4	inglese
+avversario	Fallen Warlord: Undefeated Champion	Fallen Warlord: Undefeated Champion	Solo, Rango 4	inglese
+avversario	Fellmounted Shadow King	Fellmounted Shadow King	Support, Rango 3	inglese
+avversario	Fire Titan	Fire Titan	Solo, Rango 3	inglese
+avversario	Fire Titan Warlord	Fire Titan Warlord	Leader, Rango 4	inglese
+avversario	Flock of Feather Fiends	Flock of Feather Fiends	Horde, Rango 2	inglese
+avversario	Fowlbear	Fowlbear	Bruiser, Rango 2	inglese
+avversario	Frost Titan	Frost Titan	Bruiser, Rango 3	inglese
+avversario	Fungispunj Sporeling	Fungispunj Sporeling	Minion, Rango 2	inglese
+avversario	Fungispunj Sporophore	Fungispunj Sporophore	Leader, Rango 2	inglese
+avversario	Gargantuan Sea Turtle	Gargantuan Sea Turtle	Solo, Rango 3	inglese
+avversario	Gargantuan War Machine	Gargantuan War Machine	Solo, Rango 4	inglese
+avversario	Gargoyle	Gargoyle	Bruiser, Rango 2	inglese
+avversario	Ghastly Legion	Ghastly Legion	Horde, Rango 4	inglese
+avversario	Giant Beastmaster	Giant Beastmaster	Leader, Rango 2	inglese
+avversario	Giant Brawler	Giant Brawler	Bruiser, Rango 2	inglese
+avversario	Giant Eagle	Giant Eagle	Skulk, Rango 2	inglese
+avversario	Giant Mosquitoes	Giant Mosquitoes	Horde, Rango 1	inglese
+avversario	Giant Octopus	Giant Octopus	Solo, Rango 2	inglese
+avversario	Giant Rat	Giant Rat	Minion, Rango 1	inglese
+avversario	Giant Recruit	Giant Recruit	Minion, Rango 2	inglese
+avversario	Giant Scorpion	Giant Scorpion	Bruiser, Rango 1	inglese
+avversario	Glass Snake	Glass Snake	Standard, Rango 1	inglese
+avversario	Gobstalker	Gobstalker	Solo, Rango 2	inglese
+avversario	Gorgon	Gorgon	Solo, Rango 2	inglese
+avversario	Greater Earth Elemental	Greater Earth Elemental	Bruiser, Rango 3	inglese
+avversario	Greater Water Elemental	Greater Water Elemental	Support, Rango 3	inglese
+avversario	Green Ooze	Green Ooze	Skulk, Rango 1	inglese
+avversario	Griffin	Griffin	Standard, Rango 4	inglese
+avversario	Grimmling Warband	Grimmling Warband	Horde, Rango 1	inglese
+avversario	Guahalan Alebrujo	Guahalan Alebrujo	Solo, Rango 2	inglese
+avversario	Guahalan Fang Lord	Guahalan Fang Lord	Leader, Rango 2	inglese
+avversario	Guahalan Shifter	Guahalan Shifter	Standard, Rango 2	inglese
+avversario	Guahalan Spirit Beast	Guahalan Spirit Beast	Minion, Rango 2	inglese
+avversario	Guahalan Spirit Singer	Guahalan Spirit Singer	Support, Rango 2	inglese
+avversario	Hallowed Archer	Hallowed Archer	Ranged, Rango 4	inglese
+avversario	Hallowed Choir	Hallowed Choir	Horde, Rango 4	inglese
+avversario	Hallowed Soldier	Hallowed Soldier	Minion, Rango 4	inglese
+avversario	Harbinger of Death	Harbinger of Death	Skulk, Rango 4	inglese
+avversario	Harbinger of Famine	Harbinger of Famine	Support, Rango 4	inglese
+avversario	Harbinger of Pestilence	Harbinger of Pestilence	Leader, Rango 4	inglese
+avversario	Harbinger of War	Harbinger of War	Bruiser, Rango 4	inglese
+avversario	Harpy	Harpy	Skulk, Rango 1	inglese
+avversario	Harrier	Harrier	Standard, Rango 1	inglese
+avversario	Head Guard	Head Guard	Leader, Rango 1	inglese
+avversario	Head Vampire	Head Vampire	Leader, Rango 3	inglese
+avversario	High Seraph	High Seraph	Leader, Rango 4	inglese
+avversario	Hill Titan	Hill Titan	Solo, Rango 2	inglese
+avversario	Hive Walker	Hive Walker	Standard, Rango 2	inglese
+avversario	Huge Green Ooze	Huge Green Ooze	Skulk, Rango 3	inglese
+avversario	Hydra	Hydra	Solo, Rango 3	inglese
+avversario	Jack-o’-Lantern	Jack-o’-Lantern	Minion, Rango 2	inglese
+avversario	Jagged Knife Bandit	Jagged Knife Bandit	Standard, Rango 1	inglese
+avversario	Jagged Knife Hexer	Jagged Knife Hexer	Support, Rango 1	inglese
+avversario	Jagged Knife Kneebreaker	Jagged Knife Kneebreaker	Bruiser, Rango 1	inglese
+avversario	Jagged Knife Lackey	Jagged Knife Lackey	Minion, Rango 1	inglese
+avversario	Jagged Knife Lieutenant	Jagged Knife Lieutenant	Leader, Rango 1	inglese
+avversario	Jagged Knife Shadow	Jagged Knife Shadow	Skulk, Rango 1	inglese
+avversario	Jagged Knife Sniper	Jagged Knife Sniper	Ranged, Rango 1	inglese
+avversario	Juvenile Flickerfly	Juvenile Flickerfly	Solo, Rango 2	inglese
+avversario	Kelpie	Kelpie	Skulk, Rango 1	inglese
+avversario	Knight of the Realm	Knight of the Realm	Leader, Rango 2	inglese
+avversario	Kraken	Kraken	Solo, Rango 4	inglese
+avversario	Lamia	Lamia	Skulk, Rango 3	inglese
+avversario	Lamplight Beguiler	Lamplight Beguiler	Skulk, Rango 3	inglese
+avversario	Landshark	Landshark	Bruiser, Rango 2	inglese
+avversario	Landshark Behemoth	Landshark Behemoth	Solo, Rango 2	inglese
+avversario	Manticore	Manticore	Solo, Rango 3	inglese
+avversario	Masked Thief	Masked Thief	Skulk, Rango 2	inglese
+avversario	Masque Muerte	Masque Muerte	Solo, Rango 1	inglese
+avversario	Master Assassin	Master Assassin	Leader, Rango 2	inglese
+avversario	Mechanorb	Mechanorb	Standard, Rango 1	inglese
+avversario	Merchant Baron	Merchant Baron	Social, Rango 2	inglese
+avversario	Minor Chaos Elemental	Minor Chaos Elemental	Solo, Rango 1	inglese
+avversario	Minor Demon	Minor Demon	Solo, Rango 1	inglese
+avversario	Minor Fire Elemental	Minor Fire Elemental	Solo, Rango 1	inglese
+avversario	Minor Treant	Minor Treant	Minion, Rango 1	inglese
+avversario	Minotaur Wrecker	Minotaur Wrecker	Bruiser, Rango 2	inglese
+avversario	Monarch	Monarch	Social, Rango 3	inglese
+avversario	Mortal Hunter	Mortal Hunter	Leader, Rango 2	inglese
+avversario	Mountain Troll	Mountain Troll	Solo, Rango 1	inglese
+avversario	Night Children	Night Children	Horde, Rango 3	inglese
+avversario	Oak Treant	Oak Treant	Bruiser, Rango 3	inglese
+avversario	Octopus	Octopus	Skulk, Rango 1	inglese
+avversario	Oracle of Doom	Oracle of Doom	Solo, Rango 4	inglese
+avversario	Outer Realms Abomination	Outer Realms Abomination	Bruiser, Rango 4	inglese
+avversario	Outer Realms Corrupter	Outer Realms Corrupter	Support, Rango 4	inglese
+avversario	Outer Realms Thrall	Outer Realms Thrall	Minion, Rango 4	inglese
+avversario	Owl Witch	Owl Witch	Support, Rango 4	inglese
+avversario	Pain Priest	Pain Priest	Social, Rango 3	inglese
+avversario	Panther	Panther	Skulk, Rango 1	inglese
+avversario	Patchwork Zombie Hulk	Patchwork Zombie Hulk	Solo, Rango 1	inglese
+avversario	Perfected Zombie	Perfected Zombie	Bruiser, Rango 4	inglese
+avversario	Petty Noble	Petty Noble	Social, Rango 1	inglese
+avversario	Phantom	Phantom	Standard, Rango 1	inglese
+avversario	Phoenix	Phoenix	Ranged, Rango 3	inglese
+avversario	Pirate Captain	Pirate Captain	Leader, Rango 1	inglese
+avversario	Pirate Raiders	Pirate Raiders	Horde, Rango 1	inglese
+avversario	Pirate Tough	Pirate Tough	Bruiser, Rango 1	inglese
+avversario	Plesiosaurus	Plesiosaurus	Standard, Rango 3	inglese
+avversario	Poltergeist	Poltergeist	Ranged, Rango 1	inglese
+avversario	Rabble Mawb	Rabble Mawb	Horde, Rango 1	inglese
+avversario	Ravenous Mockery	Ravenous Mockery	Standard, Rango 2	inglese
+avversario	Red Ooze	Red Ooze	Skulk, Rango 1	inglese
+avversario	Redcap Biters	Redcap Biters	Horde, Rango 1	inglese
+avversario	Redcap Breaker	Redcap Breaker	Bruiser, Rango 1	inglese
+avversario	Redcap Butcher	Redcap Butcher	Standard, Rango 1	inglese
+avversario	Redcap Candlemaker	Redcap Candlemaker	Leader, Rango 1	inglese
+avversario	Redcap Skinner	Redcap Skinner	Minion, Rango 1	inglese
+avversario	Roc	Roc	Solo, Rango 3	inglese
+avversario	Rotted Zombie	Rotted Zombie	Minion, Rango 1	inglese
+avversario	Royal Advisor	Royal Advisor	Social, Rango 2	inglese
+avversario	Ruby Dragon	Ruby Dragon	Standard, Rango 4	inglese
+avversario	Rugaru	Rugaru	Solo, Rango 1	inglese
+avversario	Rust Eater	Rust Eater	Standard, Rango 2	inglese
+avversario	Sandwyrm	Sandwyrm	Bruiser, Rango 3	inglese
+avversario	Sawtoothed Gillbeast	Sawtoothed Gillbeast	Standard, Rango 1	inglese
+avversario	Scarecrow	Scarecrow	Standard, Rango 2	inglese
+avversario	Secret-Keeper	Secret-Keeper	Leader, Rango 2	inglese
+avversario	Sellsword	Sellsword	Minion, Rango 1	inglese
+avversario	Severed Shadow	Severed Shadow	Minion, Rango 4	inglese
+avversario	Shambling Zombie	Shambling Zombie	Standard, Rango 1	inglese
+avversario	Shapeshifting Fiend	Shapeshifting Fiend	Social, Rango 3	inglese
+avversario	Shapeshifting Fiend Revealed	Shapeshifting Fiend Revealed	Solo, Rango 3	inglese
+avversario	Shark	Shark	Bruiser, Rango 2	inglese
+avversario	Siren	Siren	Skulk, Rango 2	inglese
+avversario	Skeleton Archer	Skeleton Archer	Ranged, Rango 1	inglese
+avversario	Skeleton Dredge	Skeleton Dredge	Minion, Rango 1	inglese
+avversario	Skeleton Knight	Skeleton Knight	Bruiser, Rango 1	inglese
+avversario	Skeleton Warrior	Skeleton Warrior	Standard, Rango 1	inglese
+avversario	Soul-Shattered Mage	Soul-Shattered Mage	Solo, Rango 1	inglese
+avversario	Spectral Archer	Spectral Archer	Ranged, Rango 2	inglese
+avversario	Spectral Captain	Spectral Captain	Leader, Rango 2	inglese
+avversario	Spectral Guardian	Spectral Guardian	Standard, Rango 2	inglese
+avversario	Spellblade	Spellblade	Leader, Rango 1	inglese
+avversario	Spellbound Armor	Spellbound Armor	Bruiser, Rango 1	inglese
+avversario	Sprite	Sprite	Minion, Rango 2	inglese
+avversario	Spy	Spy	Social, Rango 2	inglese
+avversario	Stag Knight	Stag Knight	Standard, Rango 3	inglese
+avversario	Stone Titan	Stone Titan	Solo, Rango 2	inglese
+avversario	Stonewraith	Stonewraith	Skulk, Rango 2	inglese
+avversario	Storm Titan	Storm Titan	Solo, Rango 3	inglese
+avversario	Supreme Demiurge Adonix	Supreme Demiurge Adonix	Solo, Rango 4	inglese
+avversario	Swarm of Rats	Swarm of Rats	Horde, Rango 1	inglese
+avversario	Sylvan Soldier	Sylvan Soldier	Standard, Rango 1	inglese
+avversario	Tangle Bramble	Tangle Bramble	Minion, Rango 1	inglese
+avversario	Tangle Bramble Swarm	Tangle Bramble Swarm	Horde, Rango 1	inglese
+avversario	Temporal Enforcer	Temporal Enforcer	Bruiser, Rango 4	inglese
+avversario	Tiny Green Ooze	Tiny Green Ooze	Skulk, Rango 1	inglese
+avversario	Tiny Red Ooze	Tiny Red Ooze	Skulk, Rango 1	inglese
+avversario	Treant Sapling	Treant Sapling	Minion, Rango 3	inglese
+avversario	Triceratops	Triceratops	Bruiser, Rango 2	inglese
+avversario	Tyrannosaurus	Tyrannosaurus	Bruiser, Rango 2	inglese
+avversario	Unicorn	Unicorn	Standard, Rango 3	inglese
+avversario	Urco	Urco	Standard, Rango 2	inglese
+avversario	Valdenhax	Valdenhax	Leader, Rango 2	inglese
+avversario	Vampire	Vampire	Standard, Rango 3	inglese
+avversario	Vampire Bat Swarm	Vampire Bat Swarm	Horde, Rango 3	inglese
+avversario	Vampire Lord	Vampire Lord	Solo, Rango 3	inglese
+avversario	Vault Guardian Gaoler	Vault Guardian Gaoler	Support, Rango 3	inglese
+avversario	Vault Guardian Sentinel	Vault Guardian Sentinel	Bruiser, Rango 3, nel manuale ITA è condottiero	inglese
+avversario	Vault Guardian Turret	Vault Guardian Turret	Ranged, Rango 3	inglese
+avversario	Viper	Viper	Minion, Rango 1	inglese
+avversario	Viscera Sucker	Viscera Sucker	Skulk, Rango 3	inglese
+avversario	Volcanic Dragon: Ashen Tyrant	Volcanic Dragon: Ashen Tyrant	Solo, Rango 4	inglese
+avversario	Volcanic Dragon: Molten Scourge	Volcanic Dragon: Molten Scourge	Solo, Rango 4	inglese
+avversario	Volcanic Dragon: Obsidian Predator	Volcanic Dragon: Obsidian Predator	Solo, Rango 4	inglese
+avversario	War Wizard	War Wizard	Ranged, Rango 2	inglese
+avversario	Water Mother	Water Mother	Solo, Rango 4	inglese
+avversario	Waxwork Creation	Waxwork Creation	Solo, Rango 1	inglese
+avversario	Weaponmaster	Weaponmaster	Bruiser, Rango 1	inglese
+avversario	Whisper Wraith	Whisper Wraith	Skulk, Rango 3	inglese
+avversario	Will-o’-the-Wisps	Will-o’-the-Wisps	Horde, Rango 1	inglese
+avversario	Wyrmfiend	Wyrmfiend	Minion, Rango 4	inglese
+avversario	Wyrmlings	Wyrmlings	Horde, Rango 4	inglese
+avversario	Wyvern	Wyvern	Standard, Rango 3	inglese
+avversario	Xero the Castle Killer	Xero the Castle Killer	Solo, Rango 4	inglese
+avversario	Young Dryad	Young Dryad	Leader, Rango 1	inglese
+avversario	Young Fire Dragon	Young Fire Dragon	Solo, Rango 3	inglese
+avversario	Young Ice Dragon	Young Ice Dragon	Solo, Rango 3	inglese
+avversario	Yufo	Yufo	Social, Rango 1	inglese
+avversario	Zombie Legion	Zombie Legion	Horde, Rango 4	inglese
+avversario	Zombie Pack	Zombie Pack	Horde, Rango 1	inglese
+ambiente	Abandoned Grove	Abandoned Grove	Exploration, Rango 1	inglese
+ambiente	Abandoned Mine	Abandoned Mine	Traversal, Rango 1	inglese
+ambiente	Ambushed	Ambushed	Event, Rango 1	inglese
+ambiente	Ambushers	Ambushers	Event, Rango 1	inglese
+ambiente	Archmage’s Tower	Archmage’s Tower	Exploration, Rango 3	inglese
+ambiente	Astral Realm	Astral Realm	Traversal, Rango 3	inglese
+ambiente	Beach Day	Beach Day	Social, Rango 2	inglese
+ambiente	Burning Heart of the Woods	Burning Heart of the Woods	Exploration, Rango 3	inglese
+ambiente	Bustling Marketplace	Bustling Marketplace	Social, Rango 1	inglese
+ambiente	Castle Siege	Castle Siege	Event, Rango 3	inglese
+ambiente	Chaos Realm	Chaos Realm	Traversal, Rango 4	inglese
+ambiente	City of Portals	City of Portals	Social, Rango 4	inglese
+ambiente	Cliffside Ascent	Cliffside Ascent	Traversal, Rango 1	inglese
+ambiente	Corrupted Swamp	Corrupted Swamp	Traversal, Rango 1	inglese
+ambiente	Crystal Wasteland	Crystal Wasteland	Traversal, Rango 3	inglese
+ambiente	Cult Ritual	Cult Ritual	Event, Rango 2	inglese
+ambiente	Cursed Graveyard	Cursed Graveyard	Exploration, Rango 1	inglese
+ambiente	Deadly Dungeon	Deadly Dungeon	Exploration, Rango 2	inglese
+ambiente	Divine Usurpation	Divine Usurpation	Event, Rango 4	inglese
+ambiente	Dragon’s Lair	Dragon’s Lair	Exploration, Rango 3	inglese
+ambiente	Duel	Duel	Event, Rango 2	inglese
+ambiente	Grand Feast	Grand Feast	Social, Rango 1	inglese
+ambiente	Hallowed Temple	Hallowed Temple	Social, Rango 2	inglese
+ambiente	Haunted City	Haunted City	Exploration, Rango 2	inglese
+ambiente	Heist	Heist	Event, Rango 2	inglese
+ambiente	Hold the Line	Hold the Line	Event, Rango 1	inglese
+ambiente	Imperial Court	Imperial Court	Social, Rango 4	inglese
+ambiente	Local Festival	Local Festival	Social, Rango 1	inglese
+ambiente	Local Tavern	Local Tavern	Social, Rango 1	inglese
+ambiente	Masquerade Ball	Masquerade Ball	Social, Rango 2	inglese
+ambiente	Megastorm	Megastorm	Event, Rango 3	inglese
+ambiente	Moon Kingdom	Moon Kingdom	Exploration, Rango 4	inglese
+ambiente	Mountain Pass	Mountain Pass	Traversal, Rango 2	inglese
+ambiente	Necromancer’s Ossuary	Necromancer’s Ossuary	Exploration, Rango 4	inglese
+ambiente	Ocean Voyage	Ocean Voyage	Traversal, Rango 2	inglese
+ambiente	Outpost Town	Outpost Town	Social, Rango 1	inglese
+ambiente	Pitched Battle	Pitched Battle	Event, Rango 3	inglese
+ambiente	Raging River	Raging River	Traversal, Rango 1	inglese
+ambiente	Raiding Party	Raiding Party	Event, Rango 1	inglese
+ambiente	Realm of the Dead	Realm of the Dead	Traversal, Rango 4	inglese
+ambiente	Sunken Citadel	Sunken Citadel	Exploration, Rango 3	inglese
+ambiente	Time Court	Time Court	Event, Rango 4	inglese
+ambiente	Upscale Casino	Upscale Casino	Social, Rango 3	inglese
+ambiente	Vast Desert	Vast Desert	Traversal, Rango 2	inglese
+ambiente	Volcanic Eruption	Volcanic Eruption	Event, Rango 3	inglese
+ambiente	Witch’s Hut	Witch’s Hut	Exploration, Rango 2	inglese
+ambiente	Workshop	Workshop	Exploration, Rango 1	inglese
+avversario	Merchant	Merchant	Social, Rango 1	inglese
+caratteristica avversario	Group Attack	Group Attack	ricorrente (28 schede)	inglese
+caratteristica avversario	Terrifying	Terrifying	ricorrente (13 schede)	inglese
+caratteristica avversario	Double Strike	Double Strike	ricorrente (5 schede), nel manuale anche in altre forme	inglese
+caratteristica avversario	Overwhelm	Overwhelm	ricorrente (5 schede)	inglese
+caratteristica avversario	Slow	Slow	ricorrente (4 schede)	inglese
+caratteristica avversario	Mount	Mount	ricorrente (4 schede)	inglese
+caratteristica avversario	Swashbuckler	Swashbuckler	ricorrente (3 schede)	inglese
+caratteristica avversario	Flying	Flying	ricorrente (3 schede), nel manuale anche in altre forme	inglese
+caratteristica avversario	Specter	Specter	ricorrente (3 schede)	inglese
+caratteristica avversario	Acidic Form	Acidic Form	ricorrente (3 schede)	inglese
+caratteristica avversario	Split	Split	ricorrente (3 schede)	inglese
+caratteristica avversario	Trample	Trample	ricorrente (3 schede)	inglese
+caratteristica avversario	Unleash the Beast	Unleash the Beast	ricorrente (3 schede)	inglese
+caratteristica avversario	Eruption	Eruption	ricorrente (3 schede)	inglese
+caratteristica avversario	Relative Strength	Relative Strength	ricorrente (3 schede), nel manuale anche in altre forme	inglese
+caratteristica avversario	Surprise!	Surprise!	ricorrente (2 schede)	inglese
+caratteristica avversario	Crush	Crush	ricorrente (2 schede), nel manuale anche in altre forme	inglese
+caratteristica avversario	Pack Tactics	Pack Tactics	ricorrente (2 schede), nel manuale anche in altre forme	inglese
+caratteristica avversario	Grapple	Grapple	ricorrente (2 schede), nel manuale anche in altre forme	inglese
+caratteristica avversario	Envelop	Envelop	ricorrente (2 schede), nel manuale anche in altre forme	inglese
+caratteristica avversario	Scapegoat	Scapegoat	ricorrente (2 schede)	inglese
+caratteristica avversario	Ramp Up	Ramp Up	ricorrente (2 schede)	inglese
+caratteristica avversario	Death Quake	Death Quake	ricorrente (2 schede)	inglese
+caratteristica avversario	From Above	From Above	ricorrente (2 schede)	inglese
+caratteristica avversario	Horrifying	Horrifying	ricorrente (2 schede), nel manuale anche in altre forme	inglese
+caratteristica avversario	Battering Ram	Battering Ram	ricorrente (2 schede)	inglese
+caratteristica avversario	Tail Swipe	Tail Swipe	ricorrente (2 schede)	inglese
+caratteristica avversario	Bull Rush	Bull Rush	ricorrente (2 schede)	inglese
+caratteristica avversario	Pack Fury	Pack Fury	ricorrente (2 schede)	inglese
+caratteristica avversario	Berserker Rage	Berserker Rage	ricorrente (2 schede)	inglese
+caratteristica avversario	Mind Dance	Mind Dance	ricorrente (2 schede)	inglese
+caratteristica avversario	Hallucinatory Breath	Hallucinatory Breath	ricorrente (2 schede)	inglese
+caratteristica avversario	Tongue Attack	Tongue Attack	ricorrente (2 schede), nel manuale anche in altre forme	inglese
+caratteristica avversario	Devour	Devour	ricorrente (2 schede)	inglese
+caratteristica avversario	Psychic Blast	Psychic Blast	ricorrente (2 schede)	inglese
+caratteristica avversario	Double or Nothing	Double or Nothing	ricorrente (2 schede), nel manuale anche in altre forme	inglese
+caratteristica avversario	Lifesuck	Lifesuck	ricorrente (2 schede), nel manuale anche in altre forme	inglese
+caratteristica avversario	Regeneration	Regeneration	ricorrente (2 schede)	inglese
+caratteristica avversario	Avalanche	Avalanche	ricorrente (2 schede)	inglese
+caratteristica avversario	Divine Flight	Divine Flight	ricorrente (2 schede)	inglese
+caratteristica avversario	Fearsome	Fearsome	ricorrente (2 schede)	inglese
+caratteristica avversario	Doombringer	Doombringer	ricorrente (2 schede), nel manuale anche in altre forme	inglese
+caratteristica avversario	Collateral Damage	Collateral Damage	ricorrente (2 schede)	inglese
+caratteristica avversario	Reinforcements!	Reinforcements!	ricorrente (2 schede)	inglese
+privilegio di classe	Deadly Determination	Deadly Determination	Assassin, Hopeful	inglese
+privilegio di classe	Marked for Death	Marked for Death	Assassin, classe	inglese
+privilegio di classe	Get In & Get Out	Get In & Get Out	Assassin, classe	inglese
+privilegio di classe	Make a Scene	Sceneggiata	Bardo, Hopeful	acheron
+privilegio di classe	Rally	Chiamata a Raccolta	Bardo, classe	acheron
+privilegio di classe	Favored	Favored	Brawler, posture	inglese
+privilegio di classe	Invigorating	Invigorating	Brawler, posture	inglese
+privilegio di classe	Quick	Quick	Brawler, posture	inglese
+privilegio di classe	Reliable	Reliable	Brawler, posture	inglese
+privilegio di classe	Aggressive	Aggressive	Brawler, posture	inglese
+privilegio di classe	Anchored	Anchored	Brawler, posture	inglese
+privilegio di classe	Defensive	Defensive	Brawler, posture	inglese
+privilegio di classe	Otherworldly	Otherworldly	Brawler, posture	inglese
+privilegio di classe	Grappling	Grappling	Brawler, posture	inglese
+privilegio di classe	Scary	Scary	Brawler, posture	inglese
+privilegio di classe	Stable	Stable	Brawler, posture	inglese
+privilegio di classe	Vigilant	Vigilant	Brawler, posture	inglese
+privilegio di classe	Crushing	Crushing	Brawler, posture	inglese
+privilegio di classe	Exacting	Exacting	Brawler, posture	inglese
+privilegio di classe	Honed	Honed	Brawler, posture	inglese
+privilegio di classe	Isolating	Isolating	Brawler, posture	inglese
+privilegio di classe	I Am the Weapon	I Am the Weapon	Brawler, classe	inglese
+privilegio di classe	Combo Strike	Combo Strike	Brawler, classe	inglese
+privilegio di classe	Square Up	Square Up	Brawler, Hopeful	inglese
+privilegio di classe	Evolution	Evoluzione	Druido, Hopeful	acheron
+privilegio di classe	Beastform	Forma Bestiale	Druido, classe	acheron
+privilegio di classe	Wildtouch	Tocco della Natura	Druido, classe	acheron
+privilegio di classe	Frontline Tank	Baluardo in Prima Linea	Guardiano, Hopeful	acheron
+privilegio di classe	Unstoppable	Inarrestabile	Guardiano, classe	acheron
+privilegio di classe	Hold Them Off	Tienili a Bada	Ranger, Hopeful	acheron
+privilegio di classe	Ranger’s Focus	Focus del Ranger	Ranger, classe	acheron
+privilegio di classe	Rogue’s Dodge	Schivata del Fuorilegge	Fuorilegge, Hopeful	acheron
+privilegio di classe	Cloaked	Ammantato	Fuorilegge, classe	acheron
+privilegio di classe	Sneak Attack	Attacco Furtivo	Fuorilegge, classe	acheron
+privilegio di classe	Life Support	Proteggere la Vita	Consacrato, Hopeful	acheron
+privilegio di classe	Prayer Dice	Dado Preghiera	Consacrato, classe	acheron
+privilegio di classe	Volatile Magic	Magia Volatile	Stregone, Hopeful	acheron
+privilegio di classe	Arcane Sense	Percezione Arcana	Stregone, classe	acheron
+privilegio di classe	Minor Illusion	Illusione minore	Stregone, classe	acheron
+privilegio di classe	Channel Raw Power	Incanalare il Potere Grezzo	Stregone, classe	acheron
+privilegio di classe	Patron’s Boon	Patron’s Boon	Warlock, Hopeful	inglese
+privilegio di classe	Patron’s Pact	Patron’s Pact	Warlock, classe	inglese
+privilegio di classe	Favor	Favor	Warlock, classe	inglese
+privilegio di classe	No Mercy	Nessuna Tregua	Guerriero, Hopeful	acheron
+privilegio di classe	Attack of Opportunity	Attacco di Opportunità	Guerriero, classe	acheron
+privilegio di classe	Combat Training	Addestrato al Combattimento	Guerriero, classe	acheron
+privilegio di classe	Witch’s Charm	Witch’s Charm	Witch, Hopeful	inglese
+privilegio di classe	Hex	Hex	Witch, classe	inglese
+privilegio di classe	Commune	Commune	Witch, classe	inglese
+privilegio di classe	Not This Time	Non Questa Volta	Mago, Hopeful	acheron
+privilegio di classe	Prestidigitation	Prestidigitazione	Mago, classe	acheron
+privilegio di classe	Strange Patterns	Segni Misteriosi	Mago, classe	acheron
+privilegio di sottoclasse	Advanced Training	Addestramento Avanzato	Ferale, maestria	acheron
+privilegio di sottoclasse	Loyal Friend	Amico Fedele	Ferale, maestria	acheron
+privilegio di sottoclasse	Companion	Compagno	Ferale, base	acheron
+privilegio di sottoclasse	Expert Training	Addestramento Intensivo	Ferale, specializzazione	acheron
+privilegio di sottoclasse	Battle-Bonded	Uniti nella Battaglia	Ferale, specializzazione	acheron
+privilegio di sottoclasse	Camaraderie	Commilitoni	Chiamata del Coraggio, maestria	acheron
+privilegio di sottoclasse	Courage	Coraggio	Chiamata del Coraggio, base	acheron
+privilegio di sottoclasse	Battle Ritual	Riti di Battaglia	Chiamata del Coraggio, base	acheron
+privilegio di sottoclasse	Rise to the Challenge	Raccogliere la Sfida	Chiamata del Coraggio, specializzazione	acheron
+privilegio di sottoclasse	Martial Preparation	Addestramento Marziale	Chiamata dello Sterminatore, maestria	acheron
+privilegio di sottoclasse	Slayer	Sterminatore	Chiamata dello Sterminatore, base	acheron
+privilegio di sottoclasse	Weapon Specialist	Specialista delle armi	Chiamata dello Sterminatore, specializzazione	acheron
+privilegio di sottoclasse	Sacred Resonance	Risonanza Celestiale	Emissario Divino, maestria	acheron
+privilegio di sottoclasse	Spirit Weapon	Arma Animata	Emissario Divino, base	acheron
+privilegio di sottoclasse	Sparing Touch	Tocco Ristoratore	Emissario Divino, base	acheron
+privilegio di sottoclasse	Devout	Devoto	Emissario Divino, specializzazione	acheron
+privilegio di sottoclasse	Transcendence	Trascendenza	Potere Elementale, maestria	acheron
+privilegio di sottoclasse	Elementalist	Elementalista	Potere Elementale, base	acheron
+privilegio di sottoclasse	Natural Evasion	Scudo della Natura	Potere Elementale, specializzazione	acheron
+privilegio di sottoclasse	True Strike	True Strike	Executioners Guild, maestria	inglese
+privilegio di sottoclasse	Backstab	Backstab	Executioners Guild, maestria	inglese
+privilegio di sottoclasse	First Strike	First Strike	Executioners Guild, base	inglese
+privilegio di sottoclasse	Ambush	Ambush	Executioners Guild, base	inglese
+privilegio di sottoclasse	Death Strike	Death Strike	Executioners Guild, specializzazione	inglese
+privilegio di sottoclasse	Scorpion’s Poise	Scorpion’s Poise	Executioners Guild, specializzazione	inglese
+privilegio di sottoclasse	Circle of Power	Circle of Power	Hedge, maestria	inglese
+privilegio di sottoclasse	Herbal Remedies	Herbal Remedies	Hedge, base	inglese
+privilegio di sottoclasse	Enchanted Talisman	Enchanted Talisman	Hedge, base	inglese
+privilegio di sottoclasse	Walk Between Worlds	Walk Between Worlds	Hedge, specializzazione	inglese
+privilegio di sottoclasse	Vexing Malison	Vexing Malison	Hedge, specializzazione	inglese
+privilegio di sottoclasse	Pummeljoy	Pummeljoy	Juggernaut, maestria	inglese
+privilegio di sottoclasse	Not Done Yet	Not Done Yet	Juggernaut, maestria	inglese
+privilegio di sottoclasse	Rugged	Rugged	Juggernaut, base	inglese
+privilegio di sottoclasse	Overwhelm	Overwhelm	Juggernaut, base	inglese
+privilegio di sottoclasse	Surrounded	Surrounded	Juggernaut, specializzazione	inglese
+privilegio di sottoclasse	Eye for an Eye	Eye for an Eye	Juggernaut, specializzazione	inglese
+privilegio di sottoclasse	Limit Breaker	Limit Breaker	Martial Artist, maestria	inglese
+privilegio di sottoclasse	Flow State	Flow State	Martial Artist, maestria	inglese
+privilegio di sottoclasse	Stance Fighter	Stance Fighter	Martial Artist, base	inglese
+privilegio di sottoclasse	Keen Defenses	Keen Defenses	Martial Artist, specializzazione	inglese
+privilegio di sottoclasse	Focus Cannon	Focus Cannon	Martial Artist, specializzazione	inglese
+privilegio di sottoclasse	Lunar Phases	Lunar Phases	Moon, maestria	inglese
+privilegio di sottoclasse	Night’s Glamour	Night’s Glamour	Moon, base	inglese
+privilegio di sottoclasse	Moonbeam	Moonbeam	Moon, specializzazione	inglese
+privilegio di sottoclasse	Ire of Pale Light	Ire of Pale Light	Moon, specializzazione	inglese
+privilegio di sottoclasse	Fleeting Shadow	Ombra Sfuggente	Ombra Notturna, maestria	acheron
+privilegio di sottoclasse	Vanishing Act	Svanire	Ombra Notturna, maestria	acheron
+privilegio di sottoclasse	Shadow Stepper	Passo d'Ombra	Ombra Notturna, base	acheron
+privilegio di sottoclasse	Dark Cloud	Nube di Tenebra	Ombra Notturna, specializzazione	acheron
+privilegio di sottoclasse	Adrenaline	Adrenalina	Ombra Notturna, specializzazione	acheron
+privilegio di sottoclasse	Dark Aegis	Dark Aegis	Pact of the Endless, maestria	inglese
+privilegio di sottoclasse	Draining Bane	Draining Bane	Pact of the Endless, maestria	inglese
+privilegio di sottoclasse	Patron’s Mantle	Patron’s Mantle	Pact of the Endless, base	inglese
+privilegio di sottoclasse	Deathless Embrace	Deathless Embrace	Pact of the Endless, base	inglese
+privilegio di sottoclasse	Harrowing Invocation	Harrowing Invocation	Pact of the Endless, specializzazione	inglese
+privilegio di sottoclasse	Damage Sink	Damage Sink	Pact of the Endless, specializzazione	inglese
+privilegio di sottoclasse	Fearsome Attack	Fearsome Attack	Pact of the Wrathful, maestria	inglese
+privilegio di sottoclasse	Otherworldly Ire	Otherworldly Ire	Pact of the Wrathful, maestria	inglese
+privilegio di sottoclasse	Patron’s Fury	Patron’s Fury	Pact of the Wrathful, base	inglese
+privilegio di sottoclasse	Deadly Vengeance	Deadly Vengeance	Pact of the Wrathful, base	inglese
+privilegio di sottoclasse	Menacing Reach	Menacing Reach	Pact of the Wrathful, specializzazione	inglese
+privilegio di sottoclasse	Diminish My Foes	Diminish My Foes	Pact of the Wrathful, specializzazione	inglese
+privilegio di sottoclasse	Venomancer	Venomancer	Poisoners Guild, maestria	inglese
+privilegio di sottoclasse	Adder’s Blessing	Adder’s Blessing	Poisoners Guild, maestria	inglese
+privilegio di sottoclasse	Blight Seed	Blight Seed	Poisoners Guild, maestria	inglese
+privilegio di sottoclasse	Fear Leaf	Fear Leaf	Poisoners Guild, maestria	inglese
+privilegio di sottoclasse	Corpse Thorn	Corpse Thorn	Poisoners Guild, maestria	inglese
+privilegio di sottoclasse	Toxic Concoctions	Toxic Concoctions	Poisoners Guild, base	inglese
+privilegio di sottoclasse	Ghost Petal	Ghost Petal	Poisoners Guild, base	inglese
+privilegio di sottoclasse	Grave Spore	Grave Spore	Poisoners Guild, base	inglese
+privilegio di sottoclasse	Leech Weed	Leech Weed	Poisoners Guild, base	inglese
+privilegio di sottoclasse	Poison Compendium	Poison Compendium	Poisoners Guild, specializzazione	inglese
+privilegio di sottoclasse	Twin Fang	Twin Fang	Poisoners Guild, specializzazione	inglese
+privilegio di sottoclasse	Midnight Vine	Midnight Vine	Poisoners Guild, specializzazione	inglese
+privilegio di sottoclasse	Gorgon Root	Gorgon Root	Poisoners Guild, specializzazione	inglese
+privilegio di sottoclasse	Arcane Charge	Infusione Arcana	Potere Primordiale, maestria	acheron
+privilegio di sottoclasse	Manipulate Magic	Manipolare la Magia	Potere Primordiale, base	acheron
+privilegio di sottoclasse	Enchanted Aid	Aiuto Incantato	Potere Primordiale, specializzazione	acheron
+privilegio di sottoclasse	Brilliant	Brillante	Scuola della Conoscenza, maestria	acheron
+privilegio di sottoclasse	Honed Expertise	Padronanza Affinata	Scuola della Conoscenza, maestria	acheron
+privilegio di sottoclasse	Prepared	Preparato	Scuola della Conoscenza, base	acheron
+privilegio di sottoclasse	Adept	Iniziato	Scuola della Conoscenza, base	acheron
+privilegio di sottoclasse	Accomplished	Esperto	Scuola della Conoscenza, specializzazione	acheron
+privilegio di sottoclasse	Perfect Recall	Memoria Perfetta	Scuola della Conoscenza, specializzazione	acheron
+privilegio di sottoclasse	Thrive in Chaos	Prosperare nel Caos	Scuola della Guerra, maestria	acheron
+privilegio di sottoclasse	Have No Fear	Non Conoscerai la Paura	Scuola della Guerra, maestria	acheron
+privilegio di sottoclasse	Battlemage	Magia da Battaglia	Scuola della Guerra, base	acheron
+privilegio di sottoclasse	Face Your Fear	Affronta la Tua Paura	Scuola della Guerra, base	acheron
+privilegio di sottoclasse	Conjure Shield	Evoca Scudo	Scuola della Guerra, specializzazione	acheron
+privilegio di sottoclasse	Fueled by Fear	Alimentato dalla Paura	Scuola della Guerra, specializzazione	acheron
+privilegio di sottoclasse	Undaunted	Imperturbabile	Valoroso, maestria	acheron
+privilegio di sottoclasse	Loyal Protector	Protettore Fedele	Valoroso, maestria	acheron
+privilegio di sottoclasse	Unwavering	Saldo	Valoroso, base	acheron
+privilegio di sottoclasse	Iron Will	Volontà di Ferro	Valoroso, base	acheron
+privilegio di sottoclasse	Unrelenting	Implacabile	Valoroso, specializzazione	acheron
+privilegio di sottoclasse	Partners-in-Arms	Compagni d'Arme	Valoroso, specializzazione	acheron
+privilegio di sottoclasse	Reliable Backup	Supporto Fidato	Ladro, maestria	acheron
+privilegio di sottoclasse	Well-Connected	Legami	Ladro, base	acheron
+privilegio di sottoclasse	Contacts Everywhere	Amici Ovunque	Ladro, specializzazione	acheron
+privilegio di sottoclasse	Virtuoso	Virtuoso	Trovatore, maestria	acheron
+privilegio di sottoclasse	Gifted Performer	Musico Eccezionale	Trovatore, base	acheron
+privilegio di sottoclasse	Relaxing Song	Canzone Popolare	Trovatore, base	acheron
+privilegio di sottoclasse	Epic Song	Canto Epico	Trovatore, base	acheron
+privilegio di sottoclasse	Heartbreaking Song	Ballata	Trovatore, base	acheron
+privilegio di sottoclasse	Maestro	Maestro	Trovatore, specializzazione	acheron
+privilegio di sottoclasse	Nemesis	Nemesi	Vendicatore, maestria	acheron
+privilegio di sottoclasse	At Ease	A Suo Agio	Vendicatore, base	acheron
+privilegio di sottoclasse	Revenge	Vendetta	Vendicatore, base	acheron
+privilegio di sottoclasse	Act of Reprisal	Rappresaglia	Vendicatore, specializzazione	acheron
+privilegio di sottoclasse	Defender	Difensore	Custode del Rinnovamento, maestria	acheron
+privilegio di sottoclasse	Clarity of Nature	Illuminazione della Natura	Custode del Rinnovamento, base	acheron
+privilegio di sottoclasse	Regeneration	Rigenerazione	Custode del Rinnovamento, base	acheron
+privilegio di sottoclasse	Regenerative Reach	Onda Rigenerante	Custode del Rinnovamento, specializzazione	acheron
+privilegio di sottoclasse	Warden’s Protection	Protezione del Guardiano	Custode del Rinnovamento, specializzazione	acheron
+privilegio di sottoclasse	Elemental Dominion	Dominio Elementale	Custode degli Elementi, maestria	acheron
+privilegio di sottoclasse	Fire	Fuoco	Custode degli Elementi: opzione di Incarnazione, Aura e Dominio Elementale	acheron
+privilegio di sottoclasse	Earth	Terra	Custode degli Elementi: opzione di Incarnazione, Aura e Dominio Elementale	acheron
+privilegio di sottoclasse	Water	Acqua	Custode degli Elementi: opzione di Incarnazione, Aura e Dominio Elementale	acheron
+privilegio di sottoclasse	Air	Aria	Custode degli Elementi: opzione di Incarnazione, Aura e Dominio Elementale	acheron
+privilegio di sottoclasse	Elemental Incarnation	Incarnazione Elementale	Custode degli Elementi, base	acheron
+privilegio di sottoclasse	Elemental Aura	Aura Elementale	Custode degli Elementi, specializzazione	acheron
+privilegio di sottoclasse	Apex Predator	Predatore Dominante	Apripista, maestria	acheron
+privilegio di sottoclasse	Ruthless Predator	Predatore Spietato	Apripista, base	acheron
+privilegio di sottoclasse	Path Forward	La Via Prosegue	Apripista, base	acheron
+privilegio di sottoclasse	Elusive Predator	Predatore Furtivo	Apripista, specializzazione	acheron
+privilegio di sottoclasse	Ascendant	Ascendente	Sentinella Alata, maestria	acheron
+privilegio di sottoclasse	Power of the Gods	Potere degli Dèi	Sentinella Alata, maestria	acheron
+privilegio di sottoclasse	Wings of Light	Ali di Luce	Sentinella Alata, base	acheron
+privilegio di sottoclasse	Ethereal Visage	Volto Celeste	Sentinella Alata, specializzazione	acheron
+privilegio di sottoclasse	Epic Poetry	Poesia Epica	Oratore, maestria	acheron
+privilegio di sottoclasse	Rousing Speech	Discorso Ispiratore	Oratore, base	acheron
+privilegio di sottoclasse	Heart of a Poet	Cuore di Poeta	Oratore, base	acheron
+privilegio di sottoclasse	Eloquent	Eloquente	Oratore, specializzazione	acheron
+privilegio di origine	Hallowed Aura	Hallowed Aura	Aetheris, origine	inglese
+privilegio di origine	Celestial Wings	Celestial Wings	Aetheris, origine	inglese
+privilegio di origine	Purposeful Design	Scopo Preciso	Clank, origine	acheron
+privilegio di origine	Efficient	Efficiente	Clank, origine	acheron
+privilegio di origine	Scales	Scaglie	Drakona, origine	acheron
+privilegio di origine	Elemental Breath	Soffio Elementale	Drakona, origine	acheron
+privilegio di origine	Thick Skin	Pelle Dura	Nani, origine	acheron
+privilegio di origine	Increased Fortitude	Resistenza Aumentata	Nani, origine	acheron
+privilegio di origine	Stoneskin	Stoneskin	Earthkin, origine	inglese
+privilegio di origine	Immovable	Immovable	Earthkin, origine	inglese
+privilegio di origine	Quick Reactions	Reazione Istintiva	Elfi, origine	acheron
+privilegio di origine	Celestial Trance	Dormiveglia	Elfi, origine	acheron
+privilegio di origine	Fireproof	Fireproof	Emberkin, origine	inglese
+privilegio di origine	Ignition	Ignition	Emberkin, origine	inglese
+privilegio di origine	Luckbender	Portafortuna	Fatati, origine	acheron
+privilegio di origine	Wings	Ali	Fatati, origine	acheron
+privilegio di origine	Caprine Leap	Balzo Caprino	Fauni, origine	acheron
+privilegio di origine	Kick	Calcio	Fauni, origine	acheron
+privilegio di origine	Charge	Carica	Firbolg, origine	acheron
+privilegio di origine	Unshakable	Irremovibile	Firbolg, origine	acheron
+privilegio di origine	Fungril Network	Cerchio dei Fungril	Fungril, origine	acheron
+privilegio di origine	Death Connection	Connessione con i Morti	Fungril, origine	acheron
+privilegio di origine	Shell	Guscio	Galapa, origine	acheron
+privilegio di origine	Retract	Rinchiudersi	Galapa, origine	acheron
+privilegio di origine	Endurance	Resistenza	Giganti, origine	acheron
+privilegio di origine	Reach	Raggiungere	Giganti, origine	acheron
+privilegio di origine	Nimble Fingers	Nimble Fingers	Gnome, origine	inglese
+privilegio di origine	Flicker Step	Flicker Step	Gnome, origine	inglese
+privilegio di origine	Surefooted	Piè Fermo	Goblin, origine	acheron
+privilegio di origine	Danger Sense	Senso del Pericolo	Goblin, origine	acheron
+privilegio di origine	Luckbringer	Quadrifoglio	Halfling, origine	acheron
+privilegio di origine	Internal Compass	Bussola Interna	Halfling, origine	acheron
+privilegio di origine	High Stamina	Vigore	Umani, origine	acheron
+privilegio di origine	Adaptability	Versatilità	Umani, origine	acheron
+privilegio di origine	Fearless	Senzapaura	Infernis, origine	acheron
+privilegio di origine	Dread Visage	Volto Spaventoso	Infernis, origine	acheron
+privilegio di origine	Feline Instincts	Istinti Felini	Katàri, origine	acheron
+privilegio di origine	Retracting Claws	Artigli Retrattili	Katàri, origine	acheron
+privilegio di origine	Sturdy	Robusto	Orchi, origine	acheron
+privilegio di origine	Tusks	Zanne	Orchi, origine	acheron
+privilegio di origine	Amphibious	Anfibio	Ribbet, origine; Tidekin, origine	acheron
+privilegio di origine	Long Tongue	Lingualunga	Ribbet, origine	acheron
+privilegio di origine	Natural Climber	Scalatore Naturale	Simiah, origine	acheron
+privilegio di origine	Nimble	Scioltezza	Simiah, origine	acheron
+privilegio di origine	Gale Force	Gale Force	Skykin, origine	inglese
+privilegio di origine	Eye of the Storm	Eye of the Storm	Skykin, origine	inglese
+privilegio di origine	Lifespring	Lifespring	Tidekin, origine	inglese
+privilegio di comunità	Oasis	Oasis	Duneborne, comunità	inglese
+privilegio di comunità	Unbound	Unbound	Freeborne, comunità	inglese
+privilegio di comunità	Hardy	Hardy	Frostborne, comunità	inglese
+privilegio di comunità	Close-Knit	Close-Knit	Hearthborne, comunità	inglese
+privilegio di comunità	Privilege	Privilegio	Privilegiata, comunità	acheron
+privilegio di comunità	Well-Read	Acculturato	Erudita, comunità	acheron
+privilegio di comunità	Dedicated	Dedizione	Austera, comunità	acheron
+privilegio di comunità	Found Family	Found Family	Reborne, comunità	inglese
+privilegio di comunità	Steady	Costanza	Montanara, comunità	acheron
+privilegio di comunità	Know the Tide	Sentire la Marea	Marittima, comunità	acheron
+privilegio di comunità	Scoundrel	Furfante	Bassifondi, comunità	acheron
+privilegio di comunità	Low-Light Living	Vivere nel Crepuscolo	Sotterranea, comunità	acheron
+privilegio di comunità	Nomadic Pack	Sacca da Viaggio	Nomade, comunità	acheron
+privilegio di comunità	Brave Face	Brave Face	Warborne, comunità	inglese
+privilegio di comunità	Lightfoot	Piè Leggero	Forestale, comunità	acheron
+caratteristica di trasformazione	Gifted	Gifted	Demigod, trasformazione	inglese
+caratteristica di trasformazione	Weight of Divinity	Weight of Divinity	Demigod, trasformazione	inglese
+caratteristica di trasformazione	Unfinished Business	Unfinished Business	Ghost, trasformazione	inglese
+caratteristica di trasformazione	Ephemeral	Ephemeral	Ghost, trasformazione	inglese
+caratteristica di trasformazione	Corpse	Corpse	Reanimated, trasformazione	inglese
+caratteristica di trasformazione	Won’t Stay Dead	Won’t Stay Dead	Reanimated, trasformazione	inglese
+caratteristica di trasformazione	Change Shape	Change Shape	Shapeshifter, trasformazione	inglese
+caratteristica di trasformazione	Only Skin Deep	Only Skin Deep	Shapeshifter, trasformazione	inglese
+caratteristica di trasformazione	Fangs	Fangs	Vampire, trasformazione	inglese
+caratteristica di trasformazione	Feed	Feed	Vampire, trasformazione	inglese
+caratteristica di trasformazione	Wolf Form	Wolf Form	Werewolf, trasformazione	inglese
+caratteristica di trasformazione	Howling Rampage	Howling Rampage	Werewolf, trasformazione	inglese
+forma bestiale	Agile Scout	Esploratore Scattante	Rango 1	acheron
+caratteristica di forma bestiale	Agile	Agilità	Esploratore Scattante	acheron
+caratteristica di forma bestiale	Fragile	Fragile	Esploratore Scattante; Animale Domestico; Erbivoro Rapido; Esploratore Acquatico	acheron
+forma bestiale	Household Friend	Animale Domestico	Rango 1	acheron
+caratteristica di forma bestiale	Companion	Compagno	Animale Domestico	acheron
+forma bestiale	Nimble Grazer	Erbivoro Rapido	Rango 1	acheron
+caratteristica di forma bestiale	Elusive Prey	Preda Sfuggente	Erbivoro Rapido	acheron
+forma bestiale	Pack Predator	Cacciatore in Branco	Rango 1	acheron
+caratteristica di forma bestiale	Hobbling Strike	Colpo Azzoppante	Cacciatore in Pack Tactics	acheron
+caratteristica di forma bestiale	Pack Hunting	Caccia del Branco	Cacciatore in Pack Tactics	acheron
+forma bestiale	Aquatic Scout	Esploratore Acquatico	Rango 1	acheron
+caratteristica di forma bestiale	Aquatic	Acquatico	Esploratore Acquatico; Predatore Acquatico	acheron
+forma bestiale	Stalking Arachnid	Aracnide in Agguato	Rango 1	acheron
+caratteristica di forma bestiale	Venomous Bite	Morso Velenoso	Aracnide in Ambushers	acheron
+caratteristica di forma bestiale	Webslinger	Lanciatore di Ragnatele	Aracnide in Ambushers	acheron
+forma bestiale	Armored Sentry	Sentinella Corazzata	Rango 2	acheron
+caratteristica di forma bestiale	Armored Shell	Guscio Corazzato	Sentinella Corazzata	acheron
+caratteristica di forma bestiale	Cannonball	Palla di Cannone	Sentinella Corazzata	acheron
+forma bestiale	Powerful Beast	Bestia Possente	Rango 2	acheron
+caratteristica di forma bestiale	Rampage	Furia Belluina	Bestia Possente	acheron
+caratteristica di forma bestiale	Thick Hide	Pelle Coriacea	Bestia Possente	acheron
+forma bestiale	Mighty Strider	Corridore Potente	Rango 2	acheron
+caratteristica di forma bestiale	Carrier	Animale da Sella	Corridore Potente; Grande Predatore; Grande Bestia Alata; Mastodonte Colossale; Signore dei Cieli	acheron
+caratteristica di forma bestiale	Trample	Travolgere	Corridore Potente	acheron
+forma bestiale	Striking Serpent	Serpe Scattante	Rango 2	acheron
+caratteristica di forma bestiale	Venomous Strike	Colpo Velenoso	Serpe Scattante	acheron
+caratteristica di forma bestiale	Warning Hiss	Sibilo Minaccioso	Serpe Scattante	acheron
+forma bestiale	Pouncing Predator	Predatore Felino	Rango 2	acheron
+caratteristica di forma bestiale	Fleet	Fuga	Predatore Felino	acheron
+caratteristica di forma bestiale	Takedown	Bloccare la Fuga	Predatore Felino	acheron
+forma bestiale	Winged Beast	Bestia Alata	Rango 2	acheron
+caratteristica di forma bestiale	Bird’s-Eye View	Vista a Volo d'Uccello	Bestia Alata; Grande Bestia Alata	acheron
+caratteristica di forma bestiale	Hollow Bones	Ossa Cave	Bestia Alata	acheron
+forma bestiale	Great Predator	Grande Predatore	Rango 3	acheron
+caratteristica di forma bestiale	Vicious Maul	Mazzata Feroce	Grande Predatore; Predatore Acquatico	acheron
+forma bestiale	Mighty Lizard	Lucertola Possente	Rango 3	acheron
+caratteristica di forma bestiale	Physical Defense	Difesa Fisica	Lucertola Possente	acheron
+caratteristica di forma bestiale	Snapping Strike	Azzannare	Lucertola Possente	acheron
+forma bestiale	Great Winged Beast	Grande Bestia Alata	Rango 3	acheron
+forma bestiale	Aquatic Predator	Predatore Acquatico	Rango 3	acheron
+forma bestiale	Legendary Beast	Bestia Leggendaria	Rango 3	acheron
+caratteristica di forma bestiale	Evolved	Evoluto	Bestia Leggendaria; Bestia Mitica	acheron
+forma bestiale	Legendary Hybrid	Ibrido Leggendario	Rango 3	acheron
+caratteristica di forma bestiale	Hybrid Features	Privilegio dell'Ibrido	Ibrido Leggendario; Ibrido Mitico	acheron
+forma bestiale	Massive Behemoth	Mastodonte Colossale	Rango 4	acheron
+caratteristica di forma bestiale	Demolish	Demolire	Mastodonte Colossale	acheron
+caratteristica di forma bestiale	Undaunted	Imperturbabile	Mastodonte Colossale	acheron
+forma bestiale	Terrible Lizard	Lucertola Terribile	Rango 4	acheron
+caratteristica di forma bestiale	Devastating Strikes	Colpi Devastanti	Lucertola Terribile	acheron
+caratteristica di forma bestiale	Massive Stride	Passo Massiccio	Lucertola Terribile	acheron
+forma bestiale	Mythic Aerial Hunter	Signore dei Cieli	Rango 4	acheron
+caratteristica di forma bestiale	Deadly Raptor	Rapace Letale	Signore dei Cieli	acheron
+forma bestiale	Epic Aquatic Beast	Bestia Acquatica Epica	Rango 4	acheron
+caratteristica di forma bestiale	Ocean Master	Signore dell'Oceano	Bestia Aquatic Epica	acheron
+caratteristica di forma bestiale	Unyielding	Inflessibile	Bestia Aquatic Epica	acheron
+forma bestiale	Mythic Beast	Bestia Mitica	Rango 4	acheron
+forma bestiale	Mythic Hybrid	Ibrido Mitico	Rango 4	acheron
+compagno del ranger	Intelligent	Intelligente	miglioramento del compagno	acheron
+compagno del ranger	Light in the Dark	Luce nell'Oscurità	miglioramento del compagno	acheron
+compagno del ranger	Creature Comfort	Conforto	miglioramento del compagno	acheron
+compagno del ranger	Armored	Corazzato	miglioramento del compagno	acheron
+compagno del ranger	Vicious	Feroce	miglioramento del compagno	acheron
+compagno del ranger	Resilient	Resistente	miglioramento del compagno	acheron
+compagno del ranger	Bonded	Legame	miglioramento del compagno	acheron
+compagno del ranger	Aware	Consapevole	miglioramento del compagno	acheron
+regola	Ranger Companion	Compagno del Ranger	Ferale	acheron
+regola	Companion Experience	Esperienza del Compagno	Ferale	nostro
+sedia a rotelle	Light-Frame Wheelchair	Light-Frame Wheelchair	Rango 1	inglese
+sedia a rotelle	Improved Light-Frame Wheelchair	Improved Light-Frame Wheelchair	Rango 2	inglese
+sedia a rotelle	Advanced Light-Frame Wheelchair	Advanced Light-Frame Wheelchair	Rango 3	inglese
+sedia a rotelle	Legendary Light-Frame Wheelchair	Legendary Light-Frame Wheelchair	Rango 4	inglese
+sedia a rotelle	Heavy-Frame Wheelchair	Heavy-Frame Wheelchair	Rango 1	inglese
+sedia a rotelle	Improved Heavy-Frame Wheelchair	Improved Heavy-Frame Wheelchair	Rango 2	inglese
+sedia a rotelle	Advanced Heavy-Frame Wheelchair	Advanced Heavy-Frame Wheelchair	Rango 3	inglese
+sedia a rotelle	Legendary Heavy-Frame Wheelchair	Legendary Heavy-Frame Wheelchair	Rango 4	inglese
+sedia a rotelle	Arcane-Frame Wheelchair	Arcane-Frame Wheelchair	Rango 1	inglese
+sedia a rotelle	Improved Arcane-Frame Wheelchair	Improved Arcane-Frame Wheelchair	Rango 2	inglese
+sedia a rotelle	Advanced Arcane-Frame Wheelchair	Advanced Arcane-Frame Wheelchair	Rango 3	inglese
+sedia a rotelle	Legendary Arcane-Frame Wheelchair	Legendary Arcane-Frame Wheelchair	Rango 4	inglese
+sedia a rotelle	Light Frame Models	Light Frame Models		inglese
+sedia a rotelle	Heavy Frame Models	Heavy Frame Models		inglese
+sedia a rotelle	Arcane Frame Models	Arcane Frame Models		inglese
+regola	Starting Equipment	Equipaggiamento Iniziale	creazione del personaggio, passo 5	nostro
+regola	Torch	Torcia	equipaggiamento iniziale	acheron
+regola	50 feet of rope	15 metri di corda	equipaggiamento iniziale	nostro
+regola	Basic supplies	Provviste di base	equipaggiamento iniziale	acheron
+regola	Handful of gold	Manciata di oro	equipaggiamento iniziale	nostro
+oggetto di classe	A romance novel	Un romanzo sentimentale	Bardo	nostro
+oggetto di classe	A letter never opened	Una lettera mai aperta	Bardo	acheron
+oggetto di classe	A bundle of offerings	Alcune offerte votive	Consacrato	nostro
+oggetto di classe	A sigil of your god	Un simbolo sacro del tuo dio	Consacrato, adattato al tu	nostro
+oggetto di classe	A small bag of rocks and bones	Un piccolo sacchetto di rocce e ossa	Druido	nostro
+oggetto di classe	A strange pendant found in the dirt	Uno strano ciondolo trovato nella terra	Druido	nostro
+oggetto di classe	A set of forgery tools	Un set di strumenti di contraffazione	Fuorilegge	nostro
+oggetto di classe	A grappling hook	Un rampino	Fuorilegge	acheron
+oggetto di classe	A totem from your mentor	Un dono del tuo mentore	Guardiano	nostro
+oggetto di classe	A secret key	Una chiave misteriosa	Guardiano	acheron
+oggetto di classe	The drawing of a lover	Il disegno di un amante	Guerriero	nostro
+oggetto di classe	A sharpening stone	Una pietra per affilare	Guerriero	nostro
+oggetto di classe	A book you’re trying to translate	Un libro che stai cercando di tradurre	Mago, adattato al tu	nostro
+oggetto di classe	A tiny, harmless elemental pet	Un piccolo e innocuo animaletto elementale	Mago	nostro
+oggetto di classe	A trophy from your first kill	Un trofeo della tua prima uccisione	Ranger, adattato al tu	nostro
+oggetto di classe	A seemingly broken compass	Una bussola apparentemente rotta	Ranger	acheron
+oggetto di classe	A whispering orb	Un globo sussurrante	Stregone	acheron
+oggetto di classe	A family heirloom	Un cimelio di famiglia	Stregone	acheron
+oggetto di classe	A list of names with several marked off	Un elenco di nomi, molti dei quali cancellati	Assassin	nostro
+oggetto di classe	A rusted blade inscribed with an insignia	Una lama arrugginita con un’iscrizione	Assassin	nostro
+oggetto di classe	Hand wraps from a mentor	Bende per mani ricevute da un maestro	Brawler	nostro
+oggetto di classe	A book about your secret hobby	Un libro sul tuo hobby segreto	Brawler, adattato al tu	nostro
+oggetto di classe	A small, harmless pet	Un piccolo cucciolo innocuo	Witch	nostro
+oggetto di classe	A scrying stone	Una sfera di cristallo	Witch	nostro
+oggetto di classe	A carving that symbolizes your patron	Un’incisione che simboleggia il tuo patrono	Warlock, adattato al tu	nostro
+oggetto di classe	A ring you can’t remove	Un anello che non puoi sfilare	Warlock, adattato al tu	nostro
+regola	Everyday Hero Starting Equipment	Equipaggiamento Iniziale degli Eroi Comuni	armi e armature improvvisate per eroi comuni	nostro
+arma primaria	Cleaver	Cleaver	eroe comune (banchetti)	inglese
+arma primaria	Sharpened Rake	Sharpened Rake	eroe comune (banchetti)	inglese
+arma primaria	Butcher’s Axe	Butcher’s Axe	eroe comune (banchetti)	inglese
+arma primaria	Iron Skillet	Iron Skillet	eroe comune (banchetti)	inglese
+arma primaria	Pitchfork	Pitchfork	eroe comune (banchetti)	inglese
+arma primaria	Sledgehammer	Sledgehammer	eroe comune (banchetti)	inglese
+arma primaria	Cooking Knife	Cooking Knife	eroe comune (banchetti)	inglese
+arma primaria	Walking Staff	Walking Staff	eroe comune (banchetti)	inglese
+arma primaria	Rolling Pin	Rolling Pin	eroe comune (banchetti)	inglese
+arma primaria	Sickle	Sickle	eroe comune (banchetti)	inglese
+arma primaria	Forge Poker	Forge Poker	eroe comune (banchetti)	inglese
+arma primaria	Crop Scythe	Crop Scythe	eroe comune (banchetti)	inglese
+arma primaria	Fishing Rod	Fishing Rod	eroe comune (banchetti)	inglese
+arma primaria	Slingshot	Slingshot	eroe comune (banchetti), nel manuale ITA è a una mano	inglese
+arma primaria	Firework Launcher	Firework Launcher	eroe comune (banchetti)	inglese
+arma primaria	Enchanted Hammer	Enchanted Hammer	eroe comune (banchetti), magica, nel manuale ITA è a due mani	inglese
+arma primaria	Enchanted Mop	Enchanted Mop	eroe comune (banchetti), magica	inglese
+arma primaria	Enchanted Scissors	Enchanted Scissors	eroe comune (banchetti), magica, nel manuale ITA usa Agilità	inglese
+arma primaria	Enchanted Broomstick	Enchanted Broomstick	eroe comune (banchetti), magica	inglese
+arma primaria	Exploding Potions	Exploding Potions	eroe comune (banchetti), magica	inglese
+arma primaria	Enchanted Forge Lighter	Enchanted Forge Lighter	eroe comune (banchetti), magica	inglese
+arma primaria	Enchanted Boomerang	Enchanted Boomerang	eroe comune (banchetti), magica	inglese
+arma primaria	Enchanted Kite	Enchanted Kite	eroe comune (banchetti), magica	inglese
+arma primaria	Whisk Wand	Whisk Wand	eroe comune (banchetti), magica	inglese
+arma primaria	Sparkling Staff	Sparkling Staff	eroe comune (banchetti), magica	inglese
+arma secondaria	Large Fork	Large Fork	eroe comune (banchetti)	inglese
+arma secondaria	Barrel Lid Shield	Barrel Lid Shield	eroe comune (banchetti)	inglese
+arma secondaria	Table Shield	Table Shield	eroe comune (banchetti)	inglese
+arma secondaria	Paring Knife	Paring Knife	eroe comune (banchetti)	inglese
+arma secondaria	Festival Whip	Festival Whip	eroe comune (banchetti)	inglese
+arma secondaria	Towline Hook	Towline Hook	eroe comune (banchetti)	inglese
+arma secondaria	Flare Launcher	Flare Launcher	eroe comune (banchetti)	inglese
+armatura	Quilted Clothing	Quilted Clothing	eroe comune (banchetti)	inglese
+armatura	Leather Apron	Leather Apron	eroe comune (banchetti)	inglese
+armatura	Tree Bark Armor	Tree Bark Armor	eroe comune (banchetti)	inglese
+armatura	Baking Tray Breastplate	Baking Tray Breastplate	eroe comune (banchetti)	inglese
+caratteristica equip	Bright	Bright	Flare Launcher	inglese
+regola	Supplemental Campaign Mechanics	Meccaniche Supplementari della Campagna	SRD; nel manuale sono dentro i singoli modelli di campagna	nostro
+regola	Witherwild	Witherwild	modello di campagna	inglese
+regola	Withered	Withered	tipo aggiuntivo di avversari e ambienti (Witherwild)	inglese
+regola	Wither token	Wither token	Witherwild	inglese
+regola	Corruption from the Witherwild	Corruption from the Witherwild	Witherwild	inglese
+regola	Fanewick	Fanewick	luogo, nome non tradotto (Witherwild)	inglese
+regola	Haven	Haven	luogo, nome non tradotto (Witherwild)	inglese
+regola	Wicklings	Wicklings	Witherwild; nel manuale non c'è un nome proprio	inglese
+regola	Faint Divinities	Faint Divinities	Witherwild	inglese
+regola	Gods of Fanewick	Gods of Fanewick	Witherwild	inglese
+regola	Shepherd of Seasons, Nikta	Shepherd of Seasons, Nikta	Witherwild; l'SRD la chiama anche "the Great Owl"	inglese
+regola	Reaping Eye	Reaping Eye	Witherwild	inglese
+regola	Sowing Eye	Sowing Eye	Witherwild	inglese
+regola	Fulg, Stacker of Stones	Fulg, Stacker of Stones	divinità (Witherwild)	inglese
+regola	Hyacynis, They Who Spread Small Blossoms	Hyacynis, They Who Spread Small Blossoms	divinità (Witherwild)	inglese
+regola	Ikla, the Sky Painter	Ikla, the Sky Painter	divinità (Witherwild)	inglese
+regola	Oove, the Watcher of the Night Bloom	Oove, the Watcher of the Night Bloom	divinità (Witherwild)	inglese
+regola	Qui'Gar, Whispered Sweetness for a Thorny End	Qui'Gar, Whispered Sweetness for a Thorny End	divinità (Witherwild)	inglese
+regola	Rohkin, the Wandering Horn	Rohkin, the Wandering Horn	divinità (Witherwild)	inglese
+regola	Fanewraith	Fanewraith	PNG (Witherwild)	inglese
+regola	Archmage Phylax	Archmage Phylax	PNG (Witherwild)	inglese
+regola	Inciting Incident	Incidente Scatenante	sezione di ogni modello di campagna	nostro
+regola	Session Zero Questions	Domande della Sessione Zero	sezione di ogni modello di campagna	nostro
+regola	Faction Tracking	Tracciare le Fazioni	SRD; nel manuale dentro un modello di campagna	nostro
+regola	Faction Card	scheda della fazione	SRD; nel manuale le fazioni sono nazioni	nostro
+regola	Relationships (faction)	Relazioni	scheda della fazione	nostro
+regola	Nemeses (−3)	Nemesi (−3)	relazione tra fazioni	nostro
+regola	Opposed (−2)	Nemica (−2)	relazione tra fazioni	nostro
+regola	Unfriendly (−1)	Ostile (−1)	relazione tra fazioni	nostro
+regola	Neutral (0)	Neutrale (0)	relazione tra fazioni	nostro
+regola	Friendly (+1)	Amica (+1)	relazione tra fazioni	nostro
+regola	Allied (+2)	Alleata (+2)	relazione tra fazioni	nostro
+regola	Close Allies (+3)	Alleati Stretti (+3)	relazione tra fazioni	nostro
+regola	Assets	Risorse	scheda della fazione	nostro
+regola	Problems	Problemi	scheda della fazione	nostro
+regola	Major Objectives	Obiettivi Principali	scheda della fazione	nostro
+regola	Minor Objectives	Obiettivi Secondari	scheda della fazione	nostro
+regola	Objective Countdown	Conto alla Rovescia degli Obiettivi	fazioni	nostro
+regola	Feasts	Banchetti	SRD	nostro
+regola	Ingredient	ingrediente	banchetti	nostro
+regola	Flavor profile	profilo aromatico	banchetti	nostro
+regola	Flavor strength	intensità (del sapore)	banchetti	nostro
+regola	Sweet (d4)	Dolce (d4)	sapore	nostro
+regola	Salty (d6)	Salato (d6)	sapore	nostro
+regola	Bitter (d8)	Amaro (d8)	sapore	nostro
+regola	Sour (d10)	Acido (d10)	sapore	nostro
+regola	Savory (d12)	Saporito (d12)	sapore	nostro
+regola	Weird (d20)	Bizzarro (d20)	sapore	nostro
+regola	Harvesting Ingredients	Raccogliere Ingredienti	banchetti; il manuale distingue bestie e spezie	nostro
+regola	Environmental ingredients	spezie	banchetti: ingredienti raccolti dall'ambiente	nostro
+regola	Make a Feast	Preparare un Banchetto	mossa dell'interludio (banchetti)	nostro
+regola	Chef	cuoco	banchetti; nel manuale cucina tutto il gruppo	nostro
+regola	Flavor dice	dadi sapore	banchetti	nostro
+regola	Flavor pool	riserva di dadi sapore	banchetti	nostro
+regola	Prep Roll / Cooking Roll	tiro di cottura	banchetti; il manuale non dà un nome al tiro	nostro
+regola	Meal Rating	Valore Pasto	banchetti	nostro
+regola	Cookbook	ricettario	banchetti	nostro
+regola	Recipe	ricetta	banchetti	nostro
+regola	Quick Ingredient Generator	Generatore Rapido di Ingredienti	banchetti	nostro
+regola	Advanced Feasting	Banchetti di un Altro Livello	banchetti	nostro
+regola	Special ingredients	Ingredienti con Caratteristiche Peculiari	banchetti	nostro
+regola	Restaurants	Ristoranti	banchetti	nostro
+scorta	Mushroom caps	Mushroom caps	ingrediente (banchetti)	inglese
+scorta	Wyvern tongue	Wyvern tongue	ingrediente (banchetti)	inglese
+scorta	Ooze marrow	Ooze marrow	ingrediente (banchetti)	inglese
+scorta	Direbear meat	Direbear meat	ingrediente (banchetti)	inglese
+scorta	Acid dragon saliva	Acid dragon saliva	ingrediente (banchetti)	inglese
+scorta	Cave boar milk	Cave boar milk	ingrediente (banchetti)	inglese
+scorta	Rileroot	Rileroot	ingrediente (banchetti)	inglese
+scorta	Ogre kidney stone	Ogre kidney stone	ingrediente (banchetti)	inglese
+scorta	Diregazelle Skull Marrow	Diregazelle Skull Marrow	ingrediente speciale (banchetti)	inglese
+scorta	Holy Cow's Milk	Holy Cow's Milk	ingrediente speciale (banchetti)	inglese
+scorta	Ghost Scorpion Venom	Ghost Scorpion Venom	ingrediente speciale (banchetti)	inglese
+scorta	Deathflower	Deathflower	ingrediente speciale (banchetti)	inglese
+caratteristica equip	Built for Speed	Built for Speed	ingrediente speciale; SRD 2.0 "fino al prossimo riposo", manuale "riposo breve"	inglese
+caratteristica equip	Last Drop	Last Drop	ingrediente speciale	inglese
+caratteristica equip	Spicy	Spicy	ingrediente speciale; SRD 2.0 parla di set di dadi uguali che valgono 8 o più	inglese
+caratteristica equip	Risky	Risky	ingrediente speciale	inglese
+regola	Grimdark Campaigns	Campagne Grimdark	SRD; nel manuale è un modello di campagna	nostro
+regola	Shadow	Shadow	grimdark	inglese
+caratteristica avversario	Shadow-Touched	Shadow-Touched	grimdark; nel manuale è un tipo aggiuntivo, nell'SRD 2.0 una caratteristica passiva (critico con 19–20)	inglese
+regola	Sacred Bonfire	Sacred Bonfire	grimdark	inglese
+regola	Sacred Torch	Sacred Torch	grimdark	inglese
+regola	Tech-Based Campaigns	Campagne Tecnologiche	SRD; nel manuale è un modello di campagna	nostro
+regola	Tech damage	danno tecnologico	campagne tecnologiche, sostituisce il danno magico	nostro
+regola	Iconic Weapon	Iconic Weapon	campagne tecnologiche	inglese
+regola	Iconic Weapon Sheet / Motherboard Module	Iconic Weapon Sheet / Motherboard Module	campagne tecnologiche	inglese
+caratteristica equip	Bonded (Iconic Weapon)	Bonded (Iconic Weapon)	Iconic Weapon; da non confondere con Bonded delle armi normali (Bonded)	inglese
+regola	Upgrade	potenziamento	Iconic Weapon	nostro
+regola	Upgrade slot	casella potenziamento	Iconic Weapon	nostro
+regola	Tech Link	Tech Link	campagne tecnologiche	inglese
+regola	Crafting & Trading	Creare e Commerciare	campagne tecnologiche	nostro
+regola	Scrap	rottami	campagne tecnologiche	nostro
+regola	Credits	Credits	valuta delle campagne tecnologiche (10 Credits = 1 manciata d'oro)	inglese
+regola	Shards (d6)	Frammenti (d6)	categoria di rottami	nostro
+regola	Metals (d8)	Metalli (d8)	categoria di rottami	nostro
+regola	Components (d10)	Componenti (d10)	categoria di rottami	nostro
+regola	Parts Reward Table	Tabella dei Rottami Recuperati	campagne tecnologiche	nostro
+regola	Relic (tech)	Reliquia	rottame unico (campagne tecnologiche); da non confondere con le Reliquie oggetto	acheron
+regola	Gear / Coil / Wire / Trigger / Lens / Crystal	Ingranaggio / Bobina / Cavo / Innesco / Lente / Cristallo	Frammenti	nostro
+regola	Aluminum / Copper / Cobalt / Silver / Platinum / Gold	Alluminio / Rame / Cobalto / Argento / Platino / Oro	Metalli	nostro
+regola	Fuse / Circuit / Disc / Relay / Capacitor / Battery	Fusibile / Circuito / Disco / Relè / Condensatore / Batteria	Componenti	nostro
+regola	Western Campaigns	Campagne Western	SRD; nel manuale è un modello di campagna	nostro
+arma primaria	Revolver	Revolver	western	inglese
+arma primaria	Rifle	Rifle	western	inglese
+arma primaria	Shotgun	Shotgun	western	inglese
+arma secondaria	Lasso	Lasso	western	inglese
+arma secondaria	Small Revolver	Small Revolver	western	inglese
+scorta	Dynamite	Dynamite	western	inglese
+caratteristica equip	Six Shot	Six Shot	Revolver	inglese
+regola	Ammo token	gettone Munizioni	Six Shot	nostro
+caratteristica equip	Sightline	Sightline	Rifle	inglese
+caratteristica equip	Scattershot	Scattershot	Shotgun e Holy Shotgun: stesso testo	inglese
+caratteristica equip	Roped	Roped	Lasso	inglese
+caratteristica equip	Quick Shot	Quick Shot	Small Revolver	inglese
+regola	Colossal Adversaries	Avversari Colossali		nostro
+regola	Colossus	Colosso	tipo di avversario	nostro
+regola	Segment	segmento	colosso	nostro
+regola	Framework (colossus)	struttura del colosso	colosso	nostro
+regola	Broken	Spezzato	condizione dei segmenti	nostro
+regola	Destroyed	Distrutto	stato dei segmenti	acheron
+regola	Adjacent segments	Segmenti Adiacenti	colosso	nostro
+regola	Running Colossus Fights	Combattere i Colossi	colosso	nostro
+regola	Scale	Scala	colosso	nostro
+regola	Moving PCs Around a Colossus	Movimento dei PG sul Colosso	colosso	nostro
+regola	Teamwork	Lavoro di Squadra	colosso	nostro
+regola	Siphoning Die / Siphon Die	Siphoning Die / Siphon Die	colosso finale; nell'SRD è un d10, nel manuale cinque caselle	inglese
+regola	Power Die	Power Die	colosso finale; nell'SRD un d100 generico	inglese
+regola	Final Colossus	colosso finale	nel manuale è Kudamat	nostro
+caratteristica avversario	Fatal	Fatal	colosso	inglese
+caratteristica avversario	Cohesion	Cohesion	colosso	inglese
+caratteristica avversario	Attacks (Melee)	Attacks (Melee)	colosso	inglese
+caratteristica avversario	Armored	Armored	colosso	inglese
+caratteristica avversario	Climb	Climb	colosso	inglese
+caratteristica avversario	Unreachable	Unreachable	colosso	inglese
+caratteristica avversario	Weak Point	Weak Point	colosso	inglese
+caratteristica avversario	Shake Off	Shake Off	colosso	inglese
+caratteristica avversario	Swat Bugs	Swat Bugs	colosso	inglese
+caratteristica avversario	Collapse	Collapse	colosso	inglese
+caratteristica avversario	Colossal Strength	Colossal Strength	colosso	inglese
+caratteristica avversario	Cascade	Cascade	colosso	inglese
+caratteristica avversario	Invulnerable	Invulnerable	colosso	inglese
+regola	Floating Magic School Campaigns	Campagne in una Scuola di Magia Volante	SRD; in Hope & Fear Castle High	nostro
+regola	Flight	Volare	scuola di magia volante	acheron
+regola	Using Traits for Flight	Usare i Tratti per Volare	scuola di magia volante	nostro
+regola	Less Lethal Campaigns	Una Campagna Meno Letale	scuola di magia volante	nostro
+regola	Fairy Tale Campaigns	Campagne Fiabesche	SRD; in Hope & Fear è il modello Reign of the Weredragon	nostro
+regola	Curse	Maledizione	fiaba	nostro
+regola	Cursed	Cursed	condizione (fiaba); Hope & Fear non le dà un nome generico	inglese
+regola	Transform (action)	Trasformazione	azione degli avversari con più forme (fiaba)	acheron
+regola	Primary stat block	struttura di base	avversari con più forme (fiaba)	nostro
+regola	Building Villains Collaboratively	Costruire il Cattivo Insieme	fiaba; titolo non presente in Hope & Fear, traduzione nostra	nostro
+regola	Monster Hunting Campaigns	Campagne di Caccia ai Mostri	SRD; in Hope & Fear Il Cuore Oscuro di Andaluria	nostro
+regola	Monster Hunting Equipment	Equipaggiamento per la Caccia ai Mostri	caccia ai mostri	nostro
+arma primaria	Blessed Brass Knuckles	Blessed Brass Knuckles	caccia ai mostri	inglese
+arma primaria	Holy Shotgun	Holy Shotgun	caccia ai mostri	inglese
+arma primaria	Repeating Crossbow	Repeating Crossbow	caccia ai mostri	inglese
+arma secondaria	Wooden Stake	Wooden Stake	caccia ai mostri	inglese
+arma secondaria	Hallowed Shield	Hallowed Shield	caccia ai mostri	inglese
+arma secondaria	Chain Whip	Chain Whip	caccia ai mostri	inglese
+armatura	Coffinwood Armor	Coffinwood Armor	caccia ai mostri	inglese
+armatura	Leather Longcoat	Leather Longcoat	caccia ai mostri	inglese
+armatura	Silverweave Armor	Silverweave Armor	caccia ai mostri	inglese
+caratteristica equip	Resonant	Resonant	Hallowed Shield	inglese
+caratteristica equip	Splintering	Splintering	Coffinwood Armor	inglese
+regola	Lycanthropy Countdown	Conto alla Rovescia della Licantropia	caccia ai mostri	nostro
+caratteristica avversario	Vampire's Curse	Vampire's Curse	caccia ai mostri, solo in Hope & Fear	inglese
+caratteristica avversario	Wolf's Curse	Wolf's Curse	caccia ai mostri, solo in Hope & Fear	inglese
+regola	The Hunt	La Caccia	caccia ai mostri	acheron
+regola	Arrival	Arrivo	fase della caccia	acheron
+regola	Investigation	Indagine	fase della caccia	nostro
+regola	Escalation	Escalation	fase della caccia	nostro
+regola	Confrontation	Confronto	fase della caccia	nostro
+regola	Epilogue	Epilogo	fase della caccia	nostro
+regola	Making a Monster	Creare un Mostro	caccia ai mostri	nostro
+regola	Liminal Clue	Liminal Clue	caccia ai mostri	inglese
+regola	Hex Crawl	Hexcrawl	SRD; in Hope & Fear è il modello Journey to Horizon	nostro
+regola	Hex map	mappa esagonale	hexcrawl	nostro
+regola	GM's key map	mappa di riferimento del GM	hexcrawl	nostro
+regola	Player-facing map	mappa dei giocatori	hexcrawl	nostro
+regola	Sanctuary	santuario	hexcrawl	acheron
+regola	Region	regione	hexcrawl	acheron
+regola	Habitat	Habitat	hexcrawl	nostro
+regola	Blighted (habitat)	Piagato	habitat; in Hope & Fear "Blighted dall'Ombra"	nostro
+regola	Underground / Aquatic / Wetland / Grassland / Tropical / Forest	Sotterraneo / Acquatico / Zone Umide / Praterie / Tropicale / Foresta	habitat	nostro
+regola	Drylands / Rolling / Mountain / Frozen / Badlands	Distese Aride / Terreni Ondulati / Montane / Ghiacciate / Terre Desolate	habitat	nostro
+regola	Terrain	Terreno	hexcrawl	acheron
+regola	Terrain rating	valore del terreno	hexcrawl	nostro
+regola	Optimal / Fair / Rough / Extreme	Ottimale / Praticabile / Accidentato / Estremo	terreno	nostro
+regola	Rumors	Voci	hexcrawl	nostro
+regola	Tracking the Party's Location	Tracciare la Posizione del Gruppo	hexcrawl	nostro
+regola	Travel Days	Giorni di Viaggio	hexcrawl	nostro
+regola	Resources & Resting	Risorse e Riposo	hexcrawl	nostro
+regola	Encounter Rolls	Tiri per gli Incontri	hexcrawl	nostro
+regola	Endurance Countdown	Conto alla Rovescia di Resistenza	hexcrawl, opzionale	nostro
+regola	Traveling over Water	Viaggiare via Acqua	hexcrawl	nostro
+regola	Doom Track	Traccia del Destino	hexcrawl	nostro
+regola	Habitat-Based Features	caratteristiche legate all'habitat	hexcrawl; in Hope & Fear "Avversari della Campagna"	nostro
+caratteristica avversario	Blighted	Blighted	hexcrawl; in Hope & Fear "Blighted dall'Ombra"	inglese
+caratteristica avversario	Enviromancer	Enviromancer	hexcrawl	inglese
+caratteristica avversario	Heat Spell	Heat Spell	Enviromancer	inglese
+caratteristica avversario	Overgrowth Spell	Overgrowth Spell	Enviromancer	inglese
+caratteristica avversario	Wind Spell	Wind Spell	Enviromancer	inglese
+caratteristica avversario	Ice Spell	Ice Spell	Enviromancer	inglese
+caratteristica avversario	Poison Spell	Poison Spell	Enviromancer	inglese
+caratteristica avversario	Stone Spell	Stone Spell	Enviromancer	inglese
+caratteristica avversario	Water Spell	Water Spell	Enviromancer	inglese
+regola	Frostbitten	Frostbitten	condizione (Ice Spell)	inglese
+regola	Nauseated	Nauseated	condizione (Poison Spell); nell'SRD dura finché recuperi un PF, Hope & Fear scrive "finché non subisce PF"	inglese
+regola	Rally Die	Dado a Raccolta	Bardo; nel manuale "Dado A Raccolta"	acheron
+regola	Help an Ally	Aiutare un Alleato		acheron
+regola	Downtime move	mossa di interludio		acheron
+regola	Advantage die	dado vantaggio		acheron
+regola	Disadvantage die	dado svantaggio		acheron
+regola	Distract	Distrarre		acheron
+regola	Unstoppable Die	Dado Inarrestabile	Guardiano	acheron
+regola	Prioritize	Dare Priorità	Vendicatore	acheron
+regola	Slayer Dice	Dadi dello Sterminatore	Chiamata dello Sterminatore	acheron
+regola	Fear pool (GM)	riserva di Paura del GM		acheron
+regola	Charged	Infuso	condizione di Infusione Arcana (Stregone)	acheron
+regola	Utilize an Experience	Utilizzare un'Esperienza		acheron
+regola	Channel	Incanalare	Custode degli Elementi	acheron
+regola	Poisoned	Avvelenato	condizione	acheron
+regola	Combo Die	Combo Die	Brawler	inglese
+regola	Brawler's Strike	Brawler's Strike	Brawler	inglese
+regola	Martial Stances	Martial Stances	Martial Artist; foglio non presente nel testo di Hope & Fear, nome nostro	inglese
+regola	Focus (Martial Artist)	Focus	Martial Artist	acheron
+regola	Marked for Death	Marked for Death	condizione (Assassin)	inglese
+regola	Patron Die	Patron Die	Warlock	inglese
+regola	Sphere of influence	sfera d'influenza	Warlock	nostro
+regola	Drained	Drained	condizione (Warlock)	inglese
+regola	Hexed	Hexed	condizione (Witch)	inglese
+regola	Glamour	Glamour	Moon	inglese
+regola	Commune	Commune	Witch	inglese
+regola	Ancestry Feature	privilegio di origine		nostro
+regola	Heritage	Retaggio	campo della scheda (origine + comunità)	acheron
+regola	Resistance	resistenza	ai danni di un tipo: li dimezzi	acheron
+regola	people	popolo	indica tutte le origini	acheron
+regola	Mortal Realm	Mortal Realm	reame	inglese
+regola	Hallows Above	Hallows Above	reame	inglese
+regola	Circles Below	Cerchie Infere	reame	acheron
+regola	Transformation Feature	privilegio di trasformazione		nostro
+regola	Risk It All	Risk It All	mossa finale	inglese
+regola	Avoid Death	Avoid Death	mossa finale	inglese
+regola	Blaze of Glory	Blaze of Glory	mossa finale	inglese
+regola	Forgotten Gods	Forgotten Gods	singolare: Dio Dimenticato	inglese
+regola	New Gods	New Gods	singolare: Nuovo Dio	inglese
+incantesimo di grimorio	Power Push	Spinta Magica	Codice, Tomo di Ava	acheron
+incantesimo di grimorio	Tava’s Armor	Armatura di Tava	Codice, Tomo di Ava	acheron
+incantesimo di grimorio	Ice Spike	Spunzone di Ghiaccio	Codice, Tomo di Ava	acheron
+incantesimo di grimorio	Slumber	Torpore	Codice, Tomo di Illiat	acheron
+incantesimo di grimorio	Arcane Barrage	Salva Arcana	Codice, Tomo di Illiat	acheron
+incantesimo di grimorio	Telepathy	Telepatia	Codice, Tomo di Illiat	acheron
+incantesimo di grimorio	Wild Flame	Fiamma Selvaggia	Codice, Tomo di Tyfar	acheron
+incantesimo di grimorio	Magic Hand	Mano Magica	Codice, Tomo di Tyfar	acheron
+incantesimo di grimorio	Mysterious Mist	Foschia Misteriosa	Codice, Tomo di Tyfar	acheron
+incantesimo di grimorio	Adjust Appearance	Camuffamento	Codice, Tomo di Sitil	acheron
+incantesimo di grimorio	Parallela	Gemellare	Codice, Tomo di Sitil	acheron
+incantesimo di grimorio	Illusion	Illusione	Codice, Tomo di Sitil	acheron
+incantesimo di grimorio	Runic Lock	Chiavistello Runico	Codice, Tomo di Vagras	acheron
+incantesimo di grimorio	Arcane Door	Varco Arcano	Codice, Tomo di Vagras	acheron
+incantesimo di grimorio	Reveal	Svelare	Codice, Tomo di Vagras	acheron
+incantesimo di grimorio	Levitation	Levitazione	Codice, Tomo di Korvax	acheron
+incantesimo di grimorio	Recant	Smentire	Codice, Tomo di Korvax	acheron
+incantesimo di grimorio	Rune Circle	Cerchio Runico	Codice, Tomo di Korvax	acheron
+incantesimo di grimorio	Mystic Tether	Laccio Mistico	Codice, Tomo di Norai	acheron
+incantesimo di grimorio	Fireball	Palla di Fuoco	Codice, Tomo di Norai	acheron
+incantesimo di grimorio	Repudiate	Ripudiare	Codice, Tomo di Exota	acheron
+incantesimo di grimorio	Create Construct	Creare Costrutto	Codice, Tomo di Exota	acheron
+incantesimo di grimorio	Arcane Deflection	Deflessione Arcana	Codice, Tomo di Grynn	acheron
+incantesimo di grimorio	Time Lock	Cronolucchetto	Codice, Tomo di Grynn	acheron
+incantesimo di grimorio	Wall of Flame	Muro di Fiamme	Codice, Tomo di Grynn	acheron
+incantesimo di grimorio	Pass Through	Oltrepasso	Codice, Tomo di Homet	acheron
+incantesimo di grimorio	Plane Gate	Portale Dimensionale	Codice, Tomo di Homet	acheron
+incantesimo di grimorio	Memory Delve	Tuffo nella Memoria	Codice, Tomo di Vyola	acheron
+incantesimo di grimorio	Shared Clarity	Lucidità Condivisa	Codice, Tomo di Vyola	acheron
+incantesimo di grimorio	Transform	Trasformazione	Codice, Tomo di Ronin	acheron
+incantesimo di grimorio	Eternal Enervation	Spossatezza Eterna	Codice, Tomo di Ronin	acheron
+incantesimo di grimorio	Timejammer	Inceppatempo	Codice, Tomo di Yarrow	acheron
+incantesimo di grimorio	Magic Immunity	Immunità alla Magia	Codice, Tomo di Yarrow	acheron
+regola	Asleep	Addormentato	condizione (Torpore)	acheron
+regola	On Fire	On Fire	condizione (Tocco delle Braci)	inglese
+regola	Chained	Chained	condizione (Chains of Affliction)	inglese
+regola	Enraptured	Affascinato	condizione (Fascinazione)	acheron
+regola	Stunned	Stordito	condizione (Scintillio Ipnotico)	nostro
+regola	Invisible	Invisibile	condizione (Invisibilità)	acheron
+regola	Silenced	Silenziato	condizione (Silenzio)	acheron
+regola	Horrified	Horrified	condizione (Dread Notturno)	inglese
+regola	Spectral	Spettrale	condizione (Phantom nel Buio)	acheron
+regola	Corroded	Ustionato	condizione (Dardo Corrosivo)	acheron
+arma primaria	Severed Dragon Claw	Severed Dragon Claw		inglese
+arma secondaria	Fighting Cloak	Fighting Cloak		inglese
+caratteristica equip	Timebending	Timebending		inglese
+regola	Ignited	Ignited	condizione (Red Ooze Oil)	inglese
+regola	Ablaze	Ablaze	condizione (Frammento di Emberite)	inglese

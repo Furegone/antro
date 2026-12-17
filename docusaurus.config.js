@@ -83,6 +83,8 @@ const config = {
     ],
 
 plugins: [
+  // Pagina /glossario, costruita dai file TSV della cartella glossario/
+  require.resolve('./src/plugins/glossario'),
   [
     require.resolve('@easyops-cn/docusaurus-search-local'),
     {
@@ -110,6 +112,7 @@ plugins: [
         },
         items: [
           {to: '/docs/SRD/DAGGERHEART', label: 'SRD', position: 'left'},
+          {to: '/glossario', label: 'Glossario', position: 'left'},
           {to: '/grid', label: 'Links', position: 'left'},
           {to: '/modulo', label: 'Modulo Foundry', position: 'left'}, // ← qui
           { type: 'search', position: 'right'}, // ← Casella di ricerca
@@ -129,6 +132,10 @@ plugins: [
               {
                 label: 'Daggerheart SRD',
                 to: '/docs/SRD/DAGGERHEART',
+              },
+              {
+                label: 'Glossario',
+                to: '/glossario',
               },
                             {
                 label: 'Modulo Foundry',
