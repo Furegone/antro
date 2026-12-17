@@ -19,7 +19,6 @@ export default function Home() {
     <a className={styles.quickButton} href="/antro/glossario">Glossario</a>
     <a className={styles.quickButton} href="/antro/schermo-gm">Schermo GM</a>
     <a className={styles.quickButton} href="/antro/grid">Links</a>
-     <a className={styles.quickButton} href="/antro/modulo">Modulo Foundry</a>
   </div>
 </section>
         <section className={styles.columnsContainer}>

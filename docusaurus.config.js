@@ -115,7 +115,6 @@ plugins: [
           {to: '/glossario', label: 'Glossario', position: 'left'},
           {to: '/schermo-gm', label: 'Schermo GM', position: 'left'},
           {to: '/grid', label: 'Links', position: 'left'},
-          {to: '/modulo', label: 'Modulo Foundry', position: 'left'}, // ← qui
           { type: 'search', position: 'right'}, // ← Casella di ricerca
         ],
       },
