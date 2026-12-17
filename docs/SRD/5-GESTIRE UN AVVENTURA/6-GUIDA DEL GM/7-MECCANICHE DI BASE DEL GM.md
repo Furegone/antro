@@ -1,209 +1,196 @@
-#### TIRARE I DADI
-Il GM non ha Dadi della Dualità; invece, tira un singolo d20 chiamato Dado del GM.
+### TIRARE I DADI
+Il GM non ha Dadi Dualità: tira invece un solo d20, chiamato **Dado del GM (GM's Die)**.
 
-##### TIRI PER COLPIRE DEGLI AVVERSARI
-Quando un avversario attacca un PG, tira il tuo d20 e aggiungi il bonus di attacco dell'avversario al risultato. Se il totale raggiunge o supera l'Evasione del bersaglio, l'attacco ha successo; altrimenti, l'attacco fallisce. In caso di attacco riuscito, tira i dadi danno dell'attacco per determinare quanto infligge.
+#### TIRI D'ATTACCO DEGLI AVVERSARI
+Quando un avversario attacca un PG, tira il d20 e aggiungi il bonus d'attacco dell'avversario. Se il totale è pari o superiore all'Evasione del bersaglio, l'attacco riesce; altrimenti fallisce. Se riesce, tira i dadi di danno dell'attacco per sapere quanti danni infligge.
 
-Se tiri un 20 naturale su un attacco, il tuo tiro ha automaticamente successo e infliggi danni extra. Tira i danni normalmente, quindi aggiungi il numero più alto sui dadi danno al totale. Ad esempio, un attacco che infligge 3d6+2 infligge 18+3d6+2 in caso di successo critico; il successo critico non influisce sul modificatore di danno fisso.
+Se il d20 dà un 20 naturale, l'attacco riesce automaticamente e infligge danni extra: tira i danni come al solito, poi aggiungi al totale il risultato massimo dei dadi di danno. Per esempio, un attacco da 3d6+2 con un successo critico infligge 18+3d6+2: il successo critico non cambia il modificatore fisso.
 
-> Nota: un successo critico su un tiro di reazione di un avversario ha automaticamente successo, ma non conferisce alcun beneficio aggiuntivo.
+> **Nota:** Un successo critico in un tiro reazione di un avversario riesce automaticamente, ma non dà altri benefici.
 
-##### GUIDA SUI TIRI AZIONE
-Dopo che un giocatore descrive una mossa che vuole fare durante il gioco, potresti decidere che un tiro di azione è necessario per determinare come procede la scena. Usa questa guida per determinare cosa presentare al giocatore, scegliendo l'opzione che meglio si adatta alla situazione:
-- Determina se il tiro è necessario, considerando gli Esperienze o il background del PG, la pressione sotto cui agisce e i possibili risultati.
-- Stabilisci la posta in gioco di un tiro di azione prima che il giocatore lo faccia.
-- Comunica eventuali conseguenze inevitabili.
-- Se lo desideri, puoi offrire al giocatore l'opportunità di rinunciare a un tiro di azione in cambio dell'accettazione di un risultato, costo o complicazione interessante.
+### CONSIGLI SUI TIRI AZIONE
+Quando un giocatore descrive la mossa che vuole fare, puoi decidere che serve un tiro azione per capire come prosegue la scena. Usa queste indicazioni, scegliendo quella più adatta alla situazione:
 
-#### FARE MOSSE
-Come GM, hai mosse del GM che cambiano la storia in risposta alle azioni dei giocatori. Le mosse del GM non sono vincolate da incantesimi o effetti specifici: quando fai una mossa del GM, puoi descrivere l'azione nel modo in cui la finzione lo richiede.
-Le mosse del GM avvengono durante i turni del GM. Un turno del GM inizia quando i riflettori passano a loro e finisce quando i riflettori passano di nuovo ai giocatori.
+- valuta se il tiro serve davvero, tenendo conto delle Esperienze o della storia del PG, della pressione sotto cui agisce e dei possibili esiti;
+- chiarisci la posta in gioco prima che il giocatore tiri;
+- comunica le conseguenze inevitabili;
+- se vuoi, puoi offrire al giocatore di rinunciare al tiro in cambio di un esito, un costo o una complicazione interessante.
 
-##### QUANDO FARE UNA MOSSA
-Il GM può fare una mossa del GM ogni volta che vuole, ma la frequenza e la gravità dipendono dal tipo di storia che stai raccontando, dalle azioni che i tuoi giocatori intraprendono e dal tono della sessione che stai gestendo.
+### FARE MOSSE
+Come GM hai delle **mosse del GM (GM moves)** che cambiano la storia in risposta alle azioni dei giocatori. Non sono legate a incantesimi o effetti precisi: quando fai una mossa del GM, puoi descrivere l'azione come la storia richiede.
+
+Le mosse del GM si fanno durante i turni del GM. Un turno del GM comincia quando i riflettori passano a te e finisce quando tornano ai giocatori.
+
+#### QUANDO FARE UNA MOSSA
+Puoi fare una mossa del GM quando vuoi, ma quanto spesso e quanto dura dipende dal tipo di storia che racconti, dalle azioni dei giocatori e dal tono della sessione.
 
 Fai una mossa del GM quando i giocatori:
-- Tirano con Paura
-- Falliscono un tiro di azione
-- Fanno qualcosa che ha conseguenze inevitabili
-- Ti danno una "opportunità d'oro" (un'apertura che richiede una risposta immediata)
-- Ti guardano per sapere cosa succede dopo
 
-##### SCEGLIERE LE MOSSE DEL GM
-Il risultato del tiro di azione di un giocatore determina la tua risposta:
-In caso di **Successo Critico**, lasci che il giocatore descriva il suo successo, quindi gli dai un'opportunità o un vantaggio aggiuntivo.
-In caso di **Successo con Speranza**, lasci che il giocatore descriva il suo successo, quindi mostri come il mondo reagisce ad esso.
-In caso di **Successo con Paura**, lavori con il giocatore per descrivere il suo successo, quindi guadagni una Paura e fai una mossa del GM per introdurre una conseguenza minore, una complicazione o un costo:
+- tirano con Paura;
+- falliscono un tiro azione;
+- fanno qualcosa che ha conseguenze inevitabili;
+- ti offrono un'**occasione d'oro** (golden opportunity), cioè un'apertura che chiede una risposta immediata;
+- ti guardano per sapere che cosa succede adesso.
 
-- Un avversario attacca
-- Il PG segna uno Stress
-- Introduci una nuova minaccia
-- Aumenti la posta in gioco del conflitto
+#### SCEGLIERE LE MOSSE DEL GM
+L'esito del tiro azione del giocatore decide la tua risposta:
 
-In caso di **Fallimento con Speranza**, descrivi come il PG fallisce nell'ottenere ciò che vuole, quindi fai una mossa del GM per introdurre una conseguenza minore, una complicazione o un costo:
+- **Successo Critico:** lasci che il giocatore descriva il suo successo, poi gli dai un'occasione o un vantaggio in più.
+- **Successo con Speranza:** lasci che il giocatore descriva il suo successo, poi mostri come reagisce il mondo.
+- **Successo con Paura:** descrivi il successo insieme al giocatore, poi prendi una Paura e fai una mossa del GM per introdurre una conseguenza, una complicazione o un costo minore: un avversario attacca, il PG segna uno Stress, introduci una nuova minaccia, alzi la posta del conflitto.
+- **Fallimento con Speranza:** descrivi come il PG non ottiene ciò che vuole, poi fai una mossa del GM per introdurre una conseguenza, una complicazione o un costo minore: un avversario attacca, il PG segna uno Stress, introduci una nuova minaccia, alzi la posta del conflitto.
+- **Fallimento con Paura:** descrivi come le cose vanno storte, poi fai una mossa del GM per introdurre una conseguenza, una complicazione o un costo grave: metti il PG in pericolo immediato, lo rendi il bersaglio di più avversari, lo separi dal gruppo, gli fai perdere per sempre un'occasione importante.
 
-- Un avversario attacca
-- Il PG segna uno Stress
-- Introduci una nuova minaccia
-- Aumenti la posta in gioco del conflitto
+> **Promemoria: risolvere i tiri azione.** Se non sai come risolvere un tiro, pensa a queste formule:
+> - **Successo con Speranza:** "Sì, e…" (ottieni ciò che vuoi e una Speranza).
+> - **Successo con Paura:** "Sì, ma…" (ottieni ciò che vuoi, ma c'è una conseguenza, e il GM ottiene una Paura).
+> - **Fallimento con Speranza:** "No, ma…" (le cose non vanno come previsto, ma ottieni una Speranza).
+> - **Fallimento con Paura:** "No, e…" (le cose non vanno come previsto e peggiorano; il GM ottiene una Paura).
 
-In caso di **Fallimento con Paura**, descrivi come le cose vanno male, quindi fai una mossa del GM per introdurre una conseguenza maggiore, una complicazione o un costo:
+Se la storia non ti suggerisce una mossa chiara, prendi spunto dagli esempi di mosse del GM: introdurre un nuovo ostacolo o nemico, chiedere al giocatore che cosa succede, far segnare uno Stress al PG, dire ai giocatori "va tutto bene… per ora".
 
-- Li metti in pericolo immediato
-- Diventano il focus di più avversari
-- Sono separati dal loro party
-- Perdono un'opportunità importante per sempre.
+#### MOSSE MORBIDE E MOSSE DURE
+Le **mosse morbide (soft moves)** sono più clementi con i giocatori: danno al gruppo informazioni nuove sulla scena e l'occasione di reagire. Le **mosse dure (hard moves)** sono più severe, più incisive o più dirette: i PG non hanno modo di interrompere, cambiare o prevedere l'esito.
 
-#### RIFERIMENTO RAPIDO:
+Usa mosse più morbide sui tiri con Speranza e più dure sui tiri con Paura.
 
-##### RISOLVERE I TIRI DI AZIONE
+**Esempi di mosse del GM**
 
-*Se non sei sicuro di come risolvere un tiro, pensa a queste frasi rapide:*
+- Mostrare come reagisce il mondo.
+- Fare una domanda e costruire sulla risposta.
+- Far agire un PNG secondo le sue motivazioni.
+- Spingere un PG ad agire mettendogli davanti i suoi obiettivi.
+- Segnalare una minaccia imminente fuori scena.
+- Rivelare una verità sgradita o un pericolo inaspettato.
+- Costringere il gruppo a dividersi.
+- Far segnare Stress a un PG.
+- Fare una mossa che i personaggi non vedono.
+- Mostrare i danni collaterali.
+- Rimuovere una condizione da un avversario.
+- Cambiare l'ambiente.
+- Mettere sotto i riflettori un avversario.
+- Catturare qualcuno o qualcosa di importante.
+- Usare contro un PG la sua storia passata.
+- Togliere un'occasione per sempre.
 
-**Successo con Speranza**: Sì, e... (Ottieni ciò che vuoi e guadagni una Speranza.)
-**Successo con Paura**: Sì, ma... (Ottieni ciò che vuoi, ma c'è una conseguenza, e il GM guadagna una Paura.)
-**Fallimento con Speranza**: No, ma... (Le cose non vanno come previsto, ma guadagni una Speranza.)
-**Fallimento con Paura**: No, e... (Le cose non vanno come previsto e peggiorano. Il GM guadagna una Paura.)
-
-Se la mossa che dovresti fare non è ovvia dalla finzione, prendi ispirazione dall'elenco "Esempi di Mosse del GM":
-
-- Introduci un nuovo ostacolo o nemico
-- Chiedi al giocatore cosa succede
-- Fai segnare uno Stress al PG
-- Di' ai giocatori "tutto va bene... per ora."
-
-##### MOSSE SOFT E HARD
-Le **mosse soft** sono più facili per i giocatori: danno al gruppo nuove informazioni sulla scena e offrono loro l'opportunità di reagire ad esse. Le **mosse hard** sono più dure, più d'impatto o più dirette: i PG non hanno un'apertura per interrompere, alterare o anticipare il risultato.
-Usa mosse più soft sui tiri con Speranza e mosse più hard sui tiri con Paura.
-
-> - **Esempi di Mosse del GM**
-> - Mostra come il mondo reagisce
-> - Fai una domanda e costruisci sulla risposta
-> - Fai agire un PNG in conformità con il suo motivo
-> - Spingi un PG a compiere un'azione sfruttando le sue motivazioni
-> - Segnala un'imminente minaccia fuori campo
-> - Rivela una verità sgradita o un pericolo inaspettato
-> - Forza il gruppo a dividersi
-> - Fai segnare uno Stress a un PG
-> - Fai una mossa che i personaggi non vedono
-> - Mostra i danni collaterali
-> - Rimuovi una condizione da un avversario
-> - Cambia l'ambiente
-> - Metti in risalto un avversario
-> - Cattura qualcuno o qualcosa di importante
-> - Usa il background di un PG contro di lui
-> - Togli un'opportunità in modo permanente.
-
-#### USARE LA PAURA
-Inizi una campagna con 1 Paura per PG nel party. 
-Guadagni Paura ogni volta che un PG tira con Paura, i PG fanno un riposo (vedi: RIPOSO), o quando un'abilità o un effetto ti dice di farlo. 
-Non puoi mai avere più di 12 Paura alla volta.
-
-La Paura si trasferisce tra le sessioni.
+### USARE LA PAURA
+Inizi la campagna con 1 Paura per ogni PG del gruppo. Ottieni Paura quando un PG tira con Paura, quando i PG riposano (vedi [Interludio](/docs/SRD/4-MECCANICHE%20DI%20BASE/012-COMBATTIMENTO/7-INTERLUDIO.md)) o quando te lo dice una capacità o un effetto. Non puoi mai avere più di 12 Paure. La Paura resta da una sessione all'altra.
 
 Spendi una Paura per:
-- Interrompere i giocatori per rubare i riflettori e fare una mossa
-- Fare una mossa del GM aggiuntiva
-- Usare una Caratteristica Paura di un avversario
-- Usare una Caratteristica Paura di un ambiente
-- Aggiungere un'Esperienza di un avversario a un tiro
 
-La tensione drammatica di una scena è correlata alla quantità di Paura che spendi durante essa. Per una guida su quanta Paura dovresti spendere in una scena, consulta la seguente tabella:
+- interrompere i giocatori, rubare i riflettori e fare una mossa;
+- fare una mossa del GM in più;
+- usare un Privilegio della Paura di un avversario;
+- usare un Privilegio della Paura di un ambiente;
+- aggiungere a un tiro un'Esperienza di un avversario.
 
-| Tensione     | Descrizione                                                                                                                                                                                                       | Paura Spesa |
-| ------------ | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ----------- |
-| Trascurabile | Un momento di recupero tra PG dopo una scena emotivamente intensa; raccogliere informazioni; rifornirsi in un mercato locale; riposare durante il riposo.                                                         | 0–1 Paura   |
-| Minore       | Una sequenza di viaggio; una schermaglia minore che introduce nuovi nemici o segnala problemi futuri.                                                                                                             | 1–3 Paura   |
-| Tipico     | Una battaglia sostanziale con un obiettivo notevole; un viaggio pericoloso che mette alla prova la forza e l'ingegno; un teso incontro sociale per cercare informazioni o aiuto cruciali.                         | 2–4 Paura   |
-| Maggiore     | Una grande battaglia con un avversario Solista o Comandante; una scena che definisce il personaggio con un cambiamento significativo nella storia personale di un personaggio (come rivelazione, crescita e tradimento). | 4–8 Paura   |
-| Apicale      | Un confronto importante con il cattivo di un arco narrativo; una battaglia epica; un duello giudiziario per determinare il destino di un importante PNG.                                                          | 6–12 Paura  |
+La tensione drammatica di una scena va di pari passo con la Paura che spendi. Per capire quanta spenderne in una scena, guarda questa tabella:
 
-Se ti trovi con una **grande quantità di Paura**, considera:
-- **Spendi Veloce**: Spendi Paura prima che i giocatori abbiano la possibilità di reagire
-- **Spendi Spesso**: Spendi Paura ogni volta che i riflettori passano a te
-- **Spendi in Grande**: Spendi Paura per fare più mosse di seguito
+| Scena | Esempi | Paura |
+| --- | --- | :-: |
+| **Di passaggio** | Due PG che si ritrovano dopo una scena carica di emozioni; raccogliere informazioni; rifornirsi al mercato del posto; riposare durante l'interludio. | 0–1 |
+| **Minore** | Un viaggio; una piccola schermaglia che presenta nuovi nemici o annuncia guai futuri. | 1–3 |
+| **Normale** | Una battaglia impegnativa con un obiettivo preciso; un viaggio pericoloso che mette alla prova forza e ingegno; un incontro sociale teso per ottenere informazioni o aiuti cruciali. | 2–4 |
+| **Importante** | Una grande battaglia contro un avversario Solo o un Leader; una scena che definisce un personaggio e cambia la sua storia personale (una rivelazione, una crescita, un tradimento). | 4–8 |
+| **Culminante** | Lo scontro decisivo con il cattivo di un arco narrativo; una battaglia epica e spettacolare; un duello giudiziario che decide il destino di un PNG importante. | 6–12 |
 
-Spendere Paura per fare una mossa comunica l'aumentato impatto della tua azione. Le mosse di Paura spesso includono uno o più di questi elementi:
-- Introdurre nuovi avversari in una scena quando la loro comparsa non è stata prefigurata o manca di contesto.
-- Un avversario che attiva un incantesimo potente o una trasformazione per infliggere danni massicci o potenziare le proprie capacità.
-- Un ambiente che esercita un forte effetto negativo sul party.
+Se ti ritrovi con molta Paura, prova a:
 
-#### LIVELLI DI DIFFICOLTÀ
-La Difficoltà di un tiro per colpire contro un avversario è uguale al punteggio di Difficoltà dell'avversario. La Difficoltà di qualsiasi altro tiro di azione contro un avversario è uguale al punteggio di Difficoltà dell'avversario, più (se applicabile) il valore di uno dei modificatori Esperienza rilevanti dell'avversario.
-Quando un giocatore fa un tiro di azione senza una Difficoltà specificata, il GM imposta la Difficoltà in base alla totalità delle circostanze. Fai riferimento alla seguente tabella per ulteriori indicazioni:
+- **spendere in fretta:** spendi Paura prima che i giocatori possano reagire;
+- **spendere spesso:** spendi Paura ogni volta che i riflettori arrivano a te;
+- **spendere in grande:** spendi Paura per fare più mosse di fila.
 
-##### Agilità
+Spendere Paura per fare una mossa comunica che la tua azione pesa di più. Le mosse con la Paura spesso includono uno o più di questi elementi:
 
-| roll | scatto                                                                                  | salto                                                                                   | manovra                                                                       |
-| ---- | ---------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------- |
-| 5    | Scatta nel raggio di Vicino attraverso un campo aperto con un nemico presente.           | Fa un salto in corsa pari alla metà della tua altezza (circa 90 cm per un umano).        | Cammina lentamente su una trave stretta.                                      |
-| 10   | Scatta nel raggio di Lontano attraverso un campo aperto con un nemico presente.          | Fa un salto in corsa pari alla tua altezza (circa 1,80 m per un umano).                  | Cammina velocemente su una trave stretta.                                     |
-| 15   | Scatta nel raggio di Vicino attraverso un terreno accidentato con un nemico presente.    | Fa un salto in corsa pari al doppio della tua altezza (circa 3,60 m per un umano).       | Corri su una trave stretta.                                                   |
-| 20   | Scatta nel raggio di Vicino attraverso una battaglia attiva con più nemici.              | Fa un salto in corsa pari a tre volte la tua altezza (circa 5,40 m per un umano).        | Corri su una trave stretta con forte vento.                                   |
-| 25   | Scatta nel raggio di Lontano attraverso una battaglia campale in un terreno accidentato. | Fa un salto in corsa pari a cinque volte la tua altezza (circa 9 m per un umano).        | Corri su una trave molto stretta durante un temporale attivo.                 |
-| 30   | Scatta sulle teste dei tuoi nemici in una battaglia campale.                             | Fa un salto in corsa pari a dieci volte la tua altezza (circa 18 m per un umano).        | Corri su una trave larga 2,5 cm, unta d'olio, durante un temporale attivo.    |
+- far entrare in scena nuovi avversari senza che il loro arrivo sia stato preannunciato o abbia un contesto;
+- un avversario che attiva un incantesimo o una trasformazione potente per infliggere danni enormi o potenziarsi;
+- un ambiente che ha un forte effetto negativo sul gruppo.
 
-##### Forza
+### DIFFICOLTÀ DI RIFERIMENTO
+La Difficoltà di un tiro d'attacco contro un avversario è il suo punteggio di Difficoltà. La Difficoltà di ogni altro tiro azione contro un avversario è il suo punteggio di Difficoltà più, se pertinente, il modificatore di una delle sue Esperienze.
 
-| roll | sollevare                                                                  | distruggere                            | immobilizzare                      |
-| ---- | -------------------------------------------------------------------------- | -------------------------------------- | ---------------------------------- |
-| 5    | Solleva una sedia.                                                         | Distruggi un bicchiere di vetro.       | Sottomette un bambino.             |
-| 10   | Solleva un tavolo o un piccolo baule.                                      | Distruggi un piccolo tavolo di legno.  | Sottomette un adulto debole.       |
-| 15   | Solleva una persona adulta o un grande baule.                              | Sfondi una porta di legno.             | Sottomette un adulto medio.        |
-| 20   | Solleva il lato di un carro carico o porta un grande baule su per le scale.| Sfondi un muro di pietra.              | Sottomette un lottatore esperto.   |
-| 25   | Solleva un cavallo, un bue o un grande mostro.                             | Rompi i denti di un drago.             | Sottomette una grande bestia.      |
-| 30   | Solleva un cancello a saracinesca che sta cadendo.                         | Rompi la presa di un dio.              | Sottomette una bestia leggendaria. |
-##### Finezza
+Quando un giocatore fa un tiro azione senza una Difficoltà indicata, il GM la stabilisce in base all'insieme delle circostanze. Usa queste tabelle come riferimento (le altezze sono quelle di un umano).
 
-| roll | controllare                                            | nascondersi                                                                  | armeggiare                                                         |
-| ---- | ------------------------------------------------------ | ---------------------------------------------------------------------------- | ------------------------------------------------------------------ |
-| 5    | Cavalca un cavallo su un terreno facile.               | Evade l'attenzione sotto una copertura completa in una notte senza luna.     | Apri una serratura appiccicosa con la chiave appropriata.          |
-| 10   | Guida un carro trainato da buoi.                       | Evade l'attenzione sotto una copertura limitata in una notte senza luna.     | Apri una semplice scatola rompicapo.                               |
-| 15   | Cavalca un cavallo su un terreno accidentato.          | Evade l'attenzione sotto una copertura limitata in una notte parzialmente nuvolosa. | Disabilita una trappola standard.                           |
-| 20   | Guida un carro su un terreno accidentato.              | Evade l'attenzione nell'ombra in una notte parzialmente nuvolosa.            | Disabilita una trappola complicata.                                |
-| 25   | Cavalca un cavallo selvaggio su un terreno pericoloso. | Evade l'attenzione con una copertura minima in piena luce.                   | Apri una porta assicurata da una sequenza di serrature elaborate.  |
-| 30   | Cavalca una bestia infuriata su un terreno pericoloso. | Evade l'attenzione senza copertura in pieno giorno.                          | Disabilita una trappola incredibilmente sensibile e mortale.       |
-##### Istinto
+#### AGILITÀ
 
-| roll | percepire                                                               | intuire                                                                                 | orientarsi                                                            |
-| ---- | ---------------------------------------------------------------------- | ---------------------------------------------------------------------------------------- | --------------------------------------------------------------------- |
-| 5    | Senti un forte rumore a venti passi di distanza.                      | Rilevi un'imboscata ovvia o noti un inganno palese.                                     | Segui un sentiero ben battuto con buona illuminazione e condizioni favorevoli. |
-| 10   | Senti una voce che parla a cinquanta passi di distanza.              | Rilevi una minaccia imminente o noti le bugie di una persona media.                     | Segui un sentiero medio con buona illuminazione e tempo favorevole.  |
-| 15   | Senti qualcuno camminare nel bosco a cinquanta passi di distanza.    | Rilevi un intento ostile da un nemico o vedi attraverso le bugie di un mercante.        | Segui un sentiero sottile in condizioni difficili.                   |
-| 20   | Senti qualcuno che si intrufola nel bosco a cinquanta passi.         | Rilevi l'ostilità velata di un politico o un assassino nelle vicinanze.                 | Segui un sentiero sottile in condizioni avverse.                     |
-| 25   | Senti un animale che si aggira a cinquanta passi di distanza.        | Identifichi un complotto di un maestro spia o leggi le vere intenzioni di un politico.  | Trovi la tua strada senza sentiero in condizioni pericolose.         |
-| 30   | Senti un uccello che si tuffa a cento passi di distanza.             | Senti un briciolo di dubbio nella voce di un dio.                                        | Trovi la tua strada attraverso il labirinto di un dio dell'inganno.  |
-##### Presenza
+| Tiro | Scattare | Saltare | Muoversi in equilibrio |
+| :-: | --- | --- | --- |
+| 5 | Scattare entro distanza Ravvicinata in campo aperto con un nemico presente. | Saltare con rincorsa metà della tua altezza (circa 90 cm). | Camminare piano su una trave stretta. |
+| 10 | Scattare entro distanza Lontana in campo aperto con un nemico presente. | Saltare con rincorsa la tua altezza (circa 1,8 m). | Camminare veloce su una trave stretta. |
+| 15 | Scattare entro distanza Ravvicinata su terreno accidentato con un nemico presente. | Saltare con rincorsa il doppio della tua altezza (circa 3,6 m). | Correre su una trave stretta. |
+| 20 | Scattare entro distanza Ravvicinata in mezzo a una battaglia con più nemici. | Saltare con rincorsa il triplo della tua altezza (circa 5,5 m). | Correre su una trave stretta con vento forte. |
+| 25 | Scattare entro distanza Lontana in una battaglia campale su terreno accidentato. | Saltare con rincorsa cinque volte la tua altezza (circa 9 m). | Correre su una trave strettissima sotto un temporale. |
+| 30 | Correre sulle teste dei nemici in una battaglia campale. | Saltare con rincorsa dieci volte la tua altezza (circa 18 m). | Correre su una trave larga due dita e coperta d'olio sotto un temporale. |
 
-| roll | affascinare                                                                    | esibirsi                                                                                  | ingannare                          |
-| ---- | ------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------ | ---------------------------------- |
-| 5    | Conquista la fiducia di un vicino amichevole.                                  | Guadagna un pasto da una folla amichevole.                                                 | Inganna un conoscente fidato.      |
-| 10   | Conquista la fiducia di uno sconosciuto amichevole.                            | Guadagna vitto e alloggio in una piccola città o impressiona una piccola folla.           | Inganna uno sconosciuto medio.     |
-| 15   | Conquista la fiducia di uno sconosciuto cauto o entra a una festa di nobili.   | Guadagna vitto e alloggio in una locanda di basso livello o impressiona una grande folla. | Inganna un mercante medio.         |
-| 20   | Conquista la fiducia di un nemico comprensivo o entra a una festa del nemico.  | Guadagna alloggio in una locanda di alto livello o impressiona un intero teatro.          | Inganna un cortigiano esperto.     |
-| 25   | Metti un nemico contro il suo sovrano o entra in una corte fatata.             | Guadagna il tuo mantenimento in una corte reale o impressiona un intero colosseo.         | Inganna un maestro spia.           |
-| 30   | Convinci un dio ostile a concederti un favore.                                 | Ti salvi dall'esecuzione dopo aver offeso la regina.                                      | Inganna un dio.                    |
-##### Conoscenza
+#### FORZA
 
-| roll | ricordare                                                       | analizzare                                                                     | comprendere                                                      |
-| ---- | --------------------------------------------------------------- | ------------------------------------------------------------------------------ | ---------------------------------------------------------------- |
-| 5    | Richiama fatti insoliti sulla tua comunità.                    | Svela una metafora ovvia in un testo semplice.                                 | Impara abilità semplici da un insegnante eccellente.             |
-| 10   | Richiama fatti insoliti su una comunità vicina.                | Identifica un sottotesto ovvio in una conversazione.                           | Impara abilità semplici da un insegnante medio.                  |
-| 15   | Richiama fatti insoliti su una comunità lontana.               | Rompi un cifrario medio in un messaggio codificato.                            | Impara abilità complesse da un insegnante eccellente.            |
-| 20   | Richiama fatti specializzati su una comunità lontana.          | Identifica una debolezza in un piano di battaglia complicato.                  | Impara abilità complesse in condizioni difficili.                |
-| 25   | Richiama fatti specializzati su un regno caduto.               | Prevedi la caduta di una nazione basata su misfatti nascosti.                  | Impara abilità complesse rapidamente in condizioni pericolose.   |
-| 30   | Richiama informazioni segrete su un gruppo storico oscuro.     | Identifica la debolezza nella forma di combattimento di un campione divino.    | Impara abilità complesse rapidamente da informazioni incomplete. |
+| Tiro | Sollevare | Sfondare | Lottare |
+| :-: | --- | --- | --- |
+| 5 | Sollevare una sedia. | Distruggere un bicchiere di vetro. | Immobilizzare un bambino. |
+| 10 | Sollevare un tavolo o un baule piccolo. | Distruggere un tavolino di legno. | Immobilizzare un adulto debole. |
+| 15 | Sollevare un adulto o un baule grande. | Sfondare una porta di legno. | Immobilizzare un adulto qualsiasi. |
+| 20 | Sollevare un lato di un carro carico o portare un baule grande su per le scale. | Sfondare un muro di pietra. | Immobilizzare un lottatore esperto. |
+| 25 | Sollevare un cavallo, un bue o un mostro grande. | Spezzare i denti di un drago. | Immobilizzare una grossa bestia. |
+| 30 | Sollevare una saracinesca che sta cadendo. | Spezzare la presa di un dio. | Immobilizzare una bestia leggendaria. |
 
-#### DARE VANTAGGIO E SVANTAGGIO
-*Per comunicare in modo vivido come le azioni o le circostanze di un PG influenzano la sua capacità di agire, concedi un dado di vantaggio (o imponi un dado di svantaggio) invece di modificare la Difficoltà di un tiro di azione.*
+#### ASTUZIA
 
-##### TIRI DI AZIONE DEGLI AVVERSARI
-Di default, gli avversari normalmente non fanno tiri azione tranne che per i tiri per colpire e qualsiasi azione unica descritta nei loro blocchi di statistiche. Qualsiasi altra azione che un avversario tenta ha semplicemente successo senza un tiro di azione; se vuoi che l'azione di un avversario abbia una possibilità di fallimento, fai fare invece i tiri di reazione ai PG rilevanti.
+| Tiro | Controllare | Nascondersi | Armeggiare |
+| :-: | --- | --- | --- |
+| 5 | Cavalcare su un terreno facile. | Non farsi notare, ben coperto, in una notte senza luna. | Aprire una serratura dura con la chiave giusta. |
+| 10 | Guidare un carro trainato da buoi. | Non farsi notare, poco coperto, in una notte senza luna. | Aprire un semplice scrigno a rompicapo. |
+| 15 | Cavalcare su un terreno accidentato. | Non farsi notare, poco coperto, in una notte normale. | Disattivare una trappola comune. |
+| 20 | Guidare un carro su un terreno accidentato. | Non farsi notare, nell'ombra, in una notte normale. | Disattivare una trappola complicata. |
+| 25 | Cavalcare un cavallo selvatico su un terreno pericoloso. | Non farsi notare, quasi senza copertura, in piena luce. | Aprire una porta chiusa da una serie di serrature elaborate. |
+| 30 | Cavalcare una bestia infuriata su un terreno pericoloso. | Non farsi notare, senza copertura, in pieno giorno. | Disattivare una trappola mortale e sensibilissima. |
 
-Tuttavia, per compiti particolarmente drammatici o difficili che i PG non possono influenzare, puoi dare un tiro di azione a un avversario comunque. Per un tiro azione di un avversario, tira un d20. Se il risultato è uguale o maggiore della Difficoltà dell'azione, l'azione ha successo, altrimenti fallisce. Puoi spendere una Paura prima di tirare per aggiungere un Esperienza rilevante dal blocco di statistiche dell'avversario al totale. Usa la stessa procedura quando un avversario fa un tiro di reazione.
+#### ISTINTO
 
-##### VANTAGGI E SVANTAGGI DELL'AVVERSARIO
-Se un avversario ha vantaggio su un tiro azione, il GM tira un d20 in più e conta solo il risultato più alto. Se un avversario ha svantaggio su un tiro azione, il GM tira un d20 in più e conta solo il risultato più basso.
+| Tiro | Percepire | Intuire | Orientarsi |
+| :-: | --- | --- | --- |
+| 5 | Sentire un rumore forte a venti passi. | Accorgersi di un'imboscata evidente o di un inganno evidente. | Seguire un sentiero battuto con buona luce e bel tempo. |
+| 10 | Sentire una voce che parla a cinquanta passi. | Accorgersi di una minaccia incombente o delle bugie di una persona qualunque. | Seguire un sentiero normale con buona luce e bel tempo. |
+| 15 | Sentire qualcuno che cammina nel bosco a cinquanta passi. | Cogliere le intenzioni ostili di un nemico o le bugie di un mercante. | Seguire un sentiero poco visibile in condizioni difficili. |
+| 20 | Sentire qualcuno che si muove furtivo nel bosco a cinquanta passi. | Cogliere l'ostilità velata di un politico o accorgersi di un assassino vicino. | Seguire un sentiero poco visibile in condizioni proibitive. |
+| 25 | Sentire un animale in caccia a cinquanta passi. | Scoprire il piano di un capo delle spie o capire le vere intenzioni di un politico. | Trovare la strada senza sentiero in condizioni pericolose. |
+| 30 | Sentire un uccello in picchiata a cento passi. | Cogliere un'ombra di dubbio nella sentenza di un dio. | Trovare la strada nel labirinto di un dio ingannatore. |
 
-##### ATTACCHI DELL'AVVERSARIO
-Quando un avversario attacca un PG, il GM tira un d20 e aggiunge il Modificatore di Attacco dell'avversario al risultato. Se il totale eguaglia o supera l'Evasione del bersaglio, l'attacco ha successo; altrimenti, fallisce. Prima di tirare, il GM può concedere vantaggio all'avversario attaccante, imporre svantaggio o spendere una Paura per aggiungere un'Esperienza rilevante dal blocco statistiche dell'avversario al totale. In caso di successo, l'avversario infligge il danno elencato nel suo blocco statistiche al bersaglio. Quando un'azione di un avversario permette al GM di fare un attacco contro più bersagli, si fa un unico tiro attacco e lo si confronta con l'Evasione di ogni bersaglio separatamente.
+#### PRESENZA
+
+| Tiro | Affascinare | Esibirsi | Ingannare |
+| :-: | --- | --- | --- |
+| 5 | Conquistare la fiducia di un vicino amichevole. | Guadagnarsi un pasto da una folla amichevole. | Imbrogliare un conoscente che si fida. |
+| 10 | Conquistare la fiducia di uno sconosciuto amichevole. | Guadagnarsi vitto e alloggio in un paesino o impressionare una piccola folla. | Imbrogliare uno sconosciuto qualunque. |
+| 15 | Conquistare la fiducia di uno sconosciuto diffidente o farsi invitare alla festa di un nobile. | Guadagnarsi vitto e alloggio in una taverna modesta o impressionare una grande folla. | Imbrogliare un mercante qualunque. |
+| 20 | Conquistare la fiducia di un nemico ben disposto o farsi invitare alla festa di un nemico. | Guadagnarsi l'alloggio in una taverna di lusso o impressionare un teatro pieno. | Imbrogliare un cortigiano esperto. |
+| 25 | Mettere un nemico contro il suo sovrano o farsi ammettere a una corte fatata. | Guadagnarsi da vivere a una corte reale o impressionare un'arena piena. | Imbrogliare un capo delle spie. |
+| 30 | Convincere un dio ostile a concederti un favore. | Salvarsi dall'esecuzione dopo aver offeso la regina. | Imbrogliare un dio. |
+
+#### CONOSCENZA
+
+| Tiro | Ricordare | Analizzare | Imparare |
+| :-: | --- | --- | --- |
+| 5 | Ricordare fatti poco noti sulla tua comunità. | Capire una metafora evidente in un testo semplice. | Imparare abilità semplici da un ottimo insegnante. |
+| 10 | Ricordare fatti poco noti su una comunità vicina. | Cogliere un sottinteso evidente in una conversazione. | Imparare abilità semplici da un insegnante qualunque. |
+| 15 | Ricordare fatti poco noti su una comunità lontana. | Decifrare un codice comune in un messaggio cifrato. | Imparare abilità complesse da un ottimo insegnante. |
+| 20 | Ricordare fatti specialistici su una comunità lontana. | Trovare il punto debole di un piano di battaglia complicato. | Imparare abilità complesse in condizioni sfavorevoli. |
+| 25 | Ricordare fatti specialistici su un regno caduto. | Prevedere la caduta di una nazione dai suoi misfatti nascosti. | Imparare in fretta abilità complesse in condizioni pericolose. |
+| 30 | Ricordare informazioni segrete su un oscuro gruppo del passato. | Trovare il punto debole nello stile di combattimento di un campione divino. | Imparare in fretta abilità complesse da informazioni incomplete. |
+
+### DARE VANTAGGIO E SVANTAGGIO
+Per far sentire in modo concreto come le azioni o le circostanze di un PG influiscono su ciò che può fare, dagli vantaggio (o imponigli svantaggio) invece di cambiare la Difficoltà del tiro azione.
+
+### TIRI AZIONE DEGLI AVVERSARI
+Di norma gli avversari non fanno tiri azione, tranne i tiri d'attacco e le azioni particolari descritte nei loro profili. Ogni altra azione che un avversario tenta riesce e basta, senza tiro; se vuoi che l'azione di un avversario possa fallire, fai invece fare un tiro reazione ai PG coinvolti.
+
+Per compiti particolarmente drammatici o difficili su cui i PG non possono influire, puoi comunque far fare un tiro azione a un avversario: tira un d20. Se il risultato è pari o superiore alla Difficoltà dell'azione, l'azione riesce, altrimenti fallisce. Prima di tirare puoi spendere una Paura per aggiungere al totale un'Esperienza pertinente dal profilo dell'avversario. Segui la stessa procedura quando un avversario fa un tiro reazione.
+
+### VANTAGGIO E SVANTAGGIO DEGLI AVVERSARI
+Se un avversario ha vantaggio a un tiro azione, il GM tira un d20 in più e tiene solo il risultato più alto. Se ha svantaggio, tira un d20 in più e tiene solo il risultato più basso.
+
+### ATTACCHI DEGLI AVVERSARI
+Quando un avversario attacca un PG, il GM tira un d20 e aggiunge il Modificatore di Attacco dell'avversario. Se il totale è pari o superiore all'Evasione del bersaglio, l'attacco riesce; altrimenti fallisce. Prima di tirare, il GM può dare vantaggio all'avversario che attacca, imporgli svantaggio o spendere una Paura per aggiungere al totale un'Esperienza pertinente dal suo profilo.
+
+Se l'attacco riesce, l'avversario infligge al bersaglio i danni indicati nel suo profilo.
+
+Quando un'azione di un avversario permette al GM di attaccare più bersagli, il GM fa un solo tiro d'attacco e lo confronta con l'Evasione di ciascun bersaglio separatamente.

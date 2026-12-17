@@ -1,25 +1,26 @@
-I conti alla rovescia rappresentano un periodo di tempo o una serie di eventi che precedono un effetto futuro. Un conto alla rovescia inizia con un valore iniziale. Quando un conto alla rovescia avanza, si riduce di 1. L'effetto del conto alla rovescia si attiva quando il valore raggiunge 0.
+I **conti alla rovescia (countdowns)** rappresentano un periodo di tempo o una serie di eventi che precedono un effetto futuro. Un conto alla rovescia parte da un valore iniziale e, ogni volta che avanza, scende di 1. Quando arriva a 0, si attiva il suo effetto.
 
-> **Nota**: Puoi tenere traccia dei conti alla rovescia "girando giù" i dadi o spuntando le caselle.
+> **Nota:** Puoi tenere traccia dei conti alla rovescia girando un dado verso il basso o spuntando delle caselle.
 
-I **conti alla rovescia standard** avanzano ogni volta che un giocatore fa un tiro azione. Se un'abilità di un avversario o dell'ambiente si riferisce a un "Conto alla Rovescia (n)", significa un conto alla rovescia standard con un valore iniziale di n.
+I **conti alla rovescia standard** avanzano ogni volta che un giocatore fa un tiro azione. Se una capacità di un avversario o di un ambiente parla di "Conto alla Rovescia [n]", intende un conto alla rovescia standard con valore iniziale n.
 
-I **conti alla rovescia dinamici** avanzano fino a 3 a seconda dell'esito dei tiri azione. I **conti alla rovescia di conseguenza** sono conti alla rovescia dinamici per effetti negativi. I conti alla **rovescia di progresso** sono conti alla rovescia dinamici per effetti positivi.
-I conti alla rovescia dinamici avanzano secondo questa tabella:
+I **conti alla rovescia dinamici** avanzano fino a 3 a seconda dell'esito dei tiri azione. I **conti alla rovescia di conseguenza** sono conti dinamici che portano a effetti negativi; i **conti alla rovescia di progresso** sono conti dinamici che portano a effetti positivi. Avanzano secondo questa tabella:
 
-##### AVANZAMENTO DEL CONTO ALLA ROVESCIA DINAMICO
+### AVANZAMENTO DEI CONTI ALLA ROVESCIA DINAMICI
 
-| Risultato del Tiro  | Avanzamento del Progresso | Avanzamento della Conseguenza |
-| ------------------- | ------------------------- | ----------------------------- |
-| Fallimento con Paura | Nessun avanzamento        | Scende di 3                   |
-| Fallimento con Speranza | Nessun avanzamento        | Scende di 2                   |
-| Successo con Paura   | Scende di 1               | Scende di 1                   |
-| Successo con Speranza   | Scende di 2               | Nessun avanzamento            |
-| Successo Critico    | Scende di 3               | Nessun avanzamento            |
-#### CARATTERISTICHE AVANZATE DEI CONTI ALLA ROVESCIA
-• Conti alla rovescia con **valori iniziali casuali**.
-• Conti alla rovescia **a ciclo** che si resettano al loro valore iniziale dopo che il loro effetto si è attivato.
-• Conti alla rovescia **crescenti** che aumentano il loro valore iniziale di 1 ogni volta che si ripetono.
-• Conti alla rovescia **decrescenti** che diminuiscono il loro valore iniziale di 1 ogni volta che si ripetono.
-• Conti alla rovescia di progresso e di conseguenza **collegati** che avanzano simultaneamente secondo gli stessi esiti dei tiri azione.
-• **Conti alla rovescia a lungo termine** che avanzano dopo i riposi invece che dopo i tiri azione.
+| Esito del tiro | Progresso | Conseguenza |
+| --- | :-: | :-: |
+| Fallimento con Paura | Non avanza | Scende di 3 |
+| Fallimento con Speranza | Non avanza | Scende di 2 |
+| Successo con Paura | Scende di 1 | Scende di 1 |
+| Successo con Speranza | Scende di 2 | Non avanza |
+| Successo Critico | Scende di 3 | Non avanza |
+
+### VARIANTI AVANZATE
+
+- **Valore iniziale casuale:** il conto alla rovescia parte da un valore tirato a caso.
+- **Ciclici (loop):** dopo che l'effetto si è attivato, il conto riparte dal valore iniziale.
+- **Crescenti:** conti ciclici il cui valore iniziale aumenta di 1 a ogni giro.
+- **Decrescenti:** conti ciclici il cui valore iniziale diminuisce di 1 a ogni giro.
+- **Collegati:** un conto di progresso e uno di conseguenza che avanzano insieme, in base agli stessi esiti dei tiri azione.
+- **A lungo termine:** avanzano dopo i riposi invece che dopo i tiri azione.

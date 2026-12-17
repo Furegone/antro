@@ -1,16 +1,22 @@
-Sta a te e ai tuoi giocatori quanta importanza dare a oro, equipaggiamento e bottino nella vostra campagna. Regola la disponibilità e l'utilità di ricchezza ed equipaggiamento per riflettere il tono, i temi e l'ambientazione della tua campagna. Se non desideri tenere traccia dell'oro, quando i PG vanno a fare acquisti, lascia che ne scelgano uno o due da una breve lista preselezionata che si allinei con l'ambientazione della tua campagna e la posizione attuale del gruppo. Altrimenti, stabilisci i prezzi di beni e servizi regolando le voci nella tabella dei Costi Medi per riflettere l'ambientazione della tua campagna:
+Quanta importanza dare a oro, equipaggiamento e bottino nella campagna lo decidete tu e i giocatori. Regola quanto sono disponibili e utili ricchezze ed equipaggiamento in base al tono, ai temi e all'ambientazione della campagna.
 
-| Beni                                          | Prezzo       |
-| --------------------------------------------- | ------------ |
-| Pasti per un gruppo di avventurieri per notte | 1 Manciata    |
-| Stanza d'albergo standard per notte           | 1 Manciata    |
-| Stanza d'albergo di lusso per notte           | 1 Sacco     |
-| Corsa in carrozza                             | 2 Manciate   |
-| Cavalcatura (cavallo, mulo, ecc.)             | 3 Sacchi      |
-| Strumenti specializzati                       | 3 Manciate   |
-| Vestiti raffinati                             | 3 Manciate   |
-| Vestiti di lusso                              | 1 Sacco       |
-| Equipaggiamento di livello 1 (armi, armature) | 1-5 Manciate |
-| Equipaggiamento di livello 2 (armi, armature) | 1-2 Sacchi    |
-| Equipaggiamento di livello 3 (armi, armature) | 5-10 Sacchi    |
-| Equipaggiamento di livello 4 (armi, armature) | 1-2 Casse   |
+Se non vuoi tenere il conto dell'oro, quando i PG vanno a fare acquisti lasciali scegliere uno o due oggetti da un breve elenco preparato prima, adatto all'ambientazione e al luogo in cui si trova il gruppo.
+
+Altrimenti, fissa i prezzi di beni e servizi adattando alla tua ambientazione le voci della tabella dei Costi Medi:
+
+### COSTI MEDI
+
+| Bene o servizio | Costo |
+| --- | --- |
+| Pasti per un gruppo di avventurieri, per una notte | 1 manciata |
+| Stanza normale in una locanda, per una notte | 1 manciata |
+| Stanza di lusso in una locanda, per una notte | 1 sacco |
+| Viaggio in carrozza | 2 manciate |
+| Cavalcatura (cavallo, mulo, ecc.) | 3 sacchi |
+| Attrezzi specialistici | 3 manciate |
+| Abiti eleganti | 3 manciate |
+| Abiti di lusso | 1 sacco |
+| Equipaggiamento di Rango 1 (armi, armature) | 1–5 manciate |
+| Equipaggiamento di Rango 2 (armi, armature) | 1–2 sacchi |
+| Equipaggiamento di Rango 3 (armi, armature) | 5–10 sacchi |
+| Equipaggiamento di Rango 4 (armi, armature) | 1–2 forzieri |

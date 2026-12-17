@@ -1,81 +1,81 @@
-Queste tre sezioni forniscono una base per aiutarti a trarre il massimo da questo gioco. I "Principi del GM" sono la tua stella polare: in caso di dubbio, torna a questi principi.
+Queste tre sezioni sono le fondamenta per ottenere il meglio dal gioco. I **Principi del GM** sono la tua stella polare: nel dubbio, torna sempre a loro.
 
-#### PRINCIPI DEL GM
+### PRINCIPI DEL GM
 
-##### INIZIA E FINISCI CON LA FINZIONE
-*Usa la finzione per guidare le meccaniche, quindi ricollega le meccaniche alla finzione.*
+#### COMINCIA E FINISCI CON LA STORIA
+Usa la storia per mettere in moto le meccaniche, poi riporta le meccaniche dentro la storia.
 
-##### COLLABORA SEMPRE, SOPRATTUTTO DURANTE I CONFLITTI
-*I PG sono i protagonisti della campagna; l'antagonismo tra giocatore e GM dovrebbe esistere solo nella finzione.*
+#### COLLABORA SEMPRE, SOPRATTUTTO NEI CONFLITTI
+I PG sono i protagonisti della campagna: l'ostilità tra giocatori e GM deve esistere solo nella finzione.
 
-##### RIEMPI IL MONDO DI VITA, MERAVIGLIA E PERICOLO
-*Mostra culture ricche, porta i PG in luoghi meravigliosi e presenta loro creature pericolose.*
+#### RIEMPI IL MONDO DI VITA, MERAVIGLIA E PERICOLO
+Mostra culture ricche, porta i PG in luoghi meravigliosi e mettili di fronte a creature pericolose.
 
-##### FAI DOMANDE E INCORPORA LE RISPOSTE
-*Garantire che le idee dei giocatori siano incluse si traduce in una narrazione che supporta la creatività dell'intero gruppo.*
+#### FAI DOMANDE E USA LE RISPOSTE
+Se le idee dei giocatori entrano nel racconto, la storia sostiene la creatività di tutto il gruppo.
 
-##### DAI PESO A OGNI TIRO
-*Chiedi ai giocatori di tirare solo durante i momenti significativi.*
+#### FAI CONTARE OGNI TIRO
+Chiedi di tirare i dadi solo nei momenti importanti.
 
-##### GIOCA PER SCOPRIRE COSA SUCCEDE
-*Sii sorpreso da ciò che fanno i personaggi, dalle scelte che fanno e dalle persone che diventano.*
+#### GIOCA PER SCOPRIRE CHE COSA SUCCEDE
+Lasciati sorprendere da ciò che fanno i personaggi, dalle scelte che compiono e da chi diventano.
 
-##### NON AVER PAURA DI CAMBIARE
-*Non preoccuparti se devi abbandonare o alterare qualcosa che è venuto prima.*
+#### TIENI LE COSE CON MANO LEGGERA
+Non preoccuparti se devi abbandonare o cambiare qualcosa che avevi stabilito prima.
 
-#### PRATICHE DEL GM
+### BUONE PRATICHE DEL GM
 
-##### COLTIVA UN TAVOLO CURIOSO
-*Segui ciò che cattura l'interesse dei giocatori per promuovere un ambiente di indagine creativa.*
+#### COLTIVA UN TAVOLO CURIOSO
+Segui ciò che attira l'interesse dei giocatori, per creare un clima di esplorazione creativa.
 
-##### GUADAGNA LA FIDUCIA DEI TUOI GIOCATORI
-*Agisci in buona fede, mantieni le tue promesse, ammetti i tuoi erro*ri.
+#### GUADAGNATI LA FIDUCIA DEI GIOCATORI
+Agisci in buona fede, mantieni le promesse, ammetti i tuoi errori.
 
-##### MANTIENI LA STORIA IN MOVIMENTO
-*Fai avanzare la storia attraverso un'azione in escalation, nuove informazioni o circostanze mutevoli dopo ogni tiro di azione, sia che abbia successo o fallisca.*
+#### FAI ANDARE AVANTI LA STORIA
+Dopo ogni tiro azione, riuscito o fallito, fai avanzare la storia con un'azione che si intensifica, informazioni nuove o circostanze che cambiano.
 
-##### PASSA ALL'AZIONE
-*Salta le parti noiose. Quando una scena si trascina, falla finire.*
+#### VAI DRITTO ALL'AZIONE
+Salta le parti noiose. Quando una scena si trascina, chiudila.
 
-##### AIUTA I GIOCATORI A USARE IL GIOCO
-*I giocatori si divertono di più quando li aiuti a capire il sistema.*
+#### AIUTA I GIOCATORI A USARE IL GIOCO
+I giocatori si divertono di più se li aiuti a capire il sistema.
 
-##### CREA UNA META CONVERSAZIONE
-*Dai ai giocatori il potere di parlare fuori dal personaggio, usare strumenti di sicurezza e chiedere chiarimenti.*
+#### APRI UNA CONVERSAZIONE FUORI DAL GIOCO
+Fai sentire i giocatori liberi di parlare fuori dal personaggio, di usare gli strumenti di sicurezza e di chiedere chiarimenti.
 
-##### DI' LORO COSA POTREBBERO SAPERE
-*Non nascondere dettagli ovvi o informazioni importanti ai giocatori.*
+#### DI' LORO CIÒ CHE SAPREBBERO
+Non nascondere ai giocatori dettagli evidenti o informazioni importanti.
 
-##### FONDA IL MONDO SUL MOTIVO
-*Le azioni di un PNG derivano dai loro obiettivi e desideri.*
+#### FONDA IL MONDO SULLE MOTIVAZIONI
+Le azioni di un PNG nascono dai suoi obiettivi e dai suoi desideri.
 
-##### DAI VITA ALLE MECCANICHE DEL GIOCO
-*Dai un buon esempio di come finzione e meccaniche lavorano insieme per migliorare l'esperienza di gioco.*
+#### DAI VITA ALLE MECCANICHE
+Mostra con l'esempio come storia e meccaniche lavorano insieme per rendere migliore l'esperienza di gioco.
 
-##### RIFORMULA PIUTTOSTO CHE RIGETTARE
-Se il contributo di un giocatore è in conflitto con la finzione, lavora con lui per rimodellarlo.
+#### RIFORMULA INVECE DI RIFIUTARE
+Se il contributo di un giocatore va contro la storia, lavora con lui per dargli una forma nuova.
 
-##### LAVORA IN MOMENTI 
-*Quando inquadri una scena, decidi quali battute devono essere assaporate e quali non devono indugiare.*
+#### LAVORA CON MOMENTI E MONTAGGI
+Quando imposti una scena, decidi quali passaggi vanno gustati con calma e quali non devono durare.
 
-#### TRAPPOLE DA EVITARE
+### INSIDIE DA EVITARE
 
-##### MINARE GLI EROI
-*Se un tiro non va bene, mostra come è stato influenzato dall'abilità di un avversario, da fattori ambientali o da sorprese inaspettate, piuttosto che dall'incompetenza del PG.*
+#### SMINUIRE GLI EROI
+Se un tiro va male, mostra che la colpa è dell'abilità di un avversario, dell'ambiente o di una sorpresa inaspettata, non dell'incompetenza del PG.
 
-##### DIRE SEMPRE AI GIOCATORI COSA TIRARE
-*Lascia che i giocatori decidano come affrontare una sfida.*
+#### DIRE SEMPRE AI GIOCATORI CHE COSA TIRARE
+Lascia che siano i giocatori a decidere come affrontare una sfida.
 
-##### TAGLIA LE SCENE CHE SI TRASCINANO
-*Cambia o taglia quando una scena è conclusa, l'energia del tavolo sta calando o le persone stanno parlando in circolo.*
+#### LASCIAR TRASCINARE LE SCENE
+Scuoti le cose o taglia quando una scena è finita, quando l'energia del tavolo cala o quando si gira in tondo.
 
-##### SOLUZIONI UNICHE
-*Non fossilizzarti su una sola risposta giusta a un problema. Se i giocatori hanno un'idea intelligente, falla funzionare.*
+#### SOLUZIONI UNICHE
+Non fissarti su un'unica risposta giusta a un problema. Se i giocatori hanno un'idea brillante, falla funzionare.
 
-##### ECCESSIVA PIANIFICAZIONE
-*Dedica il tuo tempo di preparazione a inventare situazioni invece di scrivere scene. Se i giocatori ti sorprendono, prenditi una pausa per pensare alle tue opzioni.*
+#### PREPARARE TROPPO
+Usa il tempo di preparazione per inventare situazioni, non per scrivere scene già decise. Se i giocatori ti sorprendono, prenditi una pausa per pensare alle tue opzioni.
 
-##### ACCUMULARE PAURA
-*Spendi Paura quando ne hai l'opportunità. I giocatori ne genereranno sempre di più.*
+#### TENERSI LA PAURA
+Spendi la Paura quando ne hai l'occasione: i giocatori ne genereranno sempre altra.
 
-> Per una guida più approfondita del GM, vedi pag. 140 del  Manuale Base di Daggerheart.
+*Per consigli più approfonditi sul ruolo del GM, vedi il Manuale Base di Daggerheart.*

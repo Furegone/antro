@@ -1,182 +1,192 @@
 ### USARE GLI AVVERSARI
 
-#### BLOCCHI STATISTICHE DEGLI AVVERSARI
-Tutte le informazioni necessarie per gestire un avversario sono contenute nel suo blocco statistiche. Il blocco statistiche di un avversario include:
+#### SCHEDA DELL'AVVERSARIO
+La scheda di un avversario contiene tutto ciò che serve per gestirlo al tavolo:
 
 ##### NOME
-Ogni blocco statistiche ha un nome unico. Le abilità che influenzano gli avversari con un certo nome includono tutti gli avversari che usano quel blocco statistiche, indipendentemente dal loro nome nella storia.
+Ogni scheda ha un nome proprio. Le capacità che riguardano gli avversari con un certo nome valgono per tutti gli avversari che usano quella scheda, qualunque sia il nome che portano nella storia.
 
-##### TIER
-Ogni avversario è progettato per opporsi a PG di un certo **tier**. Se affronti il gruppo con un avversario di un altro tier, regola le sue statistiche.
+##### RANGO
+Ogni avversario è pensato per affrontare PG di un certo **Rango**. Se lo metti contro un gruppo di un Rango diverso, adatta le sue statistiche.
 
 ##### TIPO
-Il **tipo** dell'avversario appare accanto al suo tier. Il tipo di un avversario rappresenta il ruolo che gioca in un conflitto. I tipi di avversari sono:
+Il **tipo** compare accanto al Rango e indica il ruolo che l'avversario ha in un conflitto. I tipi sono:
 
-**Picchiatori**: resistenti; infliggono attacchi potenti.
-**Orde**: gruppi di creature identiche che agiscono insieme come un'unica unità.
-**Comandanti**: comandano e evocano altri avversari.
-**Sgherri**: facilmente eliminabili ma pericolosi in gran numero.
-**Attaccanti a distanza**: fragili negli incontri ravvicinati ma infliggono danni elevati a distanza.
-**Furtivi**: manovrano e sfruttano le opportunità per tendere imboscate agli avversari.
-**Sociali**: presentano sfide basate sulla conversazione anziché sul combattimento.
-**Solisti**: presentano una sfida formidabile per un intero gruppo, con o senza supporto.
-**Tipici**: rappresentativi del loro gruppo fittizio.
-**Supporti**: migliorano i loro alleati e ostacolano i loro avversari.
+- **Bruiser**: resistente, sferra attacchi potenti.
+- **Horde**: un gruppo di creature identiche che agiscono insieme come un'unica unità.
+  *Nota:* il numero di creature rappresentate da ogni Punto Ferita di un'Horde è indicato con "X/PF". Per esempio, un'Horde (2/PF) con 3 PF rappresenta un gruppo di sei creature.
+- **Leader**: comanda ed evoca altri avversari.
+- **Minion**: facile da abbattere, ma pericoloso in gran numero.
+- **Ranged**: fragile da vicino, ma infligge molti danni a distanza.
+- **Skulk**: si muove di soppiatto e sfrutta ogni occasione per cogliere di sorpresa i nemici.
+- **Social**: presenta sfide fatte di dialogo anziché di combattimento.
+- **Solo**: è una sfida temibile per un intero gruppo, con o senza aiuti.
+- **Standard**: rappresenta il tipico membro del suo gruppo nella storia.
+- **Support**: rafforza gli alleati e ostacola i nemici.
 
 ##### DESCRIZIONE
 Un riassunto dell'aspetto e del comportamento dell'avversario.
 
-##### MOTIVI E TATTICHE
-Impulsi, azioni e obiettivi suggeriti per l'avversario.
+##### MOTIVAZIONI E TATTICHE
+Impulsi, azioni e obiettivi che l'avversario potrebbe seguire.
 
-##### DIFFICOLTA
-La Difficoltà di qualsiasi tiro fatto contro l'avversario, salvo diversa indicazione.
+##### DIFFICOLTÀ
+La Difficoltà di qualsiasi tiro fatto contro l'avversario, salvo indicazione diversa.
 
 ##### SOGLIE DI DANNO, PUNTI FERITA E STRESS
-Questi sistemi funzionano allo stesso modo per i PG. I numeri elencati dopo "Soglie" sono le soglie Maggiori e Gravi dell'avversario.
+Funzionano come per i PG. I numeri indicati dopo "Soglie" sono la soglia dei danni Maggiori e quella dei danni Gravi dell'avversario.
 
-##### MODIFICATORE DI ATTACCO
-Quando attacchi con l'avversario, applica questo bonus o penalità al tuo tiro attacco.
+##### MODIFICATORE D'ATTACCO
+Quando attacchi con l'avversario, aggiungi questo bonus (o penalità) al tiro d'attacco.
 
 ##### ATTACCO STANDARD
-Una descrizione della modalità principale con cui l'avversario infligge danni ai PG. Include il nome dell'attacco, la sua portata effettiva e il danno che infligge in caso di successo. Usare l'attacco standard di un avversario è una mossa del GM.
+Il modo principale in cui l'avversario ferisce i PG: indica il nome dell'attacco, la sua portata e i danni che infligge in caso di successo. Usare l'attacco standard di un avversario è una mossa del GM.
 
-##### ESPERIENZA (OPZIONALE)
-Il GM può spendere una Paura per aggiungere un'Esperienza rilevante di un avversario per aumentare il suo tiro attacco o aumentare la Difficoltà di un tiro fatto contro di loro.
+##### ESPERIENZE (FACOLTATIVE)
+Il GM può spendere una Paura per aggiungere un'Esperienza pertinente dell'avversario al suo tiro d'attacco, oppure alla Difficoltà di un tiro fatto contro di lui.
 
 > **ESEMPI DI ESPERIENZE:**
-> Acrobazia, Agguato, Baratto, Maestro di lame, Guardia del corpo, Comandante, Caccia dall'alto, Intimidazione, Intrusione, Sensi acuti, Conoscenza magica, Amico della natura, Navigazione, Nobiltà, Riflessi rapidi, Mondano, Furtività, Segugio.
+> Acrobazia, Agguato, Baratto, Maestro di Lama, Guardia del Corpo, Comandante, Caccia dall'Alto, Intimidazione, Intrusione, Sensi Acuti, Conoscenze Magiche, Amico della Natura, Navigazione, Nobiltà, Riflessi Rapidi, Vita Mondana, Furtività, Seguire le Tracce.
 
-##### CARATTERISTICA(E)
-Ci sono tre tipi di caratteristiche degli avversari: **azioni**, **reazioni** e **passive**. Nota: lo stress di ogni avversario è monitorato individualmente. Se una caratteristica richiede al GM di spendere Stress per attivarla, lo Stress deve provenire dall'avversario la cui caratteristica viene attivata. Se una caratteristica ha un requisito di Paura, deve essere spesa in aggiunta a qualsiasi Paura già spesa — per esempio, per interrompere i PG e mettere in risalto l'avversario.
+##### CARATTERISTICHE
+Le caratteristiche degli avversari sono di tre tipi: **azioni**, **reazioni** e **passive**. Lo Stress di ogni avversario si tiene separato: se una caratteristica richiede al GM di segnare Stress per attivarla, lo Stress va segnato dall'avversario a cui appartiene la caratteristica. Se una caratteristica costa Paura, quella Paura si aggiunge a quella eventualmente già spesa, per esempio per interrompere i PG e mettere l'avversario sotto i riflettori.
 
-- **Azioni**: un attacco speciale o un'altra azione unica che l'avversario può compiere quando i riflettori sono puntati su di lui.
-- **Reazioni**: effetti speciali che entrano in vigore quando si verifica il loro trigger, indipendentemente dal fatto che i riflettori siano puntati sull'avversario.
-- **Passive**: abilità speciali che rimangono attive per impostazione predefinita e non richiedono risorse o trigger per essere attivate.
+- **Azioni**: un attacco speciale o un'altra azione unica che l'avversario può compiere quando è sotto i riflettori.
+- **Reazioni**: effetti che scattano quando si verifica il loro innesco, che l'avversario sia sotto i riflettori o no.
+- **Passive**: capacità sempre attive, che non richiedono risorse né inneschi.
 
-##### CARATTERISTICHE PAURA
-Effetti ad alto impatto che costano una Paura per essere attivati.
+##### PRIVILEGI DELLA PAURA
+Effetti di grande impatto che costano una Paura per essere attivati.
 
-#### ESEMPI DI CARATTERISTICHE DEGLI AVVERSARI:
+#### ESEMPI DI CARATTERISTICHE DEGLI AVVERSARI
 
 ##### AZIONI
-**Cazzotto Potente - Azione**: Fai un attacco contro un bersaglio a portata Molto Vicina. In caso di successo, infliggi X danni fisici diretti.
-**Colpo Lacerante - Azione:** Fai un attacco contro un bersaglio a portata Molto Vicina. In caso di successo, infliggi X danni fisici e il bersaglio deve segnare uno slot Armatura senza ricevere il suo beneficio (possono comunque usare l'armatura per ridurre il danno).
-**Ce n'è Ancora - Azione:** Evoca tre Jagged Knife Lackeys, che appaiono a portata Lontana.
+- ***Haymaker - Azione:*** Fai un attacco contro un bersaglio entro distanza Prossima. In caso di successo, infliggi X danni fisici diretti.
+- ***Shredding Strike - Azione:*** Fai un attacco contro un bersaglio entro distanza Prossima. In caso di successo, infliggi X danni fisici e il bersaglio deve segnare una Casella Armatura senza riceverne i benefici (può comunque usare l'armatura per ridurre i danni).
+- ***More Where That Came From - Azione:*** Evoca tre Jagged Knife Lackey, che compaiono a distanza Lontana.
 
 ##### REAZIONI
-**Colpo Pesante - Reazione:** Quando questo avversario infligge danno con un attacco standard, puoi spendere una Paura per ottenere un bonus di +X al tiro danno.
-**Gioco di Squadra - Reazione**: Quando un altro avversario a portata Molto Vicina di questo avversario infligge X danni a una creatura, puoi segnare uno Stress per fare un attacco standard contro quella stessa creatura. In caso di successo, combina il danno.
-**Slancio - Reazione:** Quando l'avversario fa un attacca con successo un PG, guadagni una Paura.
+- ***Heavy Hitter - Reazione:*** Quando questo avversario infligge danni con un attacco standard, puoi spendere una Paura per ottenere un bonus di +X al tiro dei danni.
+- ***Team-Up - Reazione:*** Quando un altro avversario entro distanza Prossima da questo infligge X danni a una creatura, puoi segnare uno Stress per fare un attacco standard contro la stessa creatura. In caso di successo, somma i danni.
+- ***Momentum - Reazione:*** Quando questo avversario colpisce un PG con un attacco, ottieni una Paura.
 
 ##### PASSIVE
-**Orda (X) - Passiva:** Quando l'Orda ha segnato metà o più dei suoi PF, il suo attacco standard infligge X danni invece.
-**Sgherro (X) - Passiva:** Questo avversario viene sconfitto quando subisce un qualsiasi danno. Per ogni X danno che un PG infligge a questo avversario, sconfiggi un Sgherro aggiuntivo a portata che l'attacco avrebbe colpito.
-**Implacabile (X) - Passiva:** Questo avversario può essere messo in risalto fino a X volte per turno del GM. Spendi Paura come al solito per metterlo in risalto.
-**Lento - Passiva:** Quando metti in risalto questo avversario e non ha un segnalino sul suo blocco statistiche, non può ancora agire. Posiziona un segnalino sul suo blocco statistiche e descrivi cosa si sta preparando a fare. Quando metti in risalto questo avversario e ha un segnalino sul suo blocco statistiche, rimuovi il segnalino e può agire.
-**Forma Arcana - Passiva:** Questo avversario è resistente ai danni magici.
-**Carapace Rinforzato - Passiva:** Quando questo avversario subisce danno fisico, riducilo di X.
+- ***Horde (X) - Passiva:*** Quando l'Horde ha segnato metà o più dei suoi PF, il suo attacco standard infligge invece X danni.
+- ***Minion (X) - Passiva:*** Questo avversario è sconfitto appena subisce danni. Per ogni X danni che un PG gli infligge, sconfiggi un altro Minion che l'attacco avrebbe potuto colpire.
+- ***Relentless (X) - Passiva:*** Questo avversario può andare sotto i riflettori fino a X volte per turno del GM. Spendi Paura come al solito per metterlo sotto i riflettori.
+- ***Slow - Passiva:*** Quando metti sotto i riflettori questo avversario e sulla sua scheda non c'è un segnalino, non può ancora agire: metti un segnalino sulla scheda e descrivi che cosa si prepara a fare. Quando lo metti sotto i riflettori e il segnalino c'è, toglilo: ora l'avversario può agire.
+- ***Arcane Form - Passiva:*** Questo avversario ha resistenza ai danni magici.
+- ***Armored Carapace - Passiva:*** Quando questo avversario subisce danni fisici, riducili di X.
 
-##### CARATTERISTICHE PAURA
-**Esplosione - Azione**: Spendi una Paura per eruttare in un'esplosione fiammeggiante. Fai un attacco contro tutti i bersagli a portata Vicina. I bersagli che l'avversario colpisce subiscono 1d8 danni magici e vengono respinti a portata Lontana.
+##### PRIVILEGI DELLA PAURA
+- ***Explosion - Azione:*** Spendi una Paura perché l'avversario esploda in una vampata di fuoco. Fai un attacco contro tutti i bersagli entro distanza Ravvicinata. I bersagli colpiti subiscono X danni magici e vengono scagliati a distanza Lontana.
+
+##### RISERVA
+Una riserva è un insieme di segnalini condiviso da più avversari. Ogni riserva ha un nome proprio, di solito lo stesso degli avversari che riguarda. A differenza dei normali segnalini degli avversari, quelli di una riserva non si mettono sulla scheda: il GM li tiene da parte. La riserva è vuota all'inizio della scena e si svuota alla fine.
+
+##### EVOLUZIONE
+Un'evoluzione è una caratteristica che trasforma un avversario quando si verificano certe condizioni. Di solito, quando scatta, l'avversario rimuove PF o Stress, cambia le statistiche del suo attacco standard e ottiene nuove caratteristiche. L'evoluzione di un avversario non può scattare più di una volta per scena.
 
 ### COSTRUIRE INCONTRI BILANCIATI
 
-Quando pianifichi una battaglia, inizia con **(3 x il numero di PG in combattimento) + 2 Punti Battaglia** e fai i seguenti aggiustamenti:
-**-1** per un combattimento più facile o più corto
-**-2** se stai usando 2 o più avversari Solista
-**-2** se aggiungi +1d4 (o un +2 statico) a tutti i tiri danno degli avversari
-**+1** se scegli un avversario di un tier inferiore
-**+1** se non includi Picchiatori, Orde, Comandanti o Solisti
-**+2** per un combattimento più difficile o più lungo
+Quando prepari uno scontro, parti da **[(3 × il numero di PG nello scontro) + 2] Punti Battaglia** e applica queste modifiche:
 
-Poi spendi i tuoi Punti Battaglia per aggiungere un avversario all'incontro:
-**Spendi 1 punto** per ogni gruppo di Sgherri pari alla dimensione del gruppo.
-**Spendi 1 punto** per ogni avversario Sociali o Supporti.
-**Spendi 2 punti** per ogni avversario Orda, Attaccanti a distanza, Furtivo o Tipico.
-**Spendi 3 punti** per ogni avversario Comandante.
-**Spendi 4 punti** per ogni avversario Picchiatore.
-**Spendi 5** punti per ogni avversario Solista.
+- **−1** per uno scontro più facile o più breve
+- **−2** se usi 2 o più avversari Solo
+- **−2** se aggiungi +1d4 (o +2 fisso) ai tiri dei danni di tutti gli avversari
+- **+1** se scegli un avversario di un Rango inferiore
+- **+1** se non includi Bruiser, Horde, Leader né Solo
+- **+2** per uno scontro più difficile o più lungo
+
+Poi spendi i Punti Battaglia per aggiungere avversari all'incontro:
+
+- **1 punto** per ogni gruppo di Seguaci numeroso quanto il gruppo dei PG
+- **1 punto** per ogni Social o Support
+- **2 punti** per ogni Horde, Ranged, Skulk o Standard
+- **3 punti** per ogni Leader
+- **4 punti** per ogni Bruiser
+- **5 punti** per ogni Solo
 
 ##### AVVERSARI SCONFITTI
-Quando un avversario perde il suo ultimo Punto Ferita, viene sconfitto: incapacitato, legato, messo in fuga, ucciso o qualsiasi altra cosa il tavolo decida abbia senso.
+Quando un avversario segna il suo ultimo Punto Ferita è sconfitto: messo fuori combattimento, legato, messo in fuga, ucciso o qualsiasi altro esito che al tavolo sembri sensato.
 
-##### LIMITI DI RIFERIMENTO STATISTICI DEGLI AVVERSARI
+##### VALORI DI RIFERIMENTO DEGLI AVVERSARI
 
-| Statistica Avversario   | Tier 1               | Tier 2                | Tier 3                | Tier 4                |
-| ----------------------- | -------------------- | --------------------- | --------------------- | --------------------- |
-| Modificatore di Attacco | +1                   | +2                    | +3                    | +4                    |
-| Dadi Danno              | 1d6+2 a 1d12+4       | 2d6+3 a 2d12+4        | 3d8+3 a 3d12+5        | 4d8+10 a 4d12+15      |
-| Difficoltà              | 11                   | 14                    | 17                    | 20                    |
-| Soglie di Danno         | Maggiore 7/Grave 12 | Maggiore 10/Grave 20 | Maggiore 20/Grave 32 | Maggiore 25/Grave 45 |
+| Statistica dell'avversario | Rango 1             | Rango 2              | Rango 3              | Rango 4              |
+| -------------------------- | ------------------- | -------------------- | -------------------- | -------------------- |
+| Modificatore d'attacco     | +1                  | +2                   | +3                   | +4                   |
+| Dadi dei danni             | da 1d6+2 a 1d12+4   | da 2d6+3 a 2d12+4    | da 3d8+3 a 3d12+5    | da 4d8+10 a 4d12+15  |
+| Difficoltà                 | 11                  | 14                   | 17                   | 20                   |
+| Soglie di danno            | Maggiori 7/Gravi 12 | Maggiori 10/Gravi 20 | Maggiori 20/Gravi 32 | Maggiori 25/Gravi 45 |
 
 
-[Avversari per Tier](/docs/SRD/5-GESTIRE%20UN%20AVVENTURA/8-AVVERSARI/AVVERSARI%20PER%20TIER.md)
+[Avversari per Rango](/docs/SRD/5-GESTIRE%20UN%20AVVENTURA/8-AVVERSARI/AVVERSARI%20PER%20RANGO.md)
 
-[Avversari Tier 1](/docs/SRD/5-GESTIRE%20UN%20AVVENTURA/8-AVVERSARI/AVVERSARI%20TIER%201.md)
+[Avversari di Rango 1](/docs/SRD/5-GESTIRE%20UN%20AVVENTURA/8-AVVERSARI/AVVERSARI%20RANGO%201.md)
 
-[Avversari Tier 2](/docs/SRD/5-GESTIRE%20UN%20AVVENTURA/8-AVVERSARI/AVVERSARI%20TIER%202.md)
+[Avversari di Rango 2](/docs/SRD/5-GESTIRE%20UN%20AVVENTURA/8-AVVERSARI/AVVERSARI%20RANGO%202.md)
 
-[Avversari Tier 3](/docs/SRD/5-GESTIRE%20UN%20AVVENTURA/8-AVVERSARI/AVVERSARI%20TIER%203.md)
+[Avversari di Rango 3](/docs/SRD/5-GESTIRE%20UN%20AVVENTURA/8-AVVERSARI/AVVERSARI%20RANGO%203.md)
 
-[Avversari Tier 4](/docs/SRD/5-GESTIRE%20UN%20AVVENTURA/8-AVVERSARI/AVVERSARI%20TIER%204.md)
-
+[Avversari di Rango 4](/docs/SRD/5-GESTIRE%20UN%20AVVENTURA/8-AVVERSARI/AVVERSARI%20RANGO%204.md)
 
 ### USARE GLI AMBIENTI
-*Gli ambienti rappresentano tutto in una scena al di là dei PG e degli avversari, come lo spazio fisico, gli NPC di sfondo e le forze naturali.*
+*Gli ambienti rappresentano tutto ciò che in una scena non è un PG né un avversario: lo spazio fisico, i PNG sullo sfondo, le forze della natura.*
 
-#### BLOCCO STATISTICHE DELL’AMBIENTE
-Il blocco statistiche di ogni ambiente presenta le sue statistiche meccaniche necessarie:
+#### SCHEDA DELL'AMBIENTE
+La scheda di un ambiente riporta le statistiche che servono per gestirlo:
 
 ##### NOME
-Il nome unico del blocco statistiche dell’ambiente.
+Il nome proprio della scheda dell'ambiente.
 
-##### TIER
-Il Tier dei PG per cui l’ambiente è progettato.
+##### RANGO
+Il Rango dei PG che l'ambiente è pensato per mettere alla prova.
 
 ##### TIPO
-Il tipo di scena che supporta più facilmente:
-• Esplorazioni — luoghi meravigliosi con misteri e meraviglie da scoprire
-• Sociali — luoghi che presentano principalmente sfide interpersonali
-• Attraversamenti— luoghi pericolosi in cui il movimento attraverso e intorno allo spazio stesso è una sfida
-• Eventi — attività o eventi speciali (piuttosto che spazi fisici)
+Il genere di scena che l'ambiente si presta meglio a ospitare:
+
+- **Exploration**: luoghi straordinari, con misteri e meraviglie da scoprire.
+- **Social**: luoghi che presentano soprattutto sfide tra persone.
+- **Traversal**: luoghi pericolosi, in cui la sfida è muoversi attraverso lo spazio stesso.
+- **Event**: attività o avvenimenti particolari, anziché luoghi fisici.
 
 ##### DESCRIZIONE
-Un riassunto evocativo di una riga dell’ambiente.
+Un riassunto evocativo dell'ambiente, in una riga.
 
 ##### IMPULSI
-Il modo o la modalità con cui l’ambiente spinge e tira le persone al suo interno.
+Il modo in cui l'ambiente spinge e trascina chi si trova al suo interno.
 
 ##### DIFFICOLTÀ
-La Difficoltà standard per i tiri azione effettuati per superare, opporsi o resistere all’ambiente o ai suoi elementi.
+La Difficoltà normale dei tiri azione per superare l'ambiente o i suoi elementi, opporsi o resistere.
 
-##### POTENZIALI AVVERSARI
-Avversari suggeriti che potrebbero apparire nelle scene all’interno dell’ambiente.
+##### AVVERSARI POTENZIALI
+Avversari che potrebbero comparire nelle scene ambientate qui.
 
 ##### CARATTERISTICHE
-Le caratteristiche forniscono ispirazione per le mosse del GM che puoi usare e che rappresentano il paesaggio o la situazione dinamica.
+Spunti per mosse del GM che danno vita al luogo o alla situazione.
 
-##### DOMANDE SULLE CARATTERISTICHE
-Suggerimenti per agganci di trama, motori narrativi e connessioni con altri elementi della storia.
+##### DOMANDE
+Spunti per agganci di trama, motori narrativi e legami con altri elementi della storia.
 
 #### ADATTARE GLI AMBIENTI
-A volte vuoi usare un ambiente ma si trova al tier sbagliato per il tuo gruppo. Oppure potresti voler sostituire una o due caratteristiche, per poi presentarlo come un ambiente completamente diverso. Sia che tu stia pianificando la tua sessione o che tu stia improvvisando un ambiente a metà sessione, puoi adattare il blocco statistiche di un ambiente esistente per adattarlo alle esigenze della tua scena o improvvisare gli elementi secondo necessità. Il framework degli ambienti serve per aiutare a organizzare le idee, non per soffocare la creatività. 
-Quando devi adattare rapidamente un blocco statistiche a un tier diverso, puoi semplicemente sostituire le sue statistiche esistenti con quelle elencate nella tabella Statistiche dell’ambiente per Tier, usando la colonna che corrisponde al tier del tuo gruppo.
+A volte vuoi usare un ambiente che è del Rango sbagliato per il tuo gruppo, oppure vuoi sostituire una o due caratteristiche e presentarlo come un ambiente del tutto diverso. Che tu stia preparando la sessione o improvvisando un ambiente al momento, puoi modificare la scheda di un ambiente esistente per adattarla alla scena, o inventare gli elementi che ti servono. Lo schema degli ambienti serve a mettere ordine nelle idee, non a soffocare la creatività.
 
-##### STATISTICHE DI RIFERIMENTO PER GLI AMBIENTI PER TIER
+Per portare in fretta una scheda a un altro Rango, basta sostituire le sue statistiche con quelle della tabella qui sotto, nella colonna del Rango del gruppo.
 
-| Statistica dell'ambiente |    Tier 1     |     Tier 2     |     Tier 3     |     Tier 4      |
-| ------------------------ | :-----------: | :------------: | :------------: | :-------------: |
-| Dadi Danno               | 1d6+1 a 1d8+3 | 2d6+3 a 2d10+2 | 3d8+3 a 3d10+1 | 4d8+3 a 4d10+10 |
-| Difficoltà               |      11       |       14       |       17       |       20        |
+##### VALORI DI RIFERIMENTO DEGLI AMBIENTI PER RANGO
+
+| Statistica dell'ambiente | Rango 1          | Rango 2           | Rango 3           | Rango 4            |
+| ------------------------ | ---------------- | ----------------- | ----------------- | ------------------ |
+| Dadi dei danni           | da 1d6+1 a 1d8+3 | da 2d6+3 a 2d10+2 | da 3d8+3 a 3d10+1 | da 4d8+3 a 4d10+10 |
+| Difficoltà               | 11               | 14                | 17                | 20                 |
 
 
-[Ambienti per Tier](/docs/SRD/5-GESTIRE%20UN%20AVVENTURA/9-AMBIENTI/AMBIENTI%20PER%20TIER.md)
+[Ambienti per Rango](/docs/SRD/5-GESTIRE%20UN%20AVVENTURA/9-AMBIENTI/AMBIENTI%20PER%20RANGO.md)
 
-[Ambienti Tier 1](/docs/SRD/5-GESTIRE%20UN%20AVVENTURA/9-AMBIENTI/AMBIENTI%20TIER%201.md)
+[Ambienti di Rango 1](/docs/SRD/5-GESTIRE%20UN%20AVVENTURA/9-AMBIENTI/AMBIENTI%20RANGO%201.md)
 
-[Ambienti Tier 2](/docs/SRD/5-GESTIRE%20UN%20AVVENTURA/9-AMBIENTI/AMBIENTI%20TIER%202.md)
+[Ambienti di Rango 2](/docs/SRD/5-GESTIRE%20UN%20AVVENTURA/9-AMBIENTI/AMBIENTI%20RANGO%202.md)
 
-[Ambienti Tier 3](/docs/SRD/5-GESTIRE%20UN%20AVVENTURA/9-AMBIENTI/AMBIENTI%20TIER%203.md)
+[Ambienti di Rango 3](/docs/SRD/5-GESTIRE%20UN%20AVVENTURA/9-AMBIENTI/AMBIENTI%20RANGO%203.md)
 
-[Ambienti Tier 4](/docs/SRD/5-GESTIRE%20UN%20AVVENTURA/9-AMBIENTI/AMBIENTI%20TIER%204.md)
+[Ambienti di Rango 4](/docs/SRD/5-GESTIRE%20UN%20AVVENTURA/9-AMBIENTI/AMBIENTI%20RANGO%204.md)
