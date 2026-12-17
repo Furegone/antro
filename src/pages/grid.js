@@ -8,8 +8,29 @@ export default function GridPage() {
   const columns = [
     [
       {
+        title: 'Regole e strumenti',
+        text: 'Le pagine da tenere a portata di mano al tavolo.',
+        background: '#3a2a12',
+        links: [
+          { label: 'SCHERMO DEL GM', to: '/antro/schermo-gm' },
+          { label: 'GLOSSARIO', to: '/antro/glossario' },
+          { label: 'CREAZIONE DEL PERSONAGGIO', to: '/antro/docs/SRD/CREAZIONE%20DEL%20PERSONAGGIO' },
+          { label: 'SPERANZA E PAURA', to: '/antro/docs/SRD/MECCANICHE%20DI%20BASE/SPERANZA%20E%20PAURA' },
+          { label: 'COMBATTIMENTO', to: '/antro/docs/SRD/MECCANICHE%20DI%20BASE/COMBATTIMENTO/' },
+          { label: 'INTERLUDIO', to: '/antro/docs/SRD/MECCANICHE%20DI%20BASE/COMBATTIMENTO/INTERLUDIO' },
+          { label: 'SALIRE DI LIVELLO', to: '/antro/docs/SRD/MECCANICHE%20DI%20BASE/SALIRE%20DI%20LIVELLO' },
+          { label: 'ARMI PRIMARIE', to: '/antro/docs/SRD/MECCANICHE%20DI%20BASE/ARMI/TABELLE%20DELLE%20ARMI%20PRIMARIE' },
+          { label: 'ARMI SECONDARIE', to: '/antro/docs/SRD/MECCANICHE%20DI%20BASE/ARMI/TABELLE%20DELLE%20ARMI%20SECONDARIE' },
+          { label: 'ARMATURE', to: '/antro/docs/SRD/MECCANICHE%20DI%20BASE/ARMATURE/TABELLE%20DELLE%20ARMATURE' },
+          { label: 'BOTTINO', to: '/antro/docs/SRD/MECCANICHE%20DI%20BASE/BOTTINO' },
+          { label: 'CONSUMABILI', to: '/antro/docs/SRD/MECCANICHE%20DI%20BASE/CONSUMABILI' },
+          { label: 'GUIDA DEL GM', to: '/antro/docs/SRD/GESTIRE%20UN%20AVVENTURA/GUIDA%20DEL%20GM/' },
+          { label: 'COSTRUIRE GLI INCONTRI', to: '/antro/docs/SRD/GESTIRE%20UN%20AVVENTURA/AVVERSARI%20E%20AMBIENTI#costruire-incontri-bilanciati' },
+        ],
+      },
+      {
         title: 'Classi',
-        text: 'Esplora le classi disponibili...',
+        text: 'Le tredici classi, con sottoclassi e privilegi.',
         background: '#0f3164ff',
         links: [
           { label: 'ASSASSIN', to: '/antro/docs/SRD/MATERIALI%20FONDAMENTALI/CLASSI/ASSASSIN' },
@@ -29,7 +50,7 @@ export default function GridPage() {
       },
       {
         title: 'Comunità',
-        text: 'Panoramica delle Comunità...',
+        text: 'Dove è cresciuto il personaggio: quindici comunità.',
         background: '#143f27ff',
         links: [
           { label: 'AUSTERA', to: '/antro/docs/SRD/MATERIALI%20FONDAMENTALI/COMUNITA/AUSTERA' },
@@ -53,7 +74,7 @@ export default function GridPage() {
     [
       {
         title: 'Origini',
-        text: 'Dettagli sulle Origini...',
+        text: "Le origini dei personaggi e l'origine mista.",
         background: '#3b0a0a',
         links: [
           { label: 'AETHERIS', to: '/antro/docs/SRD/MATERIALI%20FONDAMENTALI/ORIGINI/AETHERIS' },
@@ -82,7 +103,7 @@ export default function GridPage() {
       },
       {
         title: 'Trasformazioni',
-        text: 'Cambiamenti profondi del personaggio...',
+        text: 'Cambiamenti profondi che il personaggio può subire o scegliere.',
         background: '#2a1640',
         links: [
           { label: 'DEMIGOD', to: '/antro/docs/SRD/MATERIALI%20FONDAMENTALI/TRASFORMAZIONI/DEMIGOD' },
@@ -91,30 +112,6 @@ export default function GridPage() {
           { label: 'SHAPESHIFTER', to: '/antro/docs/SRD/MATERIALI%20FONDAMENTALI/TRASFORMAZIONI/SHAPESHIFTER' },
           { label: 'VAMPIRE', to: '/antro/docs/SRD/MATERIALI%20FONDAMENTALI/TRASFORMAZIONI/VAMPIRE' },
           { label: 'WEREWOLF', to: '/antro/docs/SRD/MATERIALI%20FONDAMENTALI/TRASFORMAZIONI/WEREWOLF' },
-        ],
-      },
-    ],
-    [
-      {
-        title: 'Avversari',
-        text: 'Consulta la lista degli Avversari.',
-        background: '#512f3f',
-        links: [
-          { label: 'AVVERSARI RANGO 1', to: '/antro/docs/SRD/GESTIRE%20UN%20AVVENTURA/AVVERSARI/AVVERSARI%20RANGO%201' },
-          { label: 'AVVERSARI RANGO 2', to: '/antro/docs/SRD/GESTIRE%20UN%20AVVENTURA/AVVERSARI/AVVERSARI%20RANGO%202' },
-          { label: 'AVVERSARI RANGO 3', to: '/antro/docs/SRD/GESTIRE%20UN%20AVVENTURA/AVVERSARI/AVVERSARI%20RANGO%203' },
-          { label: 'AVVERSARI RANGO 4', to: '/antro/docs/SRD/GESTIRE%20UN%20AVVENTURA/AVVERSARI/AVVERSARI%20RANGO%204' },
-        ],
-      },
-      {
-        title: 'Ambienti',
-        text: 'Sfoglia le liste degli Ambienti.',
-        background: '#1c1327',
-        links: [
-          { label: 'AMBIENTI RANGO 1', to: '/antro/docs/SRD/GESTIRE%20UN%20AVVENTURA/AMBIENTI/AMBIENTI%20RANGO%201' },
-          { label: 'AMBIENTI RANGO 2', to: '/antro/docs/SRD/GESTIRE%20UN%20AVVENTURA/AMBIENTI/AMBIENTI%20RANGO%202' },
-          { label: 'AMBIENTI RANGO 3', to: '/antro/docs/SRD/GESTIRE%20UN%20AVVENTURA/AMBIENTI/AMBIENTI%20RANGO%203' },
-          { label: 'AMBIENTI RANGO 4', to: '/antro/docs/SRD/GESTIRE%20UN%20AVVENTURA/AMBIENTI/AMBIENTI%20RANGO%204' },
         ],
       },
       {
@@ -132,6 +129,30 @@ export default function GridPage() {
           { label: 'SAGGEZZA', to: '/antro/docs/SRD/APPENDICE/CARTE%20DOMINIO/SAGGEZZA' },
           { label: 'SPLENDORE', to: '/antro/docs/SRD/APPENDICE/CARTE%20DOMINIO/SPLENDORE' },
           { label: 'VALORE', to: '/antro/docs/SRD/APPENDICE/CARTE%20DOMINIO/VALORE' },
+        ],
+      },
+    ],
+    [
+      {
+        title: 'Avversari',
+        text: "Gli avversari dei quattro Ranghi, con l'indice per Rango.",
+        background: '#512f3f',
+        links: [
+          { label: 'AVVERSARI RANGO 1', to: '/antro/docs/SRD/GESTIRE%20UN%20AVVENTURA/AVVERSARI/AVVERSARI%20RANGO%201' },
+          { label: 'AVVERSARI RANGO 2', to: '/antro/docs/SRD/GESTIRE%20UN%20AVVENTURA/AVVERSARI/AVVERSARI%20RANGO%202' },
+          { label: 'AVVERSARI RANGO 3', to: '/antro/docs/SRD/GESTIRE%20UN%20AVVENTURA/AVVERSARI/AVVERSARI%20RANGO%203' },
+          { label: 'AVVERSARI RANGO 4', to: '/antro/docs/SRD/GESTIRE%20UN%20AVVENTURA/AVVERSARI/AVVERSARI%20RANGO%204' },
+        ],
+      },
+      {
+        title: 'Ambienti',
+        text: "Gli ambienti dei quattro Ranghi, con l'indice per Rango.",
+        background: '#1c1327',
+        links: [
+          { label: 'AMBIENTI RANGO 1', to: '/antro/docs/SRD/GESTIRE%20UN%20AVVENTURA/AMBIENTI/AMBIENTI%20RANGO%201' },
+          { label: 'AMBIENTI RANGO 2', to: '/antro/docs/SRD/GESTIRE%20UN%20AVVENTURA/AMBIENTI/AMBIENTI%20RANGO%202' },
+          { label: 'AMBIENTI RANGO 3', to: '/antro/docs/SRD/GESTIRE%20UN%20AVVENTURA/AMBIENTI/AMBIENTI%20RANGO%203' },
+          { label: 'AMBIENTI RANGO 4', to: '/antro/docs/SRD/GESTIRE%20UN%20AVVENTURA/AMBIENTI/AMBIENTI%20RANGO%204' },
         ],
       },
       {
@@ -157,7 +178,7 @@ export default function GridPage() {
   ];
 
   return (
-    <Layout title="Griglia Dark" description="Layout a 3 colonne con contenitori per tema scuro.">
+    <Layout title="Links" description="Tutti i contenuti di Antro raggruppati per tipo: classi, origini, comunità, avversari, ambienti, carte dominio, campagne e strumenti per il GM.">
       <main className="grid-container">
         <div className="grid-wrapper">
           {columns.map((col, ci) => (

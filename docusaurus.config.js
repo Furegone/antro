@@ -113,6 +113,7 @@ plugins: [
         items: [
           {to: '/docs/SRD/DAGGERHEART', label: 'SRD', position: 'left'},
           {to: '/glossario', label: 'Glossario', position: 'left'},
+          {to: '/schermo-gm', label: 'Schermo GM', position: 'left'},
           {to: '/grid', label: 'Links', position: 'left'},
           {to: '/modulo', label: 'Modulo Foundry', position: 'left'}, // ← qui
           { type: 'search', position: 'right'}, // ← Casella di ricerca
@@ -150,10 +151,14 @@ plugins: [
                 label: 'Links',
                 to: '/grid',
               },
+              {
+                label: 'Schermo del GM',
+                to: '/schermo-gm',
+              },
             ],
           },
           {
-            title: 'More',
+            title: 'Altro',
             items: [
               {
                 label: 'GitHub',

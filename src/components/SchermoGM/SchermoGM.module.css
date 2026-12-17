@@ -1,0 +1,623 @@
+/*
+  SchermoGM.module.css
+  Schermo del GM di Antro (Daggerheart SRD 2.0), con lo stile dello schermo di Echi del Codice.
+  Colori presi dal tema scuro del sito; in stampa diventa chiaro, A4 orizzontale.
+*/
+
+.screen {
+  /* ── Variabili tema ── */
+  --ec-accent: #9cd;
+  /* cyan primario — titoli h2/h6 del sito */
+  --ec-accent-dim: #2a4f5f;
+  /* versione scura per bordi */
+  --ec-gold: #facc8e;
+  /* grassetto/strong del tema */
+  --ec-orange: #fca832;
+  /* link del tema */
+  --ec-purple: rgb(221, 153, 221);
+  /* blockquote border del tema */
+  --ec-purple-dim: rgba(221, 153, 221, 0.15);
+  --ec-bg: #161718;
+  /* background pagina dark */
+  --ec-panel: #1f2021;
+  /* blockquote bg del tema */
+  --ec-panel-alt: #252628;
+  /* header pannello */
+  --ec-border: #2e3133;
+  /* bordi sottili */
+  --ec-text: #e0e0e0;
+  /* testo principale */
+  --ec-text-dim: #8a9099;
+  /* testo secondario */
+  --ec-warn: #a8323b;
+  /* hover link del tema */
+  --ec-white: #ffffff;
+
+  --ec-font: 'Be Vietnam Pro', 'Trebuchet MS', sans-serif;
+  --ec-mono: 'Courier New', 'Courier Prime', monospace;
+
+  font-family: var(--ec-font);
+  font-size: 0.7rem;
+  line-height: 1.38;
+  background: var(--ec-bg);
+  color: var(--ec-text);
+  padding: 12px;
+  border-radius: 6px;
+  max-width: 2400px;
+  /* ← limita la larghezza massima */
+  margin: 0 auto;
+  /* ← centra su schermi grandi */
+}
+
+/* ── Layout 4 colonne ── */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 8px;
+}
+
+@media (max-width: 1200px) {
+  .grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 700px) {
+  .grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* Media query per schermi grandi */
+@media (min-width: 1920px) {
+  .screen {
+    font-size: 0.78rem;
+    /* un po' più leggibile a 1440p */
+  }
+}
+
+@media (min-width: 2400px) {
+  .screen {
+    font-size: 0.85rem;
+  }
+}
+
+/* ── Panel ── */
+.panel {
+  background: var(--ec-panel);
+  border: 1px solid var(--ec-border);
+  border-top: 2px solid var(--ec-accent);
+  display: flex;
+  flex-direction: column;
+  border-radius: 3px;
+  overflow: hidden;
+}
+
+/* ── Panel header — stile h6 del tema ── */
+.panelTitle {
+  font-family: var(--ec-font);
+  font-weight: 900;
+  font-size: 0.75rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--ec-accent);
+  /* #9cd come h6 */
+  background: var(--ec-panel-alt);
+  padding: 5px 9px;
+  border-bottom: 1px solid var(--ec-accent-dim);
+  position: relative;
+}
+
+/* Lineetta colorata a destra, come nel sito */
+.panelTitle::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  right: 0;
+  width: 30%;
+  height: 2px;
+  background: var(--ec-purple);
+}
+
+/* ── Panel body ── */
+.panelBody {
+  padding: 6px 7px;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+/* ── Section ── */
+.section {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+}
+
+/* Stile h5 del tema: piccolo quadrato + testo cyan */
+.sectionTitle {
+  font-family: var(--ec-font);
+  font-weight: 600;
+  font-size: 0.66rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--ec-accent);
+  padding-left: 0.9em;
+  position: relative;
+  margin-bottom: 1px;
+}
+
+.sectionTitle::before {
+  content: '';
+  position: absolute;
+  left: 0;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 0.45em;
+  height: 0.45em;
+  background: var(--ec-accent);
+  border-radius: 0.05em;
+}
+
+/* Varianti di colore dei titoli di sezione */
+.sectionTitle.purple {
+  color: var(--ec-purple);
+}
+
+.sectionTitle.purple::before {
+  background: var(--ec-purple);
+}
+
+/* ── Divider ── */
+.divider {
+  height: 1px;
+  background: var(--ec-border);
+  margin: 2px 0;
+  flex-shrink: 0;
+}
+
+/* ── Steps ── */
+.steps {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.step {
+  display: flex;
+  gap: 5px;
+  align-items: baseline;
+  font-size: 0.68rem;
+}
+
+.stepNum {
+  font-family: var(--ec-mono);
+  color: var(--ec-orange);
+  /* #fca832 come link del sito */
+  font-size: 0.63rem;
+  flex-shrink: 0;
+  width: 14px;
+}
+
+/* ── Difficulty strip ── */
+.diffRow {
+  display: flex;
+  border: 1px solid var(--ec-border);
+  border-radius: 3px;
+  overflow: hidden;
+}
+
+.diffCell {
+  flex: 1;
+  text-align: center;
+  padding: 3px 1px;
+  border-right: 1px solid var(--ec-border);
+  display: flex;
+  flex-direction: column;
+  gap: 1px;
+}
+
+.diffCell:last-child {
+  border-right: none;
+}
+
+.diffNum {
+  font-family: var(--ec-mono);
+  font-size: 0.82rem;
+  color: var(--ec-gold);
+  /* #facc8e come strong/b */
+  font-weight: bold;
+}
+
+.diffLabel {
+  font-size: 0.52rem;
+  color: var(--ec-text-dim);
+  line-height: 1.1;
+}
+
+/* ── Outcomes ── */
+.outcome {
+  display: flex;
+  gap: 5px;
+  font-size: 0.65rem;
+  padding: 2px 0;
+  border-bottom: 1px solid #282a2c;
+}
+
+.outcome:last-child {
+  border-bottom: none;
+}
+
+.outcomeLabel {
+  font-family: var(--ec-font);
+  font-weight: 600;
+  font-size: 0.65rem;
+  flex-shrink: 0;
+  width: 80px;
+}
+
+.sper {
+  color: #4da84d;
+}
+
+.paur {
+  color: var(--ec-warn);
+}
+
+.crit {
+  color: var(--ec-gold);
+}
+
+/* ── Tables — stile documentazione del sito ── */
+.table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.65rem;
+}
+
+.table th {
+  font-family: var(--ec-font);
+  font-size: 0.6rem;
+  font-weight: 600;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  color: var(--ec-accent);
+  /* #9cd */
+  text-align: left;
+  border-bottom: 1px solid var(--ec-accent-dim);
+  padding: 2px 4px;
+}
+
+.table td {
+  padding: 2px 4px;
+  border-bottom: 1px solid #252628;
+  color: var(--ec-text);
+  vertical-align: top;
+}
+
+.table tr:last-child td {
+  border-bottom: none;
+}
+
+.table tr:nth-child(even) td {
+  background: rgba(255, 255, 255, 0.02);
+}
+
+.tc {
+  text-align: center !important;
+}
+
+/* ── Formula — stile blockquote del tema ── */
+.formula {
+  font-family: var(--ec-mono);
+  font-size: 0.7rem;
+  color: var(--ec-gold);
+  background: var(--ec-purple-dim);
+  border-left: 3px solid var(--ec-purple);
+  padding: 3px 8px;
+  border-radius: 0 2px 2px 0;
+  font-style: italic;
+}
+
+/* ── Warning box ── */
+.warnBox {
+  border-left: 3px solid var(--ec-orange);
+  padding: 3px 6px;
+  background: rgba(252, 168, 50, 0.07);
+  border-radius: 0 2px 2px 0;
+  font-size: 0.65rem;
+}
+
+.warnLabel {
+  font-family: var(--ec-font);
+  font-weight: 600;
+  color: var(--ec-orange);
+  font-size: 0.67rem;
+  display: block;
+  margin-bottom: 2px;
+}
+
+/* ── Badges — come inline code del tema ── */
+.badge {
+  display: inline-block;
+  font-family: var(--ec-mono);
+  font-size: 0.58rem;
+  padding: 1px 4px;
+  border-radius: 3px;
+  margin: 0 1px;
+  background: rgba(255, 255, 255, 0.06);
+  border: 1px solid currentColor;
+}
+
+.badgeAccent {
+  color: var(--ec-accent);
+}
+
+.badgeGold {
+  color: var(--ec-gold);
+}
+
+.badgeWarn {
+  color: var(--ec-warn);
+}
+
+/* ── Distance strip ── */
+.distStrip {
+  display: flex;
+  border: 1px solid var(--ec-border);
+  border-radius: 3px;
+  overflow: hidden;
+}
+
+.distCell {
+  flex: 1;
+  text-align: center;
+  padding: 2px 1px;
+  border-right: 1px solid var(--ec-border);
+  display: flex;
+  flex-direction: column;
+}
+
+.distCell:last-child {
+  border-right: none;
+}
+
+.distName {
+  font-size: 0.6rem;
+  color: var(--ec-accent);
+  font-weight: 600;
+}
+
+.distMetri {
+  font-size: 0.55rem;
+  color: var(--ec-text-dim);
+}
+
+/* ── Move list ── */
+.moveList {
+  display: flex;
+  flex-direction: column;
+  gap: 1px;
+}
+
+.moveItem {
+  font-size: 0.65rem;
+  padding-left: 10px;
+  position: relative;
+}
+
+.moveItem::before {
+  content: '›';
+  position: absolute;
+  left: 0;
+  color: var(--ec-accent);
+  font-size: 0.8rem;
+  line-height: 1.1;
+}
+
+/* ── Inline grid ── */
+.inlineGrid {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  gap: 1px 5px;
+  font-size: 0.65rem;
+}
+
+.inlineKey {
+  font-family: var(--ec-mono);
+  font-size: 0.61rem;
+  color: var(--ec-orange);
+  white-space: nowrap;
+}
+
+/* ── Utility ── */
+.mono {
+  font-family: var(--ec-mono);
+  font-size: 0.63rem;
+  color: var(--ec-text-dim);
+}
+
+.gold {
+  color: var(--ec-gold) !important;
+}
+
+.accent {
+  color: var(--ec-accent) !important;
+}
+
+.orange {
+  color: var(--ec-orange) !important;
+}
+
+.purple {
+  color: var(--ec-purple) !important;
+}
+
+.dim {
+  color: var(--ec-text-dim) !important;
+}
+
+.small {
+  font-size: 0.6rem;
+}
+
+/* ── Classi di supporto ── */
+.xs {
+  font-size: 0.6rem;
+}
+
+.small2col {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 3px 8px;
+  font-size: 0.65rem;
+}
+
+@media (max-width: 700px) {
+  .small2col {
+    grid-template-columns: 1fr;
+  }
+}
+
+.distQuad {
+  font-size: 0.55rem;
+  color: var(--ec-gold);
+}
+
+.tierLabel {
+  font-family: var(--ec-mono);
+  font-size: 0.6rem;
+  color: var(--ec-gold);
+  margin: 3px 0 1px;
+}
+
+.infoBox {
+  border-left: 3px solid var(--ec-accent);
+  padding: 3px 6px;
+  background: rgba(153, 204, 221, 0.07);
+  border-radius: 0 2px 2px 0;
+  font-size: 0.65rem;
+}
+
+.infoLabel {
+  font-weight: 600;
+  color: var(--ec-accent);
+  font-size: 0.67rem;
+}
+
+.scrollHint {
+  text-align: center;
+  font-family: var(--ec-mono);
+  font-size: 0.58rem;
+  color: var(--ec-text-dim);
+  letter-spacing: 0.1em;
+  margin-bottom: 6px;
+}
+
+.intro {
+  font-size: 0.75rem;
+  color: var(--ec-text-dim);
+  margin: 0 0 8px;
+}
+
+.intro a {
+  color: var(--ec-orange);
+}
+
+.printButton {
+  font-family: var(--ec-font);
+  font-size: 0.7rem;
+  background: var(--ec-panel-alt);
+  color: var(--ec-accent);
+  border: 1px solid var(--ec-accent-dim);
+  border-radius: 4px;
+  padding: 2px 10px;
+  margin-left: 6px;
+  cursor: pointer;
+}
+
+@media print {
+  .scrollHint,
+  .intro,
+  .printButton {
+    display: none !important;
+  }
+}
+
+/* ── Footer ── */
+.footer {
+  text-align: center;
+  margin-top: 8px;
+  font-family: var(--ec-font);
+  font-size: 0.56rem;
+  color: var(--ec-text-dim);
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  opacity: 0.5;
+}
+
+/* ── Print ── */
+@media print {
+  @page {
+    size: A4 landscape;
+    margin: 6mm;
+  }
+
+  .screen {
+    --ec-accent: #1a6080;
+    --ec-gold: #7a4800;
+    --ec-orange: #7a4800;
+    --ec-purple: #6a3a6a;
+    --ec-bg: #fff;
+    --ec-panel: #f8f8f8;
+    --ec-panel-alt: #efefef;
+    --ec-border: #ccc;
+    --ec-text: #111;
+    --ec-text-dim: #555;
+    --ec-warn: #8b0000;
+
+    padding: 0;
+    border-radius: 0;
+    font-size: 6.5pt;
+  }
+
+  .grid {
+    grid-template-columns: repeat(4, 1fr) !important;
+    gap: 4px;
+  }
+
+  .panel {
+    border: 1px solid #bbb !important;
+    border-top: 2px solid #1a6080 !important;
+    break-inside: avoid;
+  }
+
+  .formula {
+    background: #f5f0ff !important;
+  }
+
+  .warnBox {
+    background: #fff8f0 !important;
+  }
+
+  .table tr:nth-child(even) td {
+    background: #f5f5f5 !important;
+  }
+}
+/* ── Titoli di sezione con link alla pagina delle regole ── */
+.sectionLink {
+  color: inherit;
+  text-decoration: underline dotted;
+  text-underline-offset: 2px;
+}
+
+.sectionLink:hover {
+  color: var(--ec-orange);
+}
+
+@media print {
+  .sectionLink {
+    text-decoration: none;
+  }
+}

@@ -7,8 +7,8 @@ import styles from './index.module.css';
 export default function Home() {
   return (
     <Layout
-      title="Home"
-      description="Benvenuto nella home di Furegone">
+      title="Daggerheart in italiano"
+      description="Antro del Furegone: traduzione amatoriale in italiano dell'SRD 2.0 di Daggerheart, con glossario e schermo del GM">
       
       <main className={styles.mainContainer}>
         <NewsSection />
@@ -16,6 +16,8 @@ export default function Home() {
         <section className={styles.quickLinks}>
   <div className={styles.buttonsRow}>
     <a className={styles.quickButton} href="/antro/docs/SRD/DAGGERHEART">Daggerheart SRD</a>
+    <a className={styles.quickButton} href="/antro/glossario">Glossario</a>
+    <a className={styles.quickButton} href="/antro/schermo-gm">Schermo GM</a>
     <a className={styles.quickButton} href="/antro/grid">Links</a>
      <a className={styles.quickButton} href="/antro/modulo">Modulo Foundry</a>
   </div>
@@ -52,7 +54,7 @@ Sono anche un grande appassionato di informatica, tecnologia e cultura nerd in g
               <li>Aggiornare costantemente la raccolta con le novità del <a href="https://www.daggerheart.com/srd/" target="_blank" rel="noopener noreferrer">Daggerheart SRD</a> e le Errata ufficiali.</li>
               <li>Aggiungere una sezione dedicata ai materiali tradotti di Void.</li>
               <li>Fornire una traduzione italiana dei sistemi e dei moduli SRD per Foundry VTT.</li>
-              <li>Creare un Master screen in italiano, disponibile sia in formato digitale che in PDF stampabile.</li>
+              <li>Completare lo <a href="/antro/schermo-gm">schermo del GM</a> in italiano: la versione digitale è online e si stampa dal browser; manca il PDF impaginato.</li>
             </ul>
 <p className={styles.editorNote}>
   Se ti va di supportare questo lavoro, puoi offrire un <a href="https://ko-fi.com/furegone" target="_blank" rel="noopener noreferrer">☕ Ko-fi a Furegone</a>!

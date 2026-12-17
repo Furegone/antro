@@ -100,7 +100,7 @@ Quando prepari uno scontro, parti da **[(3 × il numero di PG nello scontro) + 2
 
 Poi spendi i Punti Battaglia per aggiungere avversari all'incontro:
 
-- **1 punto** per ogni gruppo di Seguaci numeroso quanto il gruppo dei PG
+- **1 punto** per ogni gruppo di Minion numeroso quanto il gruppo dei PG
 - **1 punto** per ogni Social o Support
 - **2 punti** per ogni Horde, Ranged, Skulk o Standard
 - **3 punti** per ogni Leader

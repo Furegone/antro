@@ -9,9 +9,11 @@ const FeatureList = [
     Svg: require('@site/static/img/logos-10.svg').default,
     description: (
       <>
-        Una raccolta di materiali per Daggerheart tradotti In italiano: SRD, Schede, etc..
+        Una raccolta di materiali per Daggerheart tradotti in italiano: SRD, glossario, schermo del GM.
       </>
     ),
+    link: '/antro/docs/SRD/DAGGERHEART',
+    linkLabel: "Leggi l'SRD",
   },
   {
     title: 'Consigli e Strumenti per Game Masters.',
@@ -21,6 +23,8 @@ const FeatureList = [
         Una raccolta di strumenti utili per Game Masters, per creare e gestire campagne.
       </>
     ),
+    link: '/antro/schermo-gm',
+    linkLabel: 'Schermo del GM',
   },
     {
     title: 'Progetti in corso',
@@ -28,7 +32,7 @@ const FeatureList = [
     //reverseOrder: true,
         description: (
       <>
-        Stato dei lavori di traduzione e realizzazione dei mie progetti!
+        Stato dei lavori di traduzione e dei miei progetti.
       </>
     ),
     // senza link e pulsante, ma puoi aggiungerli se vuoi
@@ -45,7 +49,7 @@ function Feature({ Svg, title, description, link, linkLabel, badge, reverseOrder
             <p>{description}</p>
 
             {link && linkLabel && (
-              <a href={link} className="button button--primary" target="_blank" rel="noopener noreferrer">
+              <a href={link} className="button button--primary" {...(link.startsWith('http') ? {target: '_blank', rel: 'noopener noreferrer'} : {})}>
                 {linkLabel}
               </a>
             )}
@@ -68,7 +72,7 @@ function Feature({ Svg, title, description, link, linkLabel, badge, reverseOrder
             <p>{description}</p>
 
             {link && linkLabel && (
-              <a href={link} className="button button--primary" target="_blank" rel="noopener noreferrer">
+              <a href={link} className="button button--primary" {...(link.startsWith('http') ? {target: '_blank', rel: 'noopener noreferrer'} : {})}>
                 {linkLabel}
               </a>
             )}
