@@ -1,18 +1,18 @@
-I **Punti Ferita (PF)** rappresentano la capacità di un personaggio di resistere a lesioni fisiche. Quando un personaggio subisce danni, perde da 1 a 3 PF, in base alle sue soglie di danno:
+I **Punti Ferita (Hit Points, PF)** rappresentano quanto un personaggio riesce a sopportare le ferite fisiche. Quando un personaggio subisce danni, segna da 1 a 3 PF in base alle sue **soglie di danno (damage thresholds)**:
 
-- Se il danno finale è uguale o superiore alla soglia Grave del personaggio, perde 3 PF.
+- se il danno finale è pari o superiore alla soglia **Grave (Severe)**, segna 3 PF;
+- se il danno finale è pari o superiore alla soglia **Maggiore (Major)** ma inferiore a quella Grave, segna 2 PF;
+- se il danno finale è inferiore alla soglia Maggiore, segna 1 PF;
+- se i danni in arrivo vengono ridotti a 0 o meno, non segna nessun PF.
 
-- Se il danno finale è uguale o superiore alla soglia Maggiore del personaggio ma inferiore alla sua soglia Grave, perde 2 PF.
+Salendo di livello puoi aumentare le caselle dei Punti Ferita disponibili, fino a un massimo di 12.
 
-- Se il danno in arrivo è inferiore alla soglia Maggiore del personaggio, perde1 PF.
+Le soglie di danno di un PG si calcolano sommando il suo livello alle soglie indicate sull'armatura che indossa. I PF iniziali di un PG dipendono dalla classe, ma può ottenerne altri con avanzamenti, privilegi e altri effetti.
 
-- Se il danno in arrivo è ridotto a 0 o meno, nessun PF viene perso.
+Le soglie di danno e i PF di un avversario sono indicati nel suo profilo.
 
-Le **soglie di danno** di un PG sono calcolate aggiungendo il loro livello alle soglie di danno elencate dell'armatura equipaggiata. I PF iniziali di un PG si basano sulla sua classe, ma possono guadagnare Punti Ferita aggiuntivi tramite avanzamenti di livello, caratteristiche e altri effetti.
+Quando un personaggio segna il suo ultimo Punto Ferita, cade. Se cade un PG, fa una mossa finale (vedi [Morte](8-MORTE.md)).
 
-Le soglie di danno e i PF di un avversario sono elencati nei suoi blocchi statistiche.
+I personaggi rimuovono Punti Ferita con le mosse di interludio (vedi [Interludio](7-INTERLUDIO.md)) o con capacità ed effetti speciali adatti.
 
-Quando un personaggio perde il suo ultimo Punto Ferita, cade. Se un PG cade, effettua una mossa della morte. I personaggi possono recuperare i Punti Ferita effettuando mosse di riposo (vedi: riposo) o attivando abilità speciali o effetti pertinenti.
-
-> **Regola Opzionale: Danno Massiccio**  
-> Se un personaggio subisce un danno pari al doppio della sua soglia Grave, perde 4 PF invece di 3.
+> **Regola facoltativa: Danno Massiccio (Massive Damage).** Se un personaggio subisce danni pari ad almeno il doppio della sua soglia Grave, segna 4 PF invece di 3.

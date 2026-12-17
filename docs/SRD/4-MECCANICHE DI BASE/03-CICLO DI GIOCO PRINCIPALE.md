@@ -1,17 +1,13 @@
-Il ciclo di gioco principale è la procedura che guida ogni scena, sia in combattimento che fuori:
+Il **ciclo di gioco principale (core gameplay loop)** è la procedura che regge ogni scena, in combattimento e fuori.
 
-#### FASE 1:
-**IMPOSTA LA SCENA**  
-Il GM descrive uno scenario, stabilendo l'ambiente circostante dei PG e qualsiasi pericolo, NPC o altri dettagli importanti che i personaggi noterebbero.
+#### PASSO 1: PREPARA LA SCENA
+Il GM descrive una situazione: dove si trovano i PG, i pericoli, i PNG e gli altri dettagli importanti che i personaggi noterebbero.
 
-#### FASE 2:
-**FAI E RISPONDI ALLE DOMANDE**  
-I giocatori pongono domande chiarificatrici per esplorare la scena più a fondo e raccogliere informazioni che potrebbero influenzare le azioni dei loro personaggi. Il GM risponde a queste domande fornendo ai giocatori informazioni che i loro personaggi potrebbero facilmente ottenere, o ponendo domande proprie ai giocatori. I giocatori rispondono anche a qualsiasi domanda il GM ponga loro. In questo modo, il tavolo costruisce la finzione in modo collaborativo.
+#### PASSO 2: FATE DOMANDE E RISPONDETE
+I giocatori fanno domande per chiarire e approfondire la scena e raccogliere informazioni utili alle azioni dei loro personaggi. Il GM risponde dando le informazioni che i personaggi potrebbero ottenere facilmente, oppure fa a sua volta domande ai giocatori, che rispondono. Così il tavolo costruisce la storia insieme.
 
-#### FASE 3:
-**SVILUPPA LA NARRAZIONE**  
-Man mano che la scena si sviluppa, i giocatori trovano opportunità per agire—problemi da risolvere, ostacoli da superare, misteri da indagare e così via. I giocatori descrivono come i loro personaggi procedono; se le loro azioni proposte non hanno alcuna possibilità di fallimento (o se il fallimento sarebbe noioso), riescono automaticamente. Ma se l'esito della loro azione è sconosciuto, il GM richiede un Tiro Azione. In ogni caso, il tavolo elabora l'esito nella storia e fa avanzare la finzione, narrando come le azioni del PG hanno cambiato le cose.
+#### PASSO 3: COSTRUITE SULLA STORIA
+Mentre la scena si sviluppa, i giocatori trovano occasioni per agire: problemi da risolvere, ostacoli da superare, misteri da indagare e così via. I giocatori descrivono che cosa fanno i loro personaggi; se l'azione non ha possibilità di fallire (o se fallire sarebbe noioso), riesce automaticamente. Se invece l'esito è incerto, il GM chiede un tiro azione (action roll). In ogni caso il tavolo inserisce il risultato nella storia e la porta avanti, raccontando come le azioni del PG hanno cambiato le cose.
 
-#### FASE 4:
-**TORNA ALLA FASE 1**  
-Il processo si ripete dall'inizio, con il GM che riferisce eventuali dettagli aggiornati o cambiamenti materiali ai giocatori. Questo processo continua fino a quando la fine della scena non viene innescata da una meccanica o arriva organicamente.
+#### PASSO 4: TORNATE AL PASSO 1
+Il procedimento ricomincia: il GM riferisce ai giocatori i dettagli aggiornati e i cambiamenti importanti. Si va avanti così finché la scena non finisce, perché lo decide una meccanica o perché arriva naturalmente alla sua conclusione.

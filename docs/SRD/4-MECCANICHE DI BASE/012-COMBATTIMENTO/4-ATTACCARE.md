@@ -1,35 +1,36 @@
-##### TIRO DI ATTACCO
-Un **tiro di attacco** è un tiro azione inteso a infliggere danno. Il tratto che si applica a un tiro di attacco è specificato dall'arma o dall'incantesimo che viene utilizzato. Gli attacchi senz'arma utilizzano Forza o Finezza (a scelta del GM). La Difficoltà di un tiro di attacco, se non diversamente specificato, è uguale al punteggio di Difficoltà del suo bersaglio.
+### TIRI D'ATTACCO
+Un **tiro d'attacco (attack roll)** è un tiro azione fatto per ferire. Il tratto da usare lo indica l'arma o l'incantesimo con cui attacchi. I tiri d'attacco senz'armi usano Forza o Astuzia, a scelta del GM. Salvo indicazione contraria, la Difficoltà di un tiro d'attacco è il punteggio di Difficoltà del bersaglio.
 
-##### TIRO PER I DANNI  
-In caso di attacco riuscito, tira i danni. Il danno viene calcolato dal tiro per i danni elencato nella descrizione dell'attacco con il formato "xdy+modificatore" (es., per un incantesimo che infligge "1d8+2" danni, tiri un dado a otto facce e aggiungi 2 al risultato; il danno inflitto è uguale al totale). Ogni volta che un effetto dice di infliggere danno usando il tuo tratto Incantesimi, tiri un numero di dadi pari al tuo tratto Incantesimi. 
+### TIRI DI DANNO
+Se l'attacco riesce, tira i danni. I danni si calcolano con il tiro di danno indicato nella descrizione dell'attacco, scritto nella forma "xdy+[modificatore]": per un incantesimo che infligge "1d8+2" danni, per esempio, tiri un dado a otto facce e aggiungi 2; i danni inflitti sono pari al totale.
 
-> **Nota:** Se il tuo tratto Incantesimi è +0 o inferiore, non tiri nulla.
+Quando un effetto ti dice di infliggere danni usando il tuo Tratto da Incantatore (Spellcast Trait), tiri tanti dadi quanto vale quel tratto.
 
-Per le armi, il numero di dadi di danno che tiri è uguale alla tua **Competenza**. Nota che la tua Competenza moltiplica il numero di dadi che tiri, ma non influenza il modificatore. 
+> **Nota:** Se il tuo Tratto da Incantatore è +0 o meno, non tiri niente.
 
-> Ad esempio, un PG con Competenza 2 che brandisce un'arma con un dado di danno di "d8+2" infligge danni pari a "2d8+2" su un attacco riuscito. Gli attacchi senz'arma riusciti infliggono Competenza d4 danni.
+Con le armi, il numero di dadi di danno che tiri è pari alla tua **Competenza (Proficiency)**. La Competenza moltiplica i dadi, non il modificatore: un PG con Competenza 2 che impugna un'arma con danni "d8+2" infligge "2d8+2" danni se l'attacco riesce.
 
-##### DANNO CRITICO  
-Quando ottieni un successo critico (cioè, tiri valori corrispondenti sui tuoi dadi della dualità) su un tiro di attacco, infliggi danni extra. Effettua il tiro per i danni come di consueto, ma aggiungi il massimo risultato possibile dei dadi di danno al totale finale. 
-Ad esempio, se un attacco normalmente infliggerebbe 2d8+1 danni, un successo critico infliggerebbe 2d8+1+16.
+Gli attacchi senz'armi riusciti infliggono [Competenza]d4 danni.
 
-##### TIPI DI DANNO  
-Esistono due tipi di danno: **danno fisico (Fisico)** e **danno magico (Magico)**. Salvo diversamente indicato, le armi comuni e gli attacchi senz'arma infliggono danno fisico, e gli incantesimi infliggono danno magico.
+### DANNI CRITICI
+Quando ottieni un successo critico in un tiro d'attacco (cioè i Dadi Dualità mostrano lo stesso risultato), infliggi danni extra: tira i danni come al solito e aggiungi al totale il risultato massimo possibile dei dadi di danno. Un attacco che normalmente infliggerebbe 2d8+1 danni, con un successo critico ne infligge 2d8+1+16.
 
-##### RESISTENZA, IMMUNITÀ E DANNO DIRETTO  
-Se un bersaglio ha **resistenza** a un tipo di danno, riduce il danno in arrivo di quel tipo della metà prima di confrontarlo con le sue soglie di Punti Ferita. Se il bersaglio ha altri modi per ridurre il danno in arrivo, come segnare le caselle Armatura, applica prima l'effetto di resistenza. Gli effetti di più resistenze allo stesso tipo di danno non si sommano.
+### TIPI DI DANNO
+Ci sono due tipi di danno: **danni fisici (physical damage, fis)** e **danni magici (magic damage, mag)**. Salvo indicazione contraria, le armi comuni e gli attacchi senz'armi infliggono danni fisici, gli incantesimi danni magici.
 
-Se un bersaglio ha **immunità** a un tipo di danno, ignora il danno in arrivo di quel tipo.
+### RESISTENZA, IMMUNITÀ E DANNI DIRETTI
+Se un bersaglio ha **resistenza (resistance)** a un tipo di danno, dimezza i danni in arrivo di quel tipo prima di confrontarli con le sue soglie. Se il bersaglio ha anche altri modi per ridurre i danni in arrivo, come segnare Caselle Armatura (Armor Slots), applica prima la resistenza. Più resistenze allo stesso tipo di danno non si sommano.
 
-Se un attacco infligge sia danno fisico che magico, un personaggio può beneficiare di resistenza o immunità solo se è resistente o immune a entrambi i tipi di danno.
+Se un bersaglio ha **immunità (immunity)** a un tipo di danno, ignora i danni in arrivo di quel tipo.
 
-Il **danno diretto** è un danno che non può essere ridotto segnando caselle Armatura.
+Se un attacco infligge sia danni fisici sia magici, un personaggio beneficia di resistenza o immunità solo se è resistente o immune a entrambi i tipi.
 
-##### TIRO PER ATTACCO MULTIBERSAGLIO  
-Se un incantesimo o un'abilità ti permette di bersagliare più avversari, effettua un tiro di attacco e un tiro per i danni, quindi applica i risultati a ogni bersaglio individualmente.
+I **danni diretti (direct damage)** sono danni che non si possono ridurre segnando Caselle Armatura.
 
-##### FONTI DI DANNO MULTIPLE  
-Il danno inflitto simultaneamente da più fonti viene sempre totalizzato prima di essere confrontato con le soglie di danno del bersaglio.
+### ATTACCHI CONTRO PIÙ BERSAGLI
+Se un incantesimo o una capacità ti permette di bersagliare più avversari, fai un solo tiro d'attacco e un solo tiro di danno, poi applica i risultati a ciascun bersaglio separatamente.
 
-> Ad esempio, se un PG con Ascendenza Orco effettua un attacco riuscito contro un bersaglio a distanza Mischia e decide di spendere una Speranza per usare la sua caratteristica "Zanne" (che gli dà un danno extra di 1d6 su un tiro per i danni), tirerà il suo normale danno da arma e aggiungerà un d6 al risultato, quindi infliggerà quel danno totale all'avversario.
+### DANNI DA PIÙ FONTI
+I danni inflitti nello stesso momento da più fonti si sommano sempre prima di confrontarli con le soglie del bersaglio.
+
+> **Esempio:** Un PG di origine orchesca colpisce un bersaglio in Mischia e spende una Speranza per usare il privilegio Zanne (Tusks), che aggiunge 1d6 a un tiro di danno: tira i normali danni dell'arma, aggiunge il d6 al risultato e infligge all'avversario il totale.

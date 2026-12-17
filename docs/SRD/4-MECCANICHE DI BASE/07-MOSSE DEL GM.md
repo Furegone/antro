@@ -1,17 +1,13 @@
-Anche i GM fanno mosse. Dovrebbero considerare di fare una mossa quando un giocatore fa una delle seguenti cose:
+Anche il GM fa delle mosse. Dovrebbe pensare a farne una quando un giocatore:
 
-- Tira con Paura su un tiro azione.
+- tira con Paura (Fear) in un tiro azione;
+- fallisce un tiro azione;
+- fa qualcosa che avrebbe delle conseguenze;
+- gli offre un'occasione d'oro;
+- lo guarda per sapere che cosa succede adesso.
 
-- Fallisce un tiro azione.
+Finito il turno del GM, i riflettori tornano ai PG.
 
-- Fa qualcosa che avrebbe delle conseguenze.
+Molti avversari e ambienti hanno **Privilegi della Paura (Fear Features)**: mosse particolarmente potenti o importanti che il GM deve pagare con la Paura per attivarle.
 
-- Offre loro un'opportunità d'oro.
-
-- Guarda a loro per sapere cosa succede dopo.
-
-Dopo che il turno del GM è finito, il riflettore torna ai PG.
-
-**Molti avversari e ambienti possiedono Caratteristiche Paura: mosse particolarmente potenti o consequenziali che il GM deve attivare spendendo Paura.**
-
-**Nota: Questo Paura è in aggiunta a qualsiasi Paura il GM abbia precedentemente speso per prendere il riflettore o attivare un'altra azione o abilità.**
+> **Nota:** Questa Paura si aggiunge a quella che il GM ha già speso per prendersi i riflettori o per attivare un'altra azione o capacità.

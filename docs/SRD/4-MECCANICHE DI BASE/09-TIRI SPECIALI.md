@@ -1,29 +1,37 @@
-Alcuni tiri hanno specifiche uniche o modificano in altro modo la procedura del tiro azione: tiri tratto, tiri Incantesimo, tiri di attacco e tiri di danno. A meno che non sia diversamente specificato, puoi applicare qualsiasi bonus, modificatore o effetto a un tiro speciale come se fosse un tiro azione standard.
+Alcuni tiri hanno regole proprie o modificano la procedura del tiro azione: tiri di tratto, Tiri Incantesimo, tiri d'attacco e tiri di danno. Salvo indicazione contraria, a un tiro speciale puoi applicare qualsiasi bonus, modificatore o effetto come se fosse un normale tiro azione.
 
-##### TIRI DEI TRATTI
-Un tiro azione che specifica quale tratto del personaggio si applica è chiamato **tiro di tratto**. Nel testo di una caratteristica o di un effetto, un tiro di tratto è indicato con il formato _"tiro di tratto (Difficoltà)"_ (es. _"tiro Agilità (12)"_). Se un effetto non specifica la Difficoltà del tiro, il GM la determina in base alle circostanze. Caratteristiche ed effetti che influenzano un tiro di tratto si applicano anche a qualsiasi altro tiro azione che utilizza lo stesso tratto, inclusi tiri di attacco, tiri incantesimo e tiri azione standard.
+### TIRI DI TRATTO
+Un tiro azione che indica quale tratto del personaggio si usa è un **tiro di tratto (trait roll)**. Nel testo di un privilegio o di un effetto si scrive nella forma "tiro di [Tratto] (Difficoltà)", per esempio "tiro di Agilità (12)". Se il testo non indica la Difficoltà, la stabilisce il GM in base alle circostanze.
 
-> **Esempio:** La caratteristica di ascendenza del katari "Istinti Felini", che permette al katari di ritirare un Tiro Agilità, può essere usata anche su un tiro azione standard che usa Agilità per attraversare terreni pericolosi o su un tiro di attacco fatto con un'arma che usa Agilità.
+I privilegi e gli effetti che agiscono su un tiro di tratto valgono anche per ogni tiro azione che usa lo stesso tratto, compresi i tiri d'attacco, i Tiri Incantesimo e i normali tiri azione.
 
-##### TIRI INCANTESIMO
-I **tiri incantesimo** sono tiri dei tratti che richiedono l'uso del tuo tratto Incantesimi. Il tuo tratto Incantesimi, se ne hai uno, è determinato dalla tua sottoclasse. I tiri incantesimo vengono fatti solo quando un personaggio usa una caratteristica che ne richiede uno. Un tiro incantesimo riuscito attiva l'effetto come descritto dalla caratteristica.
+> **Esempio:** Il privilegio di origine dei katàri Istinti Felini (Feline Instincts), che permette di ritirare un tiro di Agilità, si può usare anche in un normale tiro azione con Agilità per attraversare un terreno pericoloso, o in un tiro d'attacco con un'arma che usa l'Agilità.
 
-> - **Nota:**  
-> - Un tiro incantesimo che può infliggere danni a un bersaglio è anche considerato un tiro di attacco.  
-> - Quando lanci un incantesimo, il testo ti dice quando l'effetto termina. Il GM può spendere Paura per terminare un effetto temporaneo. Se il tuo incantesimo non specifica quando termina, termina quando lo scegli tu o in un momento naturale della storia. Puoi scegliere di terminare il tuo incantesimo in anticipo.  
+### TIRI INCANTESIMO
+I **Tiri Incantesimo (Spellcast Rolls)** sono tiri di tratto con il tuo **Tratto da Incantatore (Spellcast Trait)**, che, se ne hai uno, dipende dalla tua sottoclasse.
+
+Si fa un Tiro Incantesimo solo quando un personaggio usa un privilegio che lo richiede. Se riesce, l'effetto si attiva come descritto dal privilegio.
+
+> **Note:**
+> - Un Tiro Incantesimo che può infliggere danni a un bersaglio conta anche come tiro d'attacco.
+> - Quando lanci un incantesimo, il testo ti dice quando finisce l'effetto. Il GM può spendere una Paura per far finire un effetto temporaneo. Se l'incantesimo non dice quando finisce, finisce quando lo decidi tu o in un momento naturale della storia. Puoi sempre farlo finire prima.
 > - Puoi lanciare e mantenere gli effetti di più incantesimi contemporaneamente.
 
-##### TIRI REAZIONE
-Un **tiro reazione** viene effettuato in risposta a un attacco o a un pericolo, rappresentando il tentativo di un personaggio di evitare o resistere a un effetto imminente. I tiri di reazione funzionano come i tiri azione, tranne per il fatto che non generano Speranza o Paura, non attivano mosse GM aggiuntive e altri personaggi non possono aiutarti con Aiuta un Alleato. Se ottieni un successo critico su un tiro di reazione, non elimini uno Stress o guadagni una Speranza, ma ignori qualsiasi effetto che ti avrebbe colpito in caso di successo, come subire danni o segnare Stress.
+### TIRI REAZIONE
+Un **tiro reazione (reaction roll)** si fa in risposta a un attacco o a un pericolo, e rappresenta il tentativo del personaggio di evitare o sopportare un effetto imminente.
 
-##### TIRI COLLETTIVI
-Quando più PG agiscono insieme, il gruppo sceglie un PG per **condurre l'azione**. Ogni altro giocatore descrive quindi come il proprio personaggio collabora al compito. Il leader effettua un tiro azione come di consueto, mentre gli altri giocatori effettuano tiri di reazione utilizzando i tratti che loro e il GM ritengono più adatti. Il personaggio principale ottiene un bonus di +1 al suo tiro azione principale per ogni tiro di reazione che ha avuto successo e una penalità di -1 per ogni tiro di reazione che ha fallito.
+I tiri reazione funzionano come i tiri azione, ma non generano Speranza né Paura, non fanno scattare altre mosse del GM e gli altri personaggi non possono aiutarti con Aiutare un Alleato (Help an Ally).
 
-##### TIRI AZIONE DI SQUADRA
-Ogni giocatore può, una volta per sessione, iniziare un **Tiro Azione di Squadra** tra il proprio personaggio e un altro PG **spendendo 3 Speranza**. I giocatori collaborano per descrivere come combinano le loro azioni in un modo unico ed eccitante. Entrambi i giocatori effettuano tiri azione separati; prima di risolvere l'esito del tiro, scegli uno dei tiri da applicare a entrambe le azioni. Su un tiro con Speranza, tutti i PG coinvolti guadagnano una Speranza. Su un tiro con Paura, il GM guadagna un token Paura per ogni PG coinvolto.
+Se ottieni un successo critico in un tiro reazione, non rimuovi uno Stress e non ottieni una Speranza, ma ignori ogni effetto che ti avrebbe colpito in caso di successo, come subire danni o segnare Stress.
 
-Su un Tiro Azione di Squadra riuscito, entrambi i giocatori tirano i danni e sommano i totali per determinare il danno inflitto, che viene quindi trattato come se provenisse da una singola fonte. Se gli attacchi infliggono diversi tipi di danno, i giocatori scelgono quale tipo infliggere.
+### TIRI DI GRUPPO
+Quando più PG agiscono insieme, il gruppo sceglie un PG che guida l'azione. Ogni altro giocatore descrive come il suo personaggio collabora. Chi guida fa un normale tiro azione, mentre gli altri fanno tiri reazione con il tratto che, insieme al GM, ritengono più adatto. Chi guida ottiene un bonus di +1 al suo **Tiro di Gruppo (Group Action Roll)** per ogni tiro reazione riuscito e una penalità di −1 per ogni tiro reazione fallito.
 
-> **Nota:**  
-> Un Tiro Azione di Squadra conta come un singolo tiro azione ai fini di eventuali conto alla rovescia o caratteristiche che tracciano i tiri azione.  
->  > Anche se ogni giocatore può avviare solo un Tiro Azione di Squadra per sessione, un PG può essere coinvolto in più TirI Azione di Squadra.
+### TIRI COMBINATI
+Una volta per sessione, ogni giocatore può avviare un **Tiro Combinato (Tag Team Roll)** tra il suo personaggio e un altro PG spendendo 3 Speranze. I giocatori descrivono insieme come uniscono le loro azioni in un modo unico ed emozionante. Entrambi fanno un tiro azione separato; prima di risolvere l'esito, scegliete uno dei due tiri e applicatelo a entrambe le azioni. Con un tiro con Speranza, tutti i PG coinvolti ottengono una Speranza. Con un tiro con Paura, il GM ottiene un gettone Paura per ogni PG coinvolto.
+
+Se un Tiro Combinato d'attacco riesce, entrambi i giocatori tirano i danni e sommano i totali; il risultato conta come se venisse da una sola fonte. Se gli attacchi infliggono tipi di danno diversi, i giocatori scelgono quale infliggere.
+
+> **Note:**
+> - Un Tiro Combinato conta come un solo tiro azione per i conti alla rovescia e i privilegi che contano i tiri azione.
+> - Ogni giocatore può avviare un solo Tiro Combinato per sessione, ma un PG può partecipare a più Tiri Combinati.

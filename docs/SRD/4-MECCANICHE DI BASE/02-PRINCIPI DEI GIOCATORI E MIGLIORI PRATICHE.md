@@ -1,27 +1,17 @@
-Per ottenere il massimo da Daggerheart, raccomandiamo ai giocatori di tenere a mente i seguenti principi e pratiche durante ogni sessione:
+Per ottenere il meglio da Daggerheart, ti consigliamo di tenere a mente in ogni sessione questi principi e queste buone pratiche.
 
-#### PRINCIPI
-
-- Sii un fan del tuo personaggio e del suo viaggio.
-
-- Metti in luce i tuoi amici.
-
+### PRINCIPI
+- Fai il tifo per il tuo personaggio e per il suo percorso.
+- Lascia spazio ai tuoi amici.
 - Rivolgiti ai personaggi e rivolgiti ai giocatori.
+- Costruite il mondo insieme.
+- Gioca per scoprire che cosa succede.
+- Tieni le cose con mano leggera.
 
-- Costruisci il mondo insieme.
+### BUONE PRATICHE
+- Accetta il pericolo.
+- Usa le tue risorse.
+- Racconta la storia.
+- Scopri il tuo personaggio.
 
-- Gioca per scoprire cosa succede.
-
-- Tieniti saldo con delicatezza.
-
-#### MIGLIORI PRATICHE
-
-Abbraccia il pericolo.
-
-Usa le tue risorse.
-
-Racconta la storia.
-
-Scopri il tuo personaggio.  
-
-> Per maggiori informazioni, consulta il Manuale  Base di Daggerheart , pagine 9 e 108.
+Per saperne di più, vedi il Manuale Base di Daggerheart.

@@ -1,53 +1,58 @@
 *Di Mark Thompson*
 
-*La sedia a rotelle da combattimento è un set di regole progettato per aiutarti a giocare un utente di sedia a rotelle in Daggerheart. Questa sezione fornisce meccaniche e guida narrativa da cui lavorare, ma sentiti libero di adattare il testo di descrizione per adattarlo al meglio al tuo personaggio. Divertiti con il design della sedia a rotelle del tuo personaggio e rendila unica o personalizzata come preferisci.*
+La sedia a rotelle da combattimento è un insieme di regole pensato per giocare in Daggerheart un personaggio che usa la sedia a rotelle. Questa sezione ti dà meccaniche e consigli narrativi da cui partire, ma sentiti libero di adattare le descrizioni al tuo personaggio. Divertiti a disegnare la sua sedia a rotelle e rendila unica e su misura per lui, come preferisci.
 
-#### AZIONE E MOVIMENTO
-Quando descrivi come si muove il tuo personaggio, puoi usare descrizioni come le seguenti:
-- “Mi spingo verso la porta per vedere se è aperta.”
-- “Mi sposto in sedia a rotelle verso il gruppo per chiedere cosa sta succedendo.”
-- “Tiro i freni e scivolo fino a fermarmi, girandomi sul sedile per puntare il mio arco contro l'intruso.”
+### AZIONE E MOVIMENTO
+Per descrivere come si muove il tuo personaggio puoi usare frasi come queste:
 
-#### CONSEGUENZE
-Ecco alcuni modi in cui potresti descrivere le complicazioni che incontri quando il tuo personaggio usa la sua sedia a rotelle:
-- “Tiro i freni, ma non penso a tenere conto della ghiaia smossa a terra.”
-- “Colpisco una lastra di ghiaccio in modo scomodo e vengo sbalzato oltre il mio bersaglio.”
-- “Mi spingo a tutta velocità per inseguirlo, ma una delle mie ruote anteriori si impiglia in una crepa nel pavimento, bloccandomi per un momento.”
-I GM dovrebbero evitare di rompere la sedia a rotelle di un personaggio o di rimuoverla dal gioco come conseguenza, a meno che tutti al tavolo, in particolare il giocatore dell'utente della sedia a rotelle, non diano la loro approvazione.
+- "Mi spingo fino alla porta per vedere se è aperta."
+- "Mi porto con la sedia vicino al gruppo per chiedere che succede."
+- "Tiro i freni e sbando fino a fermarmi, girandomi sul sedile per puntare l'arco contro l'intruso."
 
-#### EVASIONE
-Il tuo personaggio è considerato abile nel muovere la sua sedia a rotelle e nel manovrarla in numerose situazioni. Di conseguenza, l'unica sedia a rotelle che dà una penalità all'Evasione di un PG è il modello con telaio pesante.
+### CONSEGUENZE
+Ecco qualche modo per descrivere le complicazioni in cui incappa il tuo personaggio quando usa la sedia a rotelle:
 
-#### INGOMBRO
-Tutte le sedie a rotelle possono essere manovrate usando una o due mani fuori dal combattimento. Tuttavia, quando usate come arma, la sedia è limitata a richiedere una o due mani per eseguire attacchi, a seconda del modello scelto. Se stai giocando un personaggio che ha mobilità limitata o assente nelle braccia, la sua sedia a rotelle può essere sintonizzata con essa tramite mezzi magici. Ad esempio, il tuo personaggio potrebbe usare un collegamento psichico per guidare la sedia come una pseudo-sedia a rotelle elettrica. Tutte le regole qui presentate possono essere adattate e modificate alle esigenze di qualsiasi personaggio.
+- "Tiro i freni, ma non ho pensato alla ghiaia smossa per terra."
+- "Prendo male una lastra di ghiaccio e scivolo oltre il mio bersaglio."
+- "Faccio per spingermi all'inseguimento, ma una delle ruotine anteriori si incastra in una crepa del selciato e mi blocca per un attimo."
 
-#### SCELTA DEL TUO MODELLO
-Tutte le sedie a rotelle da combattimento sono equipaggiate come Armi Primarie. Sono disponibili tre modelli di sedia a rotelle: leggera, pesante e arcana. Sei incoraggiato a considerare il tipo di personaggio che stai giocando e la classe a cui appartiene, quindi scegli il modello che meglio si adatta a quel concetto di personaggio.
+Il GM dovrebbe evitare di rompere la sedia a rotelle di un personaggio o di toglierla dal gioco come conseguenza, a meno che tutto il tavolo, e soprattutto chi gioca il personaggio, non sia d'accordo.
 
-**Modelli con Telaio Leggero**
-Sebbene robuste, queste sedie a rotelle hanno telai leggeri che consentono alla sedia di muoversi con il tuo personaggio in modi più acrobatici. Questi modelli sono i più adatti per gli avventurieri che fanno affidamento su velocità e flessibilità.
+### EVASIONE
+Si dà per scontato che il personaggio sappia manovrare bene la sedia a rotelle e cavarsela in molte situazioni. Per questo l'unica sedia che penalizza l'Evasione di un PG è il modello a telaio pesante.
 
-| Nome                                           | Livello | Tratto  | Gittata | Danno       | Ingombro   | Caratteristica                                                                                               |
-| ---------------------------------------------- | ------- | ------- | ------- | ----------- | ---------- | ------------------------------------------------------------------------------------------------------------ |
-| Sedia a Rotelle con Telaio Leggero             | 1       | Agilità | Mischia | d8 fisico   | A una mano | **Veloce**: Quando effettui un attacco, puoi segnare uno Stress per colpire un'altra creatura entro gittata. |
-| Sedia a Rotelle con Telaio Leggero Migliorata  | 2       | Agilità | Mischia | d8+3 fisico | A una mano | **Veloce**: Quando effettui un attacco, puoi segnare uno Stress per colpire un'altra creatura entro gittata. |
-| Sedia a Rotelle con Telaio Leggero Avanzata    | 3       | Agilità | Mischia | d8+6 fisico | A una mano | **Veloce**: Quando effettui un attacco, puoi segnare uno Stress per colpire un'altra creatura entro gittata. |
-| Sedia a Rotelle con Telaio Leggero Leggendaria | 4       | Agilità | Mischia | d8+9 fisico | A una mano | **Veloce**: Quando effettui un attacco, puoi segnare uno Stress per colpire un'altra creatura entro gittata. |
-**Modelli con Telaio Pesante**
-Queste sedie a rotelle hanno telai ingombranti e più pesanti, consentendo alla sedia di aggiungere il suo peso agli attacchi del tuo personaggio. Le rende anche un bersaglio più grande.
+### IMPUGNATURA
+Fuori dal combattimento, tutte le sedie a rotelle si manovrano con una o due mani. Usata come arma, invece, la sedia richiede una o due mani per attaccare, a seconda del modello scelto. Se il personaggio ha una mobilità delle braccia ridotta o assente, la sedia può essere legata a lui con la magia: per esempio, il personaggio potrebbe guidarla con un legame psichico, come una specie di sedia a rotelle elettrica. Tutte le regole qui presentate si possono adattare alle esigenze di qualsiasi personaggio.
 
-| Nome                                           | Livello | Tratto | Gittata | Danno         | Ingombro   | Caratteristica               |
-| ---------------------------------------------- | ------- | ------ | ------- | ------------- | ---------- | ---------------------------- |
-| Sedia a Rotelle con Telaio Pesante             | 1       | Forza  | Mischia | d12+3 fisico  | A due mani | **Pesante:** -1 all'Evasione |
-| Sedia a Rotelle con Telaio Pesante Migliorata  | 2       | Forza  | Mischia | d12+6 fisico  | A due mani | **Pesante:** -1 all'Evasione |
-| Sedia a Rotelle con Telaio Pesante Avanzata    | 3       | Forza  | Mischia | d12+9 fisico  | A due mani | **Pesante:** -1 all'Evasione |
-| Sedia a Rotelle con Telaio Pesante Leggendaria | 4       | Forza  | Mischia | d12+12 fisico | A due mani | **Pesante:** -1 all'Evasione |
-**Modelli con Telaio Arcano**
-Queste sedie a rotelle hanno telai sintonizzati con il tuo personaggio e la sua magia, consentendogli di canalizzare i loro incantesimi attraverso la sedia. A differenza di altre armi magiche primarie, il modello con telaio arcano non specifica un tratto da usare quando si effettua un attacco con essa. Invece, si usa il tratto Incantesimi indicato dalla tua sottoclasse.
+### SCEGLIERE IL MODELLO
+Tutte le sedie a rotelle da combattimento si equipaggiano come armi primarie. Ci sono tre modelli: leggero, pesante e incantato. Pensa al tipo di personaggio che giochi e alla sua classe, poi scegli il modello più adatto alla sua idea.
 
-| Nome                                          | Livello | Tratto      | Gittata | Danno       | Ingombro   | Caratteristica                         |
-| --------------------------------------------- | ------- | ----------- | ------- | ----------- | ---------- | -------------------------------------- |
-| Sedia a Rotelle con Telaio Arcano             | 1       | Incantesimi | Lontano | d6 magico   | A una mano | **Affidabile:** +1 ai tiri per colpire |
-| Sedia a Rotelle con Telaio Arcano Migliorata  | 2       | Incantesimi | Lontano | d6+3 magico | A una mano | **Affidabile:** +1 ai tiri per colpire |
-| Sedia a Rotelle con Telaio Arcano Avanzata    | 3       | Incantesimi | Lontano | d6+6 magico | A una mano | **Affidabile:** +1 ai tiri per colpire |
-| Sedia a Rotelle con Telaio Arcano Leggendaria | 4       | Incantesimi | Lontano | d6+9 magico | A una mano | **Affidabile:** +1 ai tiri per colpire |
+#### MODELLI A TELAIO LEGGERO
+Robuste ma con un telaio leggero, queste sedie a rotelle si muovono insieme al personaggio in modo più acrobatico. Sono le più adatte agli avventurieri che puntano su velocità e agilità.
+
+| Nome | Rango | Tratto | Portata | Danno | Impugnatura | Caratteristica |
+| --- | :-: | :-: | --- | :-: | :-: | --- |
+| Light-Frame Wheelchair | 1 | Agilità | Mischia | d8 fis | A una mano | **Rapido:** Quando attacchi, puoi segnare uno Stress per bersagliare un'altra creatura entro la portata. |
+| Improved Light-Frame Wheelchair | 2 | Agilità | Mischia | d8+3 fis | A una mano | **Rapido:** Quando attacchi, puoi segnare uno Stress per bersagliare un'altra creatura entro la portata. |
+| Advanced Light-Frame Wheelchair | 3 | Agilità | Mischia | d8+6 fis | A una mano | **Rapido:** Quando attacchi, puoi segnare uno Stress per bersagliare un'altra creatura entro la portata. |
+| Legendary Light-Frame Wheelchair | 4 | Agilità | Mischia | d8+9 fis | A una mano | **Rapido:** Quando attacchi, puoi segnare uno Stress per bersagliare un'altra creatura entro la portata. |
+
+#### MODELLI A TELAIO PESANTE
+Queste sedie a rotelle hanno un telaio massiccio e pesante, che aggiunge il suo peso agli attacchi del personaggio. Lo rende però anche un bersaglio più grande.
+
+| Nome | Rango | Tratto | Portata | Danno | Impugnatura | Caratteristica |
+| --- | :-: | :-: | --- | :-: | :-: | --- |
+| Heavy-Frame Wheelchair | 1 | Forza | Mischia | d12+3 fis | A due mani | **Pesante:** −1 all'Evasione. |
+| Improved Heavy-Frame Wheelchair | 2 | Forza | Mischia | d12+6 fis | A due mani | **Pesante:** −1 all'Evasione. |
+| Advanced Heavy-Frame Wheelchair | 3 | Forza | Mischia | d12+9 fis | A due mani | **Pesante:** −1 all'Evasione. |
+| Legendary Heavy-Frame Wheelchair | 4 | Forza | Mischia | d12+12 fis | A due mani | **Pesante:** −1 all'Evasione. |
+
+#### MODELLI A TELAIO INCANTATO
+Queste sedie a rotelle hanno un telaio in sintonia con il personaggio e con la sua magia, che gli permette di incanalare gli incantesimi attraverso la sedia. A differenza delle altre armi primarie magiche, il modello a telaio incantato non indica un tratto per attaccare: usi il Tratto da Incantatore (Spellcast Trait) della tua sottoclasse.
+
+| Nome | Rango | Tratto | Portata | Danno | Impugnatura | Caratteristica |
+| --- | :-: | :-: | --- | :-: | :-: | --- |
+| Arcane-Frame Wheelchair | 1 | Incantatore | Lontana | d6 mag | A una mano | **Affidabile:** +1 ai tiri d'attacco. |
+| Improved Arcane-Frame Wheelchair | 2 | Incantatore | Lontana | d6+3 mag | A una mano | **Affidabile:** +1 ai tiri d'attacco. |
+| Advanced Arcane-Frame Wheelchair | 3 | Incantatore | Lontana | d6+6 mag | A una mano | **Affidabile:** +1 ai tiri d'attacco. |
+| Legendary Arcane-Frame Wheelchair | 4 | Incantatore | Lontana | d6+9 mag | A una mano | **Affidabile:** +1 ai tiri d'attacco. |

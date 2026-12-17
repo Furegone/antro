@@ -1,24 +1,30 @@
-Tutte le armi hanno un Tier, tratto, raggio, dado di danno, tipo di danno e ingombro. Alcune armi hanno anche una caratteristica. 
+Ogni arma ha un Rango, un tratto, una portata, un dado di danno, un tipo di danno e un'impugnatura. Alcune armi hanno anche una caratteristica.
 
-##### CATEGORIA
-La **categoria** di un'arma specifica se è un'arma Primaria o Secondaria. Il tuo personaggio può equipaggiare solo un'arma di ogni categoria alla volta. 
+### CATEGORIA
+La **categoria** dice se un'arma è **primaria** o **secondaria**. Il personaggio può equipaggiare al massimo un'arma per categoria alla volta.
 
-##### TRATTO
-Il **tratto** di un'arma specifica quale tratto usare quando si effettua un tiro di attacco con essa. 
+### TRATTO
+Il **tratto** dice quale tratto usi per i tiri d'attacco con quell'arma.
 
-##### GITTATA
-La **gittata** di un'arma specifica la distanza massima tra l'attaccante e il suo bersaglio quando si attacca con essa. 
+### PORTATA
+La **portata (range)** è la distanza massima tra chi attacca e il bersaglio quando attacchi con quell'arma.
 
-##### DANNO
-Il **danno** di un'arma indica la quantità dei dadi di danno che tiri quando riesci in un'attacco con essa;  tiri un numero di dadi pari alla tua Competenza. Se il danno include un modificatore fisso, questo numero viene aggiunto al danno totale tirato, ma non è alterato o influenzato dalla Competenza. 
+### DANNO
+Il **danno** indica il tipo di dado che tiri quando un attacco con quell'arma riesce; tiri tanti dadi quanto vale la tua Competenza (Proficiency). Se il danno ha un modificatore fisso, questo si aggiunge al totale dei dadi, ma la Competenza non lo cambia.
 
-##### TIPO DI DANNO
-Il **tipo di danno** di un'arma indica se infligge danno fisico o magico. Le armi che infliggono danno magico possono essere brandite solo da personaggi con un tratto Incantesimi. 
+### TIPO DI DANNO
+Il **tipo di danno** dice se l'arma infligge danni fisici (fis) o magici (mag). Le armi che infliggono danni magici le può impugnare solo un personaggio con un Tratto da Incantatore (Spellcast Trait).
 
-##### INGOMBRO
-L'**ingombro** di un'arma indica quante mani occupa quando equipaggiata. L'ingombro massimo del tuo personaggio è di 2 mani. 
+### IMPUGNATURA
+L'**impugnatura (burden)** dice quante mani occupa l'arma quando è equipaggiata. Un personaggio può impugnare al massimo 2 mani di armi.
 
-##### CARATTERISTICA
-La **caratteristica** di un'arma è una regola speciale che rimane in vigore mentre l'arma è equipaggiata. 
+### CARATTERISTICA
+La **caratteristica (feature)** di un'arma è una regola speciale che vale finché l'arma è equipaggiata.
 
-Puoi lanciare un'arma equipaggiata contro un bersaglio entro il raggio Molto Vicino, effettuando il tiro di attacco con Finezza.  In caso di successo, infliggi danno come di consueto per quell'arma. Una volta lanciata, l'arma non è più considerata equipaggiata.  Finché non la recuperi e la riequipaggi, non puoi attaccare con essa o beneficiare delle sue caratteristiche.
+### LANCIARE UN'ARMA
+Puoi lanciare un'arma equipaggiata contro un bersaglio entro distanza Prossima, facendo il tiro d'attacco con Astuzia. Se riesci, infliggi i normali danni dell'arma. Una volta lanciata, l'arma non conta più come equipaggiata: finché non la recuperi e la equipaggi di nuovo, non puoi attaccarci né usarne le caratteristiche.
+
+### TABELLE
+- [Tabelle delle armi primarie](16-TABELLE%20DELLE%20ARMI%20PRIMARIE.md)
+- [Tabelle delle armi secondarie](17-TABELLE%20DELLE%20ARMI%20SECONDARIE.md)
+- [Sedia a rotelle da combattimento](18-SEDIA%20A%20ROTELLE%20DA%20COMBATTIMENTO.md)

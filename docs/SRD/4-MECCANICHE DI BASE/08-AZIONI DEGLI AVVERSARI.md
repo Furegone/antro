@@ -1,17 +1,9 @@
-Quando il gioco passa al GM, il GM può fare una mossa GM per mettere "sotto il riflettore" un avversario.
+Quando il gioco passa al GM, il GM può fare una mossa del GM per mettere sotto i riflettori un avversario. Un avversario sotto i riflettori fa una di queste cose:
 
-Un avversario "sotto il riflettore" può:
+- si sposta entro distanza Ravvicinata (Close) e fa un attacco standard;
+- si sposta entro distanza Ravvicinata e usa un'azione da avversario;
+- rimuove una condizione temporanea;
+- corre fino a distanza Lontana (Far) o Remota (Very Far) sul campo di battaglia;
+- qualsiasi altra cosa che la storia richieda o che il GM ritenga adatta.
 
-- Muoversi entro il raggio Vicino e fare un attacco standard
-
-- Muoversi entro il raggio Vicino e usare un'azione da avversario
-
-- Eliminare una condizione
-
-- Scattare entro il raggio Lontano o Molto Lontano sul campo di battaglia
-
-- Eseguire qualsiasi altra cosa che la finzione richieda o il GM ritenga appropriata 
-
-Il GM può spendere Paura aggiuntiva per mettere "sotto il riflettore" avversari aggiuntivi.
-
-Una volta che il GM ha finito, il riflettore torna ai PG.
+Il GM può spendere altra Paura (Fear) per mettere sotto i riflettori altri avversari. Quando ha finito, i riflettori tornano ai PG.

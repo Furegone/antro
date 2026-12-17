@@ -1,24 +1,16 @@
-**Speranza** e **Paura** sono meta valute che rappresentano le forze cosmiche che modellano gli eventi della storia del tuo tavolo. Speranza alimenta le abilità e le caratteristiche dei PG, mentre Paura alimenta le abilità del GM e degli avversari e ambienti che controllano.
+**Speranza (Hope)** e **Paura (Fear)** sono risorse di gioco che rappresentano le forze cosmiche che danno forma agli eventi della vostra storia. La Speranza alimenta le capacità e i privilegi dei PG; la Paura alimenta le capacità del GM e degli avversari e ambienti che controlla.
 
-##### SPERANZA
-Ogni PG inizia con 2 Speranza alla creazione del personaggio e ne guadagna di più durante il gioco. Un PG può avere un massimo di 6 Speranza alla volta, e la Speranza si trasferisce tra le sessioni.
+### SPERANZA
+Ogni PG inizia con 2 Speranze alla creazione e ne ottiene altre durante il gioco. Un PG può avere al massimo 6 Speranze, e la Speranza resta da una sessione all'altra.
 
 I giocatori possono spendere Speranza per:
 
-- **Aiuta un Alleato**  
--Quando Aiuti un Alleato che sta effettuando un tiro azione, descrivi come lo fai e tira un dado di vantaggio. Più giocatori possono spendere Speranza per aiutare lo stesso giocatore che agisce, ma quel giocatore aggiunge solo il risultato più alto al suo totale finale.
+- **Aiutare un Alleato (Help an Ally):** quando aiuti un alleato che fa un tiro azione, descrivi come lo fai e tira un dado vantaggio. Più giocatori possono spendere Speranza per aiutare lo stesso giocatore, ma lui aggiunge al totale solo il risultato più alto.
+- **Utilizzare un'Esperienza (Utilize an Experience):** quando usi un'Esperienza in un tiro pertinente, aggiungi il suo modificatore al risultato. Puoi spendere più Speranze per usare più Esperienze.
+- **Avviare un Tiro Combinato (Tag Team Roll):** spendi 3 Speranze per avviare un Tiro Combinato, unendo le azioni di due PG in un unico gesto straordinario. Entrambi i giocatori fanno il loro tiro azione e poi scelgono quale dei due risultati applicare.
+- **Attivare un Privilegio della Speranza (Hope Feature):** un Privilegio della Speranza è qualsiasi effetto che ti permette (o ti chiede) di spendere un certo numero di Speranze per attivarlo. I Privilegi della Speranza di classe sono propri di ogni classe, sono descritti sulla scheda del personaggio e costano 3 Speranze.
 
-- **Utilizzare un'Esperienza**  
--Quando utilizzi un'Esperienza su un tiro rilevante, aggiungi il suo modificatore al risultato. Puoi spendere più Speranza per utilizzare più Esperienze.
+> **Nota:** Quando usi un Privilegio della Speranza, se hai tirato con Speranza per quell'azione, puoi spendere per quel privilegio anche la Speranza appena ottenuta (o usarla per pagarne una parte, se ne richiede più d'una).
 
-- **Iniziare un  Tiro Azione di Squadra**  
--Spendi 3 Speranza per iniziare un Tiro Azione di Squadra, combinando le azioni di due PG in un'impressionante atto di sinergia. Quando effettui un Tiro Azione di Squadra, entrambi i giocatori tirano i loro tiri azione e poi scelgono quale set di risultati applicare all'esito.
-
-- **Attivare una Caratteristica Speranza**
--Una Caratteristica Speranza è qualsiasi effetto che ti permette (o richiede) di spendere una quantità specificata di Speranza per attivarla. Le caratteristiche di classe che usano Speranza sono caratteristiche specifiche della classe, dettagliate sulla tua scheda personaggio, che costano 3 Speranza per essere attivate.
-
-> **Nota:**  
-> Quando usi una Caratteristica Speranza, se hai tirato con Speranza per quell'azione, la Speranza che guadagni da quel tiro può essere spesa per quella caratteristica (o per essa, se richiede di spendere più Speranza).
-
-##### PAURA
-Il GM guadagna Paura ogni volta che un giocatore tira con Paura e può spendere Paura in qualsiasi momento per fare o migliorare una mossa GM o per usare una Caratteristica Paura. Il GM può avere fino a 12 Paura alla volta. La Paura si trasferisce tra le sessioni.
+### PAURA
+Il GM ottiene una Paura ogni volta che un giocatore tira con Paura, e può spendere Paura in qualsiasi momento per fare o potenziare una mossa del GM o per usare un Privilegio della Paura (Fear Feature). Il GM può avere al massimo 12 Paure, e la Paura resta da una sessione all'altra.

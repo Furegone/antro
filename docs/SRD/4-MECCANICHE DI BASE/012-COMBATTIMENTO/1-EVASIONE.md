@@ -1,1 +1,3 @@
-L'**Evasione** rappresenta la capacità di un personaggio di evitare attacchi e altri effetti indesiderati. Qualsiasi tiro effettuato contro un PG ha una Difficoltà pari all'Evasione del bersaglio. L'Evasione base di un PG è determinata dalla sua classe, ma può essere modificata da carte di dominio, equipaggiamento, condizioni e altri effetti.
+L'**Evasione (Evasion)** rappresenta la capacità di un personaggio di schivare attacchi e altri effetti indesiderati. Ogni tiro fatto contro un PG ha una Difficoltà pari all'Evasione del bersaglio. L'Evasione base di un PG dipende dalla sua classe, ma può essere modificata da carte dominio, equipaggiamento, condizioni e altri effetti.
+
+> **Nota:** Gli attacchi contro gli avversari usano la Difficoltà del bersaglio al posto dell'Evasione.

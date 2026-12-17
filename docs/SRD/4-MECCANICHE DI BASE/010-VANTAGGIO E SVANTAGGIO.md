@@ -1,9 +1,14 @@
-Alcune caratteristiche ed effetti ti permettono di tirare con vantaggio o svantaggio su un tiro azione o reazione:
+Alcuni privilegi ed effetti ti fanno tirare con **vantaggio (advantage)** o **svantaggio (disadvantage)** in un tiro azione o reazione:
 
-- Il **vantaggio** rappresenta un'opportunità che cogli per aumentare le tue possibilità di successo. Quando tiri con vantaggio, tiri un dado di vantaggio **d6** con la tua riserva di dadi e aggiungi il suo risultato al tuo totale.
+- il **vantaggio** rappresenta un'occasione che cogli per aumentare le tue probabilità di riuscire. Quando tiri con vantaggio, tiri un **dado vantaggio** d6 e aggiungi il risultato al totale;
+- lo **svantaggio** rappresenta una difficoltà, un ostacolo o una sfida in più nell'azione che tenti. Quando tiri con svantaggio, tiri un **dado svantaggio** d6 e sottrai il risultato dal totale.
 
-- Lo **svantaggio** rappresenta una difficoltà aggiuntiva, un ostacolo o una sfida che affronti quando tenti un'azione. Quando tiri con svantaggio, tiri un dado di svantaggio **d6** con la tua riserva di dadi e sottrai il suo risultato dal tuo totale.
+Vantaggio e svantaggio possono venire da una meccanica o da una decisione del GM.
 
-Vantaggio o svantaggio possono essere concessi o imposti da trigger meccanici o a discrezione del GM. Quando un PG ti aiuta con Aiuta un Alleato, tira il proprio dado di vantaggio e tu lo aggiungi al tuo totale.
+Per quante fonti te li diano, non tiri mai più di un dado vantaggio o di un dado svantaggio nello stesso tiro. Inoltre vantaggi e svantaggi sullo stesso tiro si annullano a vicenda, uno a uno: non tiri mai un dado vantaggio e un dado svantaggio insieme.
 
-I dadi di vantaggio e svantaggio si annullano a vicenda, uno per uno, quando verrebbero aggiunti alla stessa riserva di dadi, quindi non tirerai mai entrambi contemporaneamente. Se hai vantaggio o svantaggio da altre fonti che non influenzano la tua riserva di dadi, come la mossa Aiuta un Alleato di un altro giocatore, i loro effetti si sommano ai tuoi risultati tirati.
+> **Esempio:** Se un giocatore avrebbe vantaggio da tre fonti diverse e svantaggio da una, tira comunque un solo dado vantaggio.
+
+C'è un'eccezione a questa regola. Quando un giocatore usa **Aiutare un Alleato (Help an Ally)**, tira il proprio dado vantaggio e lo applica al tiro azione dell'alleato. Quanti giocatori vogliono possono Aiutare un Alleato nello stesso tiro. Se allo stesso tiro azione si applicano più dadi vantaggio perché uno o più giocatori hanno usato Aiutare un Alleato, chi tira aggiunge solo il risultato più alto tra tutti i dadi vantaggio tirati (compreso il suo) e ignora gli altri.
+
+> **Esempio:** Anna fa un tiro di Agilità con vantaggio, e i suoi alleati Bo e Camilla spendono una Speranza ciascuno per Aiutare un Alleato. Tutti e tre tirano il proprio dado vantaggio d6, ma Anna aggiunge al totale solo il risultato più alto. Se Anna ha +1 in Agilità e ottiene 13 con Speranza sui Dadi Dualità, più 2 sul suo dado vantaggio, mentre Bo e Camilla ottengono 3 e 4, il totale di Anna è 18 con Speranza (13 + 1 + 4).

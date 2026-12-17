@@ -1,4 +1,4 @@
-Anche se Daggerheart si basa sullo stesso flusso di narrazione collaborativa dentro e fuori dal combattimento, i conflitti fisici si basano maggiormente su diverse meccaniche chiave legate all'attacco, alla manovra e al subire danni.
+In Daggerheart la narrazione collaborativa funziona allo stesso modo dentro e fuori dal combattimento, ma gli scontri fisici si appoggiano di più su alcune meccaniche chiave: attaccare, muoversi e subire danni.
 
 [EVASIONE](1-EVASIONE.md)
 
@@ -8,13 +8,12 @@ Anche se Daggerheart si basa sullo stesso flusso di narrazione collaborativa den
 
 [ATTACCARE](4-ATTACCARE.md)
 
-[MAPPE RAGGIO D'AZIONE E MOVIMENTO](5-MAPPE%20RAGGIO%20AZIONE%20E%20MOVIMENTO.md)
+[MAPPE, DISTANZE E MOVIMENTO](5-MAPPE%20DISTANZE%20E%20MOVIMENTO.md)
 
 [CONDIZIONI](6-CONDIZIONI.md)
 
-[RIPOSO](7-RIPOSO.md)
+[INTERLUDIO](7-INTERLUDIO.md)
 
 [MORTE](8-MORTE.md)
 
 [REGOLE AGGIUNTIVE](9-REGOLE%20AGGIUNTIVE.md)
-
