@@ -44,7 +44,7 @@ Sono anche un grande appassionato di informatica, tecnologia e cultura nerd in g
           <div className={styles.missionColumn}>
             <h2>Missione Editoriale</h2>
             <ul>
-              <li>Tradurre in italiano il materiale disponibile nel sito ufficiale di <a href="https://www.daggerheart.com" target="_blank" rel="noopener noreferrer">Daggerheart</a>.</li>
+              <li>Tradurre in italiano il materiale che Darrington Press rilascia con licenza libera (la <a href="https://www.darringtonpress.com/license" target="_blank" rel="noopener noreferrer">DPCGL</a>), a partire dall'<a href="https://www.daggerheart.com/srd/" target="_blank" rel="noopener noreferrer">SRD di Daggerheart</a>. Alcuni contenuti, come i materiali di The Void, sono pubblicati gratuitamente da Darrington Press ma senza indicazioni di licenza: per questo, al momento, non è possibile tradurli e pubblicarli qui.</li>
               <li>Organizzare il materiale tradotto in un unico punto di riferimento, facilmente consultabile sia da computer che da dispositivi mobili.</li>
               <li>Fornire conversioni da unità imperiali a metriche inline per una migliore comprensione.</li>
             </ul>
@@ -52,7 +52,6 @@ Sono anche un grande appassionato di informatica, tecnologia e cultura nerd in g
             <h3>Obiettivi</h3>
             <ul>
               <li>Aggiornare costantemente la raccolta con le novità del <a href="https://www.daggerheart.com/srd/" target="_blank" rel="noopener noreferrer">Daggerheart SRD</a> e le Errata ufficiali.</li>
-              <li>Aggiungere una sezione dedicata ai materiali tradotti di Void.</li>
               <li>Fornire una traduzione italiana dei sistemi e dei moduli SRD per Foundry VTT.</li>
               <li>Completare lo <a href="/antro/schermo-gm">schermo del GM</a> in italiano: la versione digitale è online e si stampa dal browser; manca il PDF impaginato.</li>
             </ul>
