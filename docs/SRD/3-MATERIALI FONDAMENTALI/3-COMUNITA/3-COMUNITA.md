@@ -1,19 +1,23 @@
-Le Comunità rappresentano un aspetto chiave della cultura, classe o ambiente di origine che ha avuto la maggiore influenza sulla crescita del tuo personaggio. La Comunità del tuo personaggio gli conferisce una caratteristica di Comunità. Ogni carta di Comunità elenca anche sei aggettivi che puoi usare come ispirazione per creare la personalità del tuo personaggio, il suo rapporto con i suoi pari, il suo atteggiamento nei confronti della sua educazione o il comportamento con cui interagisce con il resto del gruppo.
+Le **comunità (communities)** rappresentano l'aspetto della cultura, della classe sociale o dell'ambiente d'origine che ha influito di più sulla crescita del tuo personaggio.
 
-[HIGHBORNE](HIGHBORNE.md)
+La comunità dà al tuo personaggio un **privilegio di comunità (community feature)**. Ogni carta comunità elenca anche sei aggettivi che puoi usare come spunto per costruire la personalità del personaggio, il suo rapporto con i suoi pari, il suo atteggiamento verso l'ambiente in cui è cresciuto o il modo in cui si comporta con il resto del gruppo.
 
-[LOREBORNE](LOREBORNE.md)
+L'SRD 2.0 contiene quindici comunità: Austera, Bassifondi, Duneborne, Erudita, Forestale, Freeborne, Frostborne, Hearthborne, Marittima, Montanara, Nomade, Privilegiata, Reborne, Sotterranea e Warborne. Nota che il set base di Daggerheart comprende solo nove di queste: Privilegiata, Erudita, Austera, Montanara, Marittima, Bassifondi, Sotterranea, Nomade e Forestale.
 
-[ORDERBORNE](ORDERBORNE.md)
+### LE COMUNITÀ
 
-[RIDGEBORNE](RIDGEBORNE.md)
-
-[SEABORNE](SEABORNE.md)
-
-[SLYBORNE](SLYBORNE.md)
-
-[UNDERBORNE](UNDERBORNE.md)
-
-[WANDERBORNE](WANDERBORNE.md)
-
-[WILDBORNE](WILDBORNE.md)
+- [AUSTERA](AUSTERA.md)
+- [BASSIFONDI](BASSIFONDI.md)
+- [DUNEBORNE](DUNEBORNE.md)
+- [ERUDITA](ERUDITA.md)
+- [FORESTALE](FORESTALE.md)
+- [FREEBORNE](FREEBORNE.md)
+- [FROSTBORNE](FROSTBORNE.md)
+- [HEARTHBORNE](HEARTHBORNE.md)
+- [MARITTIMA](MARITTIMA.md)
+- [MONTANARA](MONTANARA.md)
+- [NOMADE](NOMADE.md)
+- [PRIVILEGIATA](PRIVILEGIATA.md)
+- [REBORNE](REBORNE.md)
+- [SOTTERRANEA](SOTTERRANEA.md)
+- [WARBORNE](WARBORNE.md)

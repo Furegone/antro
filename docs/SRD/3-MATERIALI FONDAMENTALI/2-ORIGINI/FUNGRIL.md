@@ -1,0 +1,5 @@
+I **Fungril** somigliano a funghi umanoidi. Possono avere un aspetto più umanoide o più fungino, e hanno colori di ogni tipo, dai toni terrosi al rosso, giallo, viola e blu accesi. Corpi, volti e arti variano moltissimo, perché non esiste una forma comune a tutti. Anche l'altezza va da appena 60 centimetri a ben 2,1 metri. Di solito un fungril vive circa 300 anni, ma si racconta di alcuni che sono vissuti molto più a lungo. Possono comunicare senza parole, e molti usano una rete micelica per scambiarsi informazioni per via chimica con altri fungril, anche a grandi distanze.
+
+### PRIVILEGI DI ORIGINE
+**Cerchio dei Fungril (Fungril Network):** Fai un tiro di Istinto (Instinct) (12) per usare la tua rete micelica e parlare con altri della tua origine. Se riesci, puoi comunicare a qualsiasi distanza.  
+**Connessione con i Morti (Death Connection):** Mentre tocchi il cadavere di qualcuno morto da poco, puoi segnare uno Stress per estrarne un ricordo legato a un'emozione o a una sensazione a tua scelta.

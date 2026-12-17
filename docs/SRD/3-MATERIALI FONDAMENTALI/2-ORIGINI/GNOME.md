@@ -1,0 +1,5 @@
+Gli **Gnome** sono di solito umanoidi piccoli, con la testa conica e la capacità di teletrasportarsi a breve distanza. Uno gnomo è alto in media circa 90 centimetri, ma le braccia lunghe in proporzione e le mani grandi gli danno una portata notevole per la sua taglia; il corpo squadrato, invece, ha busto e gambe più corti. Oltre a questi tratti, gli gnomi si riconoscono dalle orecchie leggermente appuntite e dagli occhi grandi. La testa è grande, e la sua forma conica cambia da famiglia a famiglia. Anche il piccolo potere di teletrasporto si eredita dai genitori, e ogni famiglia ha il suo modo di sparire e ricomparire: piccole nuvole di fumo, granelli di luce, o semplicemente svanire nel nulla. Gli gnomi cominciano ad afferrare e tenere oggetti fin da piccolissimi, e le loro mani restano agili per tutti i 200 anni della loro vita, anche quando il corpo è rallentato dall'età.
+
+### PRIVILEGI DI ORIGINE
+**Nimble Fingers:** Quando fai un tiro di Astuzia (Finesse), puoi spendere 2 Speranze (Hope) per ritirare il Dado Speranza (Hope Die).  
+**Flicker Step:** Una volta per scena puoi teletrasportarti in un altro punto che vedi entro distanza Lontana (Far).

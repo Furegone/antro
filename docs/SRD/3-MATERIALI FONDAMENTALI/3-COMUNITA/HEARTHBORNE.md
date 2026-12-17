@@ -1,0 +1,6 @@
+Far parte di una **comunità Hearthborne** significa venire da origini umili, in un villaggio modesto o in una campagna tranquilla. Sono spesso piccoli gruppi che vivono in zone pacifiche e ricche di risorse, dove famiglie e vicini hanno il tempo di stringere legami profondi invece di contendersi scorte scarse. Le comunità rustiche vivono soprattutto di agricoltura e pastorizia, e i villaggi sono costruiti intorno a coltivazioni e animali. In centro c'è di solito un gruppo di botteghe del posto con artigiani esperti: fabbri, calzolai, alchimisti e simili. A volte questi villaggi hanno signori lontani ma potenti, padroni della terra su cui gli abitanti lavorano e vivono: in quel caso le risorse sono in mano ai ricchi anche se il lavoro lo fa la gente del posto, e i lavoratori possono faticare a permettersi il necessario. Alcuni diffidano dei forestieri, ma la maggior parte è nota per essere accogliente, pacifica e ospitale.
+
+Chi viene da una comunità Hearthborne è spesso prudente, generoso, chiuso, chiacchierone, sorridente e tradizionalista.
+
+### PRIVILEGIO DI COMUNITÀ
+**Close-Knit:** Una volta per riposo lungo (long rest), puoi spendere quante Speranze (Hope) vuoi per dare lo stesso numero di Speranze a un alleato entro distanza Lontana (Far).

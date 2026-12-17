@@ -1,0 +1,5 @@
+I **Firbolg** sono umanoidi bovini, che di solito si riconoscono dal naso largo e dalle orecchie lunghe e pendenti. Alcuni hanno un volto che mescola tratti umanoidi e di bisonte, bue, mucca o altri bovini. Altri, spesso chiamati minotauri, hanno una testa del tutto bovina. Sono alti e muscolosi, tra 1,5 e 2,1 metri circa, e hanno una forza notevole a qualunque età. Alcuni firbolg usano questa forza per caricare gli avversari, una mossa particolarmente efficace per chi ha uno dei tanti tipi di corna diffusi in questa origine. I tratti variano, ma tutti i firbolg sono coperti di pelo, che può avere tinte smorzate e terrose oppure colori pastello come rosa e azzurro tenue. In media vivono circa 150 anni.
+
+### PRIVILEGI DI ORIGINE
+**Carica (Charge):** Quando superi un tiro di Agilità (Agility) per spostarti da distanza Lontana (Far) o Remota (Very Far) fino a distanza di Mischia (Melee) da uno o più bersagli, puoi segnare uno Stress per infliggere 1d12 danni fisici a tutti i bersagli entro distanza di Mischia.  
+**Irremovibile (Unshakable):** Quando dovresti segnare uno Stress, tira un d6. Con un 6, non lo segni.

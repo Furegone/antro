@@ -1,0 +1,5 @@
+I **Ribbet** somigliano a rane antropomorfe, con occhi sporgenti e mani e piedi palmati. Hanno la pelle liscia (a volte verrucosa) e umida, e gli occhi ai due lati della testa. Alcuni hanno zampe posteriori lunghe più del doppio del busto, altri arti corti. Qualunque sia la loro taglia (da 90 centimetri a 1,4 metri circa), i ribbet si muovono soprattutto a balzi. Le membrane tra le dita permettono a tutti di nuotare con facilità. Alcuni hanno un mimetismo naturale verde e marrone, altri colori vivaci e disegni marcati. Qualunque sia il loro aspetto, tutti i ribbet nascono da uova deposte in acqua, si schiudono come girini e, dopo 6 o 7 anni, diventano anfibi in grado di muoversi sulla terraferma. Vivono circa 100 anni.
+
+### PRIVILEGI DI ORIGINE
+**Anfibio (Amphibious):** Puoi respirare e muoverti senza difficoltà sott'acqua.  
+**Lingualunga (Long Tongue):** Puoi usare la tua lunga lingua per afferrare cose entro distanza Ravvicinata (Close). Segna uno Stress per usare la lingua come un'arma di Astuzia (Finesse) a distanza Ravvicinata che infligge d12 danni fisici usando la tua Competenza (Proficiency).

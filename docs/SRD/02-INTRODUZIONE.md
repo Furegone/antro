@@ -1,36 +1,39 @@
-***Benvenuti in DAGGERHEART**, un gioco di ruolo fantasy collaborativo da tavolo di incredibili magie e struggenti gesta eroiche .*
+***Benvenuto in DAGGERHEART**, un gioco di ruolo fantasy da tavolo e collaborativo, fatto di magie straordinarie e di avventure eroiche e sentite.*
 
-### COS'È QUESTO?
+### CHE COS'È QUESTO?
 
-Questo è il Daggerheart SRD (System Reference Document). È un archivio degli elementi meccanici del sistema Daggerheart, modificato e organizzato per chiarezza, concisione e consultazione rapida.
+Questo è l'**SRD (System Reference Document) di Daggerheart**: una raccolta degli elementi meccanici del sistema Daggerheart, rivista e organizzata per essere chiara, concisa e facile da consultare.
 
-Puoi usare questo SRD in diversi modi:
+Puoi usare questo SRD in vari modi:
 
-- Per consultare rapidamente le regole scritte di Daggerheart durante le sessioni di gioco.
+- per controllare in fretta le regole così come sono scritte, durante le sessioni di gioco;
+- per assicurarti che i contenuti homebrew che crei o pubblichi rispettino le regole di base di Daggerheart;
+- per avere testi che Darrington Press mette a disposizione da copiare nelle tue pubblicazioni, secondo la sua Community Gaming License (www.darringtonpress.com/license);
+- per capire meglio le meccaniche di Daggerheart, senza le informazioni di ambientazione e di atmosfera, così da poterle piegare o rompere mentre crei i tuoi contenuti.
 
-- Per assicurarti che qualsiasi contenuto homebrew che crei o pubblichi sia conforme alle regole fondamentali di Daggerheart.
+L'SRD non sostituisce il manuale base, che contiene le informazioni sull'ambientazione, altri esempi dei vari elementi di gioco e tantissimi buoni consigli per giocare a Daggerheart, per non parlare di splendide illustrazioni e di un'impaginazione curata.
 
-- Per fornire testo copiabile reso disponibile da Darrington Press per le tue pubblicazioni sotto la loro ComunitàGaming License (www.darringtonpress.com/license).
-
-- Per comprendere meglio le meccaniche di Daggerheart, senza le informazioni di ambientazione e di "tono narrativo", in modo da poterle modificare o infrangere nel processo di creazione dei tuoi contenuti.
-
-Il Daggerheart SRD non è un sostituto del manuale di regole principale, che contiene informazioni sull'ambientazione, esempi aggiuntivi di vari elementi di gioco e un sacco di ottimi consigli per giocare a Daggerheart, per non parlare di splendide illustrazioni e impaginazione grafica.
-
-In breve, è Daggerheart, il sistema, ridotto all'essenziale — un'offerta snella e pulita senza tutto il "tono narrativo", lo stile e il materiale di supporto che rendono il manuale di regole principale una lettura così evocativa e piacevole. Speriamo che questo documento si riveli utile per la vostra tavola. Buone avventure!
+In breve, è Daggerheart, il sistema, ridotto all'osso: una proposta snella e pulita, senza l'atmosfera, lo stile e il materiale di supporto che rendono il manuale base una lettura così evocativa e piacevole. Speriamo che questo documento si riveli utile al tuo tavolo. Buone avventure!
 
 ### LE BASI
-#### COS'È DAGGERHEART?
-Daggerheart è un gioco di ruolo da tavolo per un Game Master ("GM") e 2-5 giocatori. Ogni sessione di gioco dura circa 2-4 ore, e Daggerheart può essere giocato come una "one-shot" o una campagna multi-sessione di qualsiasi durata.
-Durante una sessione di Daggerheart il GM descrive le situazioni, narra gli eventi e controlla eventuali avversari o ostacoli che i Personaggi Giocanti ("PG") incontrano. I giocatori, a loro volta, interpretano le reazioni dei loro PG allo scenario presentato dal GM. Se l'esito di un'azione del giocatore dipende dal fato o dalla fortuna, il GM richiede un tiro d'azione.
-Quando un giocatore effettua un tiro d'azione, utilizza i Dadi Dualità — due dadi a 12 facce ("d12") di colore diverso che rappresentano Speranza e Paura. I Dadi Dualità vengono tirati, i modificatori rilevanti vengono aggiunti ai risultati e il totale viene confrontato con una Difficoltà impostata dal GM. Se il totale raggiunge o supera la Difficoltà, il giocatore ha successo. Se è inferiore, fallisce. Inoltre, la situazione cambia a seconda di quale Dado Dualità ottiene un risultato più alto, dando al giocatore utili token Speranza o generando terrificanti token Paura per il GM.
+
+#### CHE COS'È DAGGERHEART?
+Daggerheart è un gioco di ruolo da tavolo per un Game Master ("GM") e da 2 a 5 giocatori. Una sessione dura circa 2–4 ore, e Daggerheart si può giocare come avventura singola (one-shot) o come campagna di più sessioni, lunga quanto vuoi.
+
+Durante una sessione il GM descrive le situazioni, narra gli eventi e controlla gli avversari e gli ostacoli che i Personaggi Giocanti ("PG") incontrano. I giocatori, a loro volta, interpretano le reazioni dei loro PG alla scena proposta dal GM. Quando l'esito di un'azione di un giocatore dipende dal destino o dalla fortuna, il GM chiede un **tiro azione (action roll)**.
+
+Per un tiro azione il giocatore usa i **Dadi Dualità (Duality Dice)**: due dadi a 12 facce ("d12") di colori diversi, che rappresentano la **Speranza (Hope)** e la **Paura (Fear)**. Si tirano i Dadi Dualità, si aggiungono i modificatori che contano e si confronta il totale con una **Difficoltà (Difficulty)** stabilita dal GM. Se il totale è pari o superiore alla Difficoltà, il giocatore riesce; se è inferiore, fallisce. Inoltre la situazione cambia secondo quale dei due Dadi Dualità ha il risultato più alto: il giocatore ottiene preziosi gettoni Speranza, oppure il GM ottiene temibili gettoni Paura.
 
 #### LA REGOLA D'ORO
-La regola più importante di Daggerheart è rendere il gioco proprio. Le regole incluse in questo SRD sono progettate per aiutarvi a godervi l'esperienza al tavolo, ma ognuno ha un approccio diverso all'interpretazione delle regole e alla narrazione delle storie. Le regole non dovrebbero mai intralciare la storia che volete raccontare, i personaggi che volete interpretare o le avventure che volete vivere. Finché il vostro gruppo è d'accordo, tutto può essere cambiato per adattarsi al vostro stile di gioco. Se c'è una regola che preferireste ignorare o modificare, sentitevi liberi di implementare qualsiasi cambiamento con il consenso del vostro tavolo.
+La regola più importante di Daggerheart è **fare tuo il gioco**. Le regole di questo SRD servono a farvi godere l'esperienza al tavolo, ma ognuno ha il suo modo di interpretare le regole e di raccontare storie. Le regole non dovrebbero mai intralciare la storia che volete raccontare, i personaggi che volete interpretare o le avventure che volete vivere. Se il gruppo è d'accordo, tutto si può adattare al vostro stile di gioco. Se c'è una regola che preferite ignorare o cambiare, fatelo pure, con il consenso del tavolo.
 
-#### DECISIONI SULLE REGOLE
-Mentre si gioca a Daggerheart, il GM e i giocatori dovrebbero sempre privilegiare le decisioni sulle regole. Questo SRD offre risposte a molte domande che il vostro tavolo potrebbe avere sul gioco, ma non risponderà a tutte. Quando siete in dubbio su come si applica una regola, il GM dovrebbe prendere una decisione che si allinei alla narrazione.
-Ad esempio, Daggerheart ha un'arma chiamata uncino che ti permette di tirare un bersaglio vicino a te. Se provi a usarla per tirare un intero castello, il testo dell'arma non te lo proibisce, ma non ha senso all'interno della narrazione. Invece, il GM potrebbe decidere che tiri fuori qualche mattone, o che tiri te stesso verso il muro.
-Allo stesso modo, se il tuo personaggio fa qualcosa che logicamente porterebbe alla morte immediata — come tuffarsi in un vulcano attivo senza protezione — potresti non essere in grado di effettuare una delle "mosse della morte" di Daggerheart, che normalmente ti danno il controllo sul destino del tuo personaggio. Questo tipo di conseguenza dovrebbe essere chiara prima che l'azione sia completata, e dovrebbe sempre seguire la logica del mondo.
-Come gioco incentrato sulla narrazione, Daggerheart non è un luogo dove le interpretazioni tecniche e fuori contesto delle regole sono incoraggiate. Tutto dovrebbe rifluire nella finzione, e il GM ha l'autorità e la responsabilità di prendere decisioni su come le regole vengono applicate per sottolineare quella finzione.
+#### PRIMA LE DECISIONI, POI LE REGOLE
+Mentre giocate a Daggerheart, GM e giocatori dovrebbero sempre dare la precedenza alle decisioni prese al tavolo rispetto alla lettera delle regole. Questo SRD risponde a molte domande che il vostro tavolo potrebbe farsi sul gioco, ma non a tutte. Quando avete un dubbio su come si applica una regola, il GM dovrebbe prendere una decisione coerente con la narrazione.
 
- [Creazione del Personaggio](./03-CREAZIONE%20DEL%20PERSONAGGIO.md)
+Per esempio, in Daggerheart c'è un'arma, il rampino, che ti permette di tirare un bersaglio verso di te. Se provi a usarlo per tirare un intero castello, il testo dell'arma non te lo vieta, ma nella storia non ha senso. Il GM potrebbe invece decidere che stacchi qualche mattone, o che sei tu a tirarti verso il muro.
+
+Allo stesso modo, se il tuo personaggio fa qualcosa che logicamente lo porterebbe a morte immediata, come tuffarsi in un vulcano attivo senza protezioni, potresti non avere la possibilità di fare una delle **mosse finali (death moves)** di Daggerheart, che di solito ti lasciano decidere il destino del personaggio nei suoi ultimi istanti. Una conseguenza del genere va chiarita prima che l'azione si compia, e deve sempre seguire la logica del mondo.
+
+Daggerheart è un gioco incentrato sulla narrazione: qui non si incoraggiano letture tecniche e fuori contesto delle regole. Tutto dovrebbe tornare alla storia, e il GM ha l'autorità e la responsabilità di decidere come applicare le regole perché la sostengano.
+
+[Creazione del Personaggio](./03-CREAZIONE%20DEL%20PERSONAGGIO.md)

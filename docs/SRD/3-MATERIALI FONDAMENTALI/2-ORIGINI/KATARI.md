@@ -1,0 +1,5 @@
+I **Katàri** sono umanoidi felini, con artigli retrattili, pupille verticali e orecchie alte e triangolari. Possono avere anche canini piccoli e appuntiti, pelo morbido e lunghe vibrisse che li aiutano a percepire l'ambiente e a orientarsi. Le orecchie ruotano di quasi 180 gradi per cogliere i suoni e affinano ancora di più i loro sensi. Un katàri può avere un aspetto più felino o più umanoide, con tratti da gatto nel pelo, nei baffi e nel muso. Circa la metà dei katàri ha la coda. Pelle e pelo hanno colori e motivi di ogni tipo: tinta unita, calicò, striature tigrate, macchie, chiazze, marmorizzature o bande. Sono alti tra 90 centimetri e 2 metri circa e vivono intorno ai 150 anni.
+
+### PRIVILEGI DI ORIGINE
+**Istinti Felini (Feline Instincts):** Quando fai un tiro di Agilità (Agility), puoi spendere 2 Speranze (Hope) per ritirare il Dado Speranza (Hope Die).  
+**Artigli Retrattili (Retracting Claws):** Fai un tiro di Agilità per graffiare un bersaglio entro distanza di Mischia (Melee). Se riesci, il bersaglio diventa temporaneamente Vulnerabile (Vulnerable).

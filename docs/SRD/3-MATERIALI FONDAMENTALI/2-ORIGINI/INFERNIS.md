@@ -1,0 +1,7 @@
+Gli **Infernis** sono umanoidi con canini aguzzi, orecchie a punta e corna. Discendono dai demoni delle Cerchie Infere (Circles Below). Sono alti in media tra 1,5 e 2,1 metri e hanno spesso dita lunghe e unghie appuntite. Alcuni hanno una coda lunga, sottile e liscia che finisce a punta, a forcella o a freccia. Di solito un infernis ha due o quattro corna, ma alcuni ne hanno una corona intera, altri uno solo. Le corna possono anche crescere asimmetriche, prendendo forme uniche e spesso ricurve, che gli infernis valorizzano con incisioni e ornamenti. Pelle, capelli e corna hanno colori di ogni tipo: pastello tenui, toni netti o tinte accese come scarlatto, viola intenso e nero pece.
+
+Gli infernis hanno un **"volto spaventoso"** che si manifesta senza volerlo, quando provano paura o altre emozioni forti, oppure di proposito, quando vogliono intimidire un avversario. Per un momento il loro aspetto può cambiare in tanti modi: denti e unghie si allungano, gli occhi cambiano colore, le corna si torcono, la statura cresce. In media gli infernis vivono fino a 350 anni, e alcuni attribuiscono questa longevità alla loro discendenza demoniaca.
+
+### PRIVILEGI DI ORIGINE
+**Senzapaura (Fearless):** Quando tiri con Paura (Fear), puoi segnare 2 Stress per trasformarlo in un tiro con Speranza (Hope).  
+**Volto Spaventoso (Dread Visage):** Hai vantaggio (advantage) ai tiri per intimidire le creature ostili.

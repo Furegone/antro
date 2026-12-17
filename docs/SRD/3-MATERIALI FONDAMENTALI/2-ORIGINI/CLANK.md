@@ -1,0 +1,7 @@
+I **Clank** sono esseri meccanici senzienti costruiti con materiali diversi, come metallo, legno e pietra. Possono somigliare a umanoidi, ad animali o perfino a oggetti inanimati. Come per gli esseri organici, i loro corpi hanno le dimensioni più varie. Poiché ognuno è costruito su misura, molti clank hanno configurazioni fisiche molto specializzate: mani ad artiglio per afferrare, ruote per muoversi, armi incorporate.
+
+Molti clank amano modificare il proprio corpo, per stile e per funzione, e chi appartiene ad altre origini si rivolge spesso ad artigiani clank per farsi costruire ausili alla mobilità e ornamenti su misura. Anche le altre origini possono costruire clank, a volte prendendo a modello il proprio corpo, ma è comune che siano i clank a costruirsi tra loro. Un clank vive finché riesce a procurarsi o a fabbricarsi pezzi nuovi, quindi il suo corpo è di fatto immortale. La mente, però, risente del tempo e si deteriora man mano che la magia che la alimenta perde forza.
+
+### PRIVILEGI DI ORIGINE
+**Scopo Preciso (Purposeful Design):** Decidi chi ti ha costruito e per quale scopo. Quando crei il personaggio, scegli l'Esperienza (Experience) che più si accorda con questo scopo e ottieni un bonus permanente di +1 a quell'Esperienza.  
+**Efficiente (Efficient):** Quando fai un riposo breve (short rest), puoi scegliere una mossa da riposo lungo invece di una mossa da riposo breve.

@@ -1,0 +1,5 @@
+I **Goblin** sono umanoidi piccoli, facili da riconoscere per gli occhi grandi e le enormi orecchie membranose. Con l'udito fine e la vista acuta colgono i dettagli sia a grande distanza sia al buio, e questo li aiuta a muoversi con facilità anche negli ambienti più difficili. Il colore della pelle e degli occhi varia moltissimo, senza una tinta, vivace o tenue, che prevalga sulle altre. Un goblin è alto di solito tra 90 centimetri e 1,2 metri, e ciascuna delle sue orecchie è grande più o meno quanto la testa. I goblin sono noti per usare la posizione delle orecchie in modi molto precisi quando comunicano senza parole. Vivono circa 100 anni, e molti conservano l'udito e la vista acuti fino a tarda età.
+
+### PRIVILEGI DI ORIGINE
+**Piè Fermo (Surefooted):** Ignori lo svantaggio (disadvantage) ai tiri di Agilità (Agility).  
+**Senso del Pericolo (Danger Sense):** Una volta per riposo, segna uno Stress per costringere un avversario a ritirare un attacco contro di te o contro un alleato entro distanza Prossima (Very Close).

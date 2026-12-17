@@ -1,45 +1,35 @@
-Una **classe** è un archetipo basato sul ruolo che determina per un PG:
+Una **classe (class)** è un archetipo basato sul ruolo che il personaggio ha nel gruppo. Determina per il tuo PG:
 
-- **Accesso ai Domini:** Ogni classe garantisce l'accesso a due Domini; i giocatori scelgono le carte da questi Domini durante la creazione del personaggio e quando salgono di livello.
+- **Accesso ai domini:** ogni classe dà accesso a due domini (domains); scegli le tue carte da questi domini quando crei il personaggio e quando sali di livello.
+- **Evasione Iniziale (Starting Evasion) e Punti Ferita (Hit Points, PF) iniziali.**
+- **Oggetti iniziali.**
+- **Privilegi di Classe (Class Features).**
+- **Privilegio della Speranza (Hope Feature):** un privilegio di classe che costa 3 Speranze per essere attivato.
 
-- **Punti Evasione e Punti Ferita (PF) iniziali**
+L'SRD 2.0 contiene tredici classi: Assassin, Bardo, Brawler, Consacrato, Druido, Fuorilegge, Guardiano, Guerriero, Mago, Ranger, Stregone, Warlock e Witch. Nota che il set base di Daggerheart comprende solo nove di queste: Bardo, Druido, Guardiano, Ranger, Fuorilegge, Consacrato, Stregone, Guerriero e Mago.
 
-- **Oggetti iniziali**
+### SOTTOCLASSI
+Ogni classe si divide in due **sottoclassi (subclasses)**, ognuna delle quali definisce e mette in risalto un aspetto del suo archetipo. La sottoclasse che scegli può darti:
 
-- **Caratteristica(e) di classe**
+- **Tratto da Incantatore (Spellcast Trait):** il tratto che usi in tutti i Tiri Incantesimo (Spellcast Rolls).
+- **Privilegi Base (Foundation):** privilegi iniziali unici, che stabiliscono l'identità e i punti di forza della sottoclasse. Li ottieni quando crei il personaggio.
+- **Specializzazione (Specialization):** un privilegio avanzato che puoi ottenere salendo di livello. Per alcune sottoclassi è una capacità nuova; per altre amplia o migliora un privilegio che hai già ottenuto dalla classe o dalla sottoclasse.
+- **Maestria (Mastery):** il privilegio più potente di una sottoclasse, che puoi ottenere ai livelli più alti. Per alcune sottoclassi sblocca una capacità straordinaria; per altre è il culmine spettacolare del privilegio principale della sottoclasse.
 
-- **Caratteristica Speranza di classe**, una caratteristica di classe che costa 3 Speranza per essere attivata.
+Quando ottieni Privilegi Base, Specializzazione o Maestria, prendi la carta corrispondente: ti serve come promemoria durante il gioco.
 
-Ci sono 9 classi nei materiali base di Daggerheart: Bardo, Druido, Guardiano, Ranger, Ladro, Serafino, Stregone, Guerriero e Mago.
+### LE CLASSI
 
-#### SOTTOCLASSI
-Ogni classe è divisa in due **sottoclassi**, ognuna delle quali definisce e mette ulteriormente in risalto un aspetto del suo archetipo di classe. La sottoclasse scelta garantisce quanto segue:
-
-- **Tratto Incantesimi:** il tratto usato su tutti i tiri Incantesimo.
-
-- **Caratteristica Base:** una caratteristica iniziale unica che stabilisce l'identità e i punti di forza della sottoclasse
-
-- **Caratteristica di Specializzazione:** una caratteristica avanzata che può essere ottenuta salendo di livello. Per alcune sottoclassi, la caratteristica di specializzazione garantisce una nuova abilità; per altre, espande o migliora una caratteristica che hai già acquisito tramite una classe o sottoclasse.
-
-- **Caratteristica di Maestria:** La caratteristica di maestria è la caratteristica più potente di una sottoclasse, che può essere ottenuta a livelli più alti. Per alcune sottoclassi, la caratteristica di maestria sblocca un'abilità straordinaria; per altre, è l'impressionante culmine della caratteristica principale della loro sottoclasse.
-
-Il set base di Daggerheart include carte che dettagliando ogni caratteristica base, di specializzazione e di maestria. Quando acquisisci una di queste caratteristiche, prendi la sua carta per usarla come riferimento durante il gioco.
-
-
- [BARDO](BARDO.md)
-
- [DRUIDO](DRUIDO.md)
-
- [GUARDIANO](GUARDIANO.md)
-
- [RANGER](RANGER.md)
-
- [LADRO](LADRO.md)
-
- [SERAFINO](SERAFINO.md)
-
- [STREGONE](STREGONE.md)
-
- [GUERRIERO](GUERRIERO.md)
-
- [MAGO](MAGO.md)
+- [ASSASSIN](ASSASSIN.md)
+- [BARDO](BARDO.md)
+- [BRAWLER](BRAWLER.md)
+- [CONSACRATO](CONSACRATO.md)
+- [DRUIDO](DRUIDO.md)
+- [FUORILEGGE](FUORILEGGE.md)
+- [GUARDIANO](GUARDIANO.md)
+- [GUERRIERO](GUERRIERO.md)
+- [MAGO](MAGO.md)
+- [RANGER](RANGER.md)
+- [STREGONE](STREGONE.md)
+- [WARLOCK](WARLOCK.md)
+- [WITCH](WITCH.md)

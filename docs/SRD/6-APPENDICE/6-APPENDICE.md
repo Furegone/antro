@@ -1,3 +1,3 @@
-Questa sezione contiene informazioni aggiuntive e fogli di riferimento.
+Questa sezione contiene informazioni aggiuntive e materiale di riferimento.
 
-[Riferimento Carte Dominio](/docs/SRD/6-APPENDICE/7-RIFERIMENTO%20CARTE%20DI%20DOMINIO.md)
+[Carte Dominio](/docs/SRD/6-APPENDICE/7-CARTE%20DOMINIO/7-CARTE%20DOMINIO.md)

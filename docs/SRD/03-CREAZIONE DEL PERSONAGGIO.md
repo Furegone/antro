@@ -1,103 +1,87 @@
-A meno che il tavolo non scelga di usare personaggi pre-generati, ogni giocatore crea il proprio PG effettuando una serie di scelte guidate. Alcune di queste decisioni sono puramente narrative, il che significa che appaiono o influenzano il gioco solo attraverso il gioco di ruolo, ma altre sono scelte meccaniche che influenzano le cose che il loro PG è in grado di fare e quali azioni hanno più (o meno) probabilità di riuscire quando effettuano mosse e intraprendono azioni.
+Se il tavolo non sceglie di usare personaggi già pronti, ogni giocatore crea il proprio PG con una serie di scelte guidate. Alcune sono solo narrative, cioè entrano in gioco solo attraverso l'interpretazione; altre sono scelte meccaniche, che decidono che cosa sa fare il PG e in quali azioni ha più (o meno) probabilità di riuscire quando fa mosse e agisce.
 
-> **Nota:** Puoi inserire il nome, i pronomi e i dettagli della Descrizione del Personaggio in qualsiasi momento del processo di creazione del personaggio.
+> **Nota:** Nome, pronomi e Descrizione del Personaggio puoi scriverli in qualsiasi momento della creazione.
 
 #### PASSO 1
-**Scegli una Classe e una Sottoclasse.**
-Le **Classi** sono archetipi basati sui ruoli che determinano quali caratteristiche di classe e **carte di dominio** un PG ottiene durante la campagna. Ci sono nove classi in questo SRD: Bardo, Druido, Guardiano, Ranger, Ladro, Serafino, Stregone, Guerriero, Mago.
+**Scegli una classe e una sottoclasse.**  
+Le **classi (classes)** sono archetipi basati sul ruolo, che decidono a quali privilegi di classe e **carte dominio (domain cards)** il PG avrà accesso durante la campagna. In questo SRD le classi sono 13: Assassin, Bardo, Brawler, Consacrato, Druido, Fuorilegge, Guardiano, Guerriero, Mago, Ranger, Stregone, Warlock e Witch.
 
-- Seleziona una classe e prendi la sua **scheda personaggio** corrispondente e le stampe della **guida del personaggio**. Queste schede servono per registrare i dettagli del tuo PG; le aggiornerai e le consulterai durante la campagna.
+- Scegli una classe e prendi la sua **scheda del personaggio (character sheet)** e la sua **guida del personaggio (character guide)** stampate. Su queste schede annoti i dettagli del tuo PG; le aggiornerai e consulterai per tutta la campagna.
+- Ogni classe parte con uno o più **Privilegi di Classe (Class Features)** unici, descritti in basso a sinistra sulla scheda. Se un privilegio ti chiede di fare una scelta, falla ora.
+- **Scegli una sottoclasse (subclass).** Le sottoclassi precisano l'archetipo della classe e lo rafforzano dando accesso a privilegi di sottoclasse unici. Ogni classe ha due sottoclassi: scegline una e prendi la sua carta dei **Privilegi Base (Foundation)**.
 
-- Ogni classe inizia con una o più **caratteristiche di classe** uniche, descritte in basso a sinistra della scheda personaggio di ogni classe. Se la tua caratteristica di classe ti chiede di fare una selezione, falla ora.
-
-- **Scegli una sottoclasse.**
-- Le sottoclassi affinano ulteriormente un archetipo di classe e ne rafforzano l'espressione garantendo l'accesso a **caratteristiche di sottoclasse** uniche. Ogni classe comprende due sottoclassi. Seleziona una delle sottoclassi della tua classe e prendi la sua carta **Base**.
+Vedi [Classi](./3-MATERIALI%20FONDAMENTALI/1-CLASSI/1-CLASSI.md).
 
 #### PASSO 2
-**Scegli la tua Eredità.**
-L'**Eredità** del tuo personaggio combina due elementi: **ascendenza** e **comunità**.
+**Scegli il tuo retaggio.**  
+Il **Retaggio (Heritage)** del tuo personaggio unisce due elementi: origine e comunità.
 
-- L'**ascendenza** di un personaggio riflette la sua stirpe, influenzando la sua fisicità e garantendogli due **caratteristiche di ascendenza** uniche. Prendi la carta per una delle seguenti Ascendenze, quindi scrivi il suo nome nel campo Eredità della tua scheda personaggio: Clank, Drakona, Dwarf, Elf, Faerie, Faun, Firbolg, Fungril, Galapa, Giant, Goblin, Halfling, Human, Infernis, Katari, Orc, Ribbet, Simiah. Per creare un'Ascendenza Mista, prendi la prima caratteristica di ascendenza elencata da un'ascendenza e la seconda caratteristica di ascendenza elencata da un'altra.
-
-- La **comunità** del tuo personaggio rappresenta la sua cultura o l'ambiente di origine e gli concede una **caratteristica di comunità**. Prendi la carta per una delle seguenti Comunità, quindi scrivi il suo nome nel campo Eredità della tua scheda personaggio: Highborne, Loreborne, Orderborne, Ridgeborne, Seaborne, Slyborne, Underborne, Wanderborne, Wildborne.
+- L'**origine (ancestry)** rappresenta la discendenza del personaggio: ne influenza il corpo e gli dà due **privilegi di origine (ancestry features)** unici. Prendi la carta di una di queste origini e scrivine il nome nel campo Retaggio della scheda: Aetheris, Clank, Drakona, Nani, Earthkin, Elfi, Emberkin, Fatati, Fauni, Firbolg, Fungril, Galapa, Giganti, Gnome, Goblin, Halfling, Umani, Infernis, Katàri, Orchi, Ribbet, Simiah, Skykin, Tidekin. Per creare un'**Origine Mista (Mixed Ancestry)**, prendi il privilegio in alto (il primo) di un'origine e quello in basso (il secondo) di un'altra. Vedi [Origini](./3-MATERIALI%20FONDAMENTALI/2-ORIGINI/2-ORIGINI.md).
+- La **comunità (community)** rappresenta la cultura o l'ambiente d'origine del personaggio e gli dà un **privilegio di comunità (community feature)**. Prendi la carta di una di queste comunità e scrivine il nome nel campo Retaggio della scheda: Austera, Bassifondi, Duneborne, Erudita, Forestale, Freeborne, Frostborne, Hearthborne, Marittima, Montanara, Nomade, Privilegiata, Reborne, Sotterranea, Warborne. Vedi [Comunità](./3-MATERIALI%20FONDAMENTALI/3-COMUNITA/3-COMUNITA.md).
 
 #### PASSO 3
-Assegna i Tratti del Personaggio.
-Il tuo personaggio ha sei tratti che rappresentano le sue attitudini fisiche, mentali e sociali:
+**Assegna i tratti del personaggio.**  
+Il personaggio ha sei **tratti (traits)** che rappresentano le sue attitudini fisiche, mentali e sociali.
 
-- **Agilità** (Usala per Scattare, Saltare, Manovrare, ecc.)
-- Un'alta Agilità significa che sei veloce sui tuoi piedi, agile su terreni difficili e rapido a reagire al pericolo. Effettuerai un tiro di Agilità per arrampicarti su una corda, sprintare al riparo o saltare da un tetto all'altro.
+- **Agilità (Agility)** — per scattare, saltare, manovrare…  
+Un'Agilità alta vuol dire che sei veloce, a tuo agio sui terreni difficili e pronto a reagire al pericolo. Fai un tiro di Agilità per arrampicarti su una corda, scattare al riparo o saltare da un tetto all'altro.
+- **Forza (Strength)** — per sollevare, sfondare, afferrare…  
+Una Forza alta vuol dire che te la cavi meglio nelle imprese che mettono alla prova la potenza fisica e la resistenza. Fai un tiro di Forza per sfondare una porta, sollevare oggetti pesanti o tenere la posizione contro un nemico che carica.
+- **Astuzia (Finesse)** — per controllare, nasconderti, armeggiare…  
+Un'Astuzia alta vuol dire che sei abile nei compiti che richiedono precisione, furtività o il massimo controllo. Fai un tiro di Astuzia per usare attrezzi delicati, passare inosservato o colpire con precisione.
+- **Istinto (Instinct)** — per percepire, intuire, orientarti…  
+Un Istinto alto vuol dire che hai un senso acuto di ciò che ti circonda e un'intuizione naturale. Fai un tiro di Istinto per fiutare il pericolo, notare i dettagli del mondo intorno a te o seguire le tracce di un nemico sfuggente.
+- **Presenza (Presence)** — per affascinare, esibirti, ingannare…  
+Una Presenza alta vuol dire che hai una personalità forte e ti trovi a tuo agio nelle situazioni sociali. Fai un tiro di Presenza per perorare la tua causa, intimidire un nemico o catturare l'attenzione di una folla.
+- **Conoscenza (Knowledge)** — per ricordare, analizzare, comprendere…  
+Una Conoscenza alta vuol dire che sai cose che gli altri non sanno e che sai usare la mente per dedurre e ragionare. Fai un tiro di Conoscenza per interpretare i fatti, vedere con chiarezza gli schemi o ricordare informazioni importanti.
 
-- **Forza** (Usala per Sollevare, Rompere, Afferrare, ecc.)
-- Un'alta Forza significa che sei migliore in imprese che testano la tua prodezza fisica e la tua resistenza. Effettuerai un  tiro di Forza  per sfondare una porta, sollevare oggetti pesanti o mantenere la tua posizione contro un nemico che carica.
-
-- **Finezza** (Usala per Controllare, Nascondere, Armeggiare ecc.)
-- Un'alta Finezza significa che sei abile in compiti che richiedono precisione, furtività o il massimo controllo. Effettuerai un tiro di Finezza  per usare strumenti precisi, sfuggire all'attenzione o colpire con precisione.
-
-- **Istinto** (Usala per Percepire, Fiutare, Orientarsi, ecc.)
-- Un alto Istinto significa che hai un acuto senso dell'ambiente circostante e un'intuizione naturale. Effettuerai un tiro di Istinto per avvertire il pericolo, notare dettagli nel mondo intorno a te o rintracciare un nemico sfuggente.
-
-- **Presenza** (Usala per Affascinare, Esibirti, Ingannare, ecc.)
-- Un'alta Presenza significa che hai una forte forza di personalità e una facilità nelle situazioni sociali. Effettuerai un tiro di Presenza per perorare la tua causa, intimidire un nemico o catturare l'attenzione di una folla.
-
-- **Conoscenza** (Usala per Ricordare, Analizzare, Comprendere, ecc.)
-- Un'alta Conoscenza significa che conosci informazioni che altri non hanno e capisci come usare la tua mente attraverso la deduzione e l'inferenza. Effettuerai un tiro di Conoscenza per interpretare fatti, vedere chiaramente gli schemi o ricordare informazioni importanti.
-
-Quando "tiri con un tratto", il modificatore di quel tratto viene aggiunto al totale del tiro. Assegna i modificatori +2, +1, +1, +0, +0, -1 ai tratti del tuo personaggio in qualsiasi ordine desideri.
+Quando "tiri con un tratto", aggiungi al totale il modificatore di quel tratto. Assegna ai tratti del personaggio i modificatori **+2, +1, +1, +0, +0, −1**, nell'ordine che preferisci.
 
 #### PASSO 4
-**Registra Informazioni Aggiuntive del Personaggio.**
+**Annota le altre informazioni del personaggio.**
 
-- I personaggi iniziano una nuova campagna al **Livello 1**. Registra il tuo livello nello spazio designato in alto sulla tua scheda personaggio.
-
-- L'**Evasione** rappresenta la capacità del tuo personaggio di evitare i danni. L'Evasione iniziale del tuo personaggio è determinata dalla sua classe e appare direttamente sotto il campo Evasione sulla tua scheda personaggio; copia questo numero nel campo Evasione.
-
-- I **Punti Ferita (PF)** sono una misura astratta della tua salute fisica. I tuoi PF iniziali sono determinati dalla tua classe e sono registrati sulla tua scheda personaggio.
-
-- Lo **Stress** riflette la tua capacità di sopportare lo sforzo mentale ed emotivo di situazioni pericolose e sforzo fisico. Ogni PG inizia con 6 slot Stress.
-
-- La **Speranza** è una metavaluta che alimenta mosse speciali e determinate abilità o caratteristica. Tutti i PG iniziano con 2 Speranza; segnale nel campo Speranza della tua scheda personaggio.
+- I personaggi iniziano una nuova campagna al **livello (level) 1**. Annota il livello nello spazio in cima alla scheda.
+- L'**Evasione (Evasion)** rappresenta la capacità del personaggio di evitare i danni. L'Evasione iniziale dipende dalla classe ed è indicata subito sotto il campo Evasione della scheda: ricopia quel numero nel campo.
+- I **Punti Ferita (Hit Points, PF)** sono una misura astratta della salute fisica. I PF iniziali dipendono dalla classe e sono indicati sulla scheda.
+- Lo **Stress** rappresenta la capacità di reggere la tensione mentale ed emotiva delle situazioni pericolose e della fatica fisica. Ogni PG inizia con 6 caselle Stress.
+- La **Speranza (Hope)** è una risorsa che alimenta mosse speciali e alcune capacità o privilegi. Ogni PG inizia con 2 Speranze: segnale nel campo Speranza della scheda.
 
 #### PASSO 5
-**Scegli il tuo Equipaggiamento Iniziale**
-Scegli la tua **arma/i**:
+**Scegli l'equipaggiamento iniziale.**
 
-- Seleziona dalle Tabelle delle Armi di Livello 1. O un'arma **primaria a due mani** o un'**arma primaria a una mano** e un'**arma secondaria a una mano**. Poi equipaggia la tua selezione registrandola nel campo Arma Attiva della tua scheda personaggio.
+Scegli le armi:
 
-- Al Livello 1, la tua **Competenza** è 1; scrivi questo numero nel campo Competenza sulla tua scheda personaggio, quindi calcola e registra il tuo **tiro danno** combinando il tuo valore di Competenza con i **dadi danno** dell'arma/e equipaggiata.
-> - Esempio: Se la tua Competenza è 1 e i dadi danno della tua arma sono d6+1, il tuo tiro danno è 1d6+1. La Competenza determina solo quanti dadi danno tiri, e non influisce su eventuali modificatori di danno fissi.
+- Dalle tabelle delle armi di Rango (Tier) 1 scegli un'arma primaria a due mani, oppure un'arma primaria a una mano e un'arma secondaria a una mano. Poi equipaggiale scrivendole nel campo Arma Attiva della scheda.
+- Al livello 1 la tua **Competenza (Proficiency)** è 1: scrivila nel campo Competenza della scheda, poi calcola e annota il tuo tiro di danno unendo il valore di Competenza ai dadi di danno delle armi equipaggiate.
 
-Scegli ed equipaggia un set di **armatura** dalla Tabella Armature di Livello 1, quindi registra i suoi dettagli nel campo **Armatura Attiva** della tua scheda personaggio.
+> **Esempio:** Se la tua Competenza è 1 e i dadi di danno della tua arma sono d6+1, il tuo tiro di danno è 1d6+1. La Competenza decide solo quanti dadi di danno tiri; non cambia i modificatori fissi.
 
-- Aggiungi il livello del tuo personaggio alle **Soglie Base** dell'armatura equipaggiata e registra il totale per entrambi i numeri nei campi corrispondenti. Alla creazione del personaggio, il tuo livello è 1.
+Scegli ed equipaggia un'armatura dalla tabella delle armature di Rango 1, poi annotane i dati nel campo Armatura Attiva della scheda.
 
-- Registra il tuo **Punteggio Armatura** nel campo in alto a sinistra della tua scheda personaggio. Il tuo Punteggio Armatura è uguale al **Punteggio Base** dell'armatura equipaggiata più eventuali bonus permanenti che il tuo personaggio ha al suo Punteggio Armatura da altre abilità, caratteristica o effetti.
+- Aggiungi il livello del personaggio alle **Soglie Base (Base Thresholds)** dell'armatura e annota i due totali nei campi corrispondenti. Alla creazione il tuo livello è 1.
+- Annota il **Punteggio di Armatura (Armor Score)** nel campo in alto a sinistra della scheda. È pari al **Punteggio Base (Base Score)** dell'armatura equipaggiata più gli eventuali bonus permanenti al Punteggio di Armatura che il personaggio ha da altre capacità, privilegi o effetti.
 
-Aggiungi i seguenti oggetti ai campi **Inventario** della tua scheda personaggio:
+Aggiungi questi oggetti ai campi Inventario della scheda:
 
-- Una torcia, 15 metri di corda, provviste di base e una manciata d'oro (segna una casella nella colonna di sinistra della tua scheda personaggio intitolata "Oro > Manciate").
-
-- O una Pozione Guaritrice Minore (recupera 1d4 Punti Ferita), O una Pozione di Resistenza Minore (recupera 1d4 Stress).
-
-- Uno degli oggetti specifici della classe elencati nella tua guida del personaggio.
-
-- Se applicabile, qualsiasi oggetto specifico della classe che hai scelto per trasportare i tuoi incantesimi.
-
-- Qualsiasi altro oggetto approvato dal GM che desideri avere all'inizio del gioco.
+- una torcia, 15 metri di corda, provviste di base e una **Manciata (handful)** di oro (segna una casella nella colonna di sinistra della scheda, "Oro > Manciate");
+- **una** Health Potion Minore (Minor Health Potion: rimuovi 1d4 Punti Ferita) **oppure una** Stamina Potion Minore (Minor Stamina Potion: rimuovi 1d4 Stress);
+- uno degli oggetti di classe elencati nella guida del personaggio;
+- se serve, l'oggetto di classe che hai scelto per portare i tuoi incantesimi;
+- qualsiasi altro oggetto, approvato dal GM, che vuoi avere all'inizio del gioco.
 
 #### PASSO 6
-**Crea il tuo Background.**
-Sviluppa il **background** del tuo personaggio rispondendo alle **domande sul background** nella tua guida del personaggio, modificandole o sostituendole se non si adattano al personaggio che vuoi interpretare.
+**Crea il tuo background.**  
+Costruisci il passato del personaggio rispondendo alle **Domande sul Background (Background Questions)** della guida del personaggio; puoi modificarle o sostituirle se non si adattano al personaggio che vuoi interpretare.
 
-> Nota: Il tuo background non ha un effetto meccanico esplicito, ma influisce notevolmente sul personaggio che interpreterai e sulla preparazione che farà il GM. Durante la creazione del personaggio, puoi adattare le scelte fatte nei passi precedenti per riflettere meglio questo background man mano che il tuo personaggio prende forma. Se lo desideri, puoi lasciare il passato del tuo personaggio più ambiguo per il momento e scoprire la sua storia durante il gioco.
+> **Nota:** Il background non ha effetti meccanici diretti, ma influisce molto sul personaggio che interpreterai e sulla preparazione del GM. Durante tutta la creazione puoi correggere le scelte dei passi precedenti perché riflettano meglio questo background, man mano che il personaggio prende forma. Se vuoi, puoi lasciare per ora più vago il passato del personaggio e scoprirlo giocando.
 
 #### PASSO 7
-**Crea le tue Esperienze.**
-Un'Esperienza è una parola o frase usata per racchiudere un insieme specifico di abilità, tratti della personalità o attitudini che il tuo personaggio ha acquisito nel corso della sua vita. Quando il tuo PG effettua una mossa, può spendere una Speranza per aggiungere il modificatore di un'Esperienza rilevante a un tiro d'azione o di reazione.
+**Crea le tue Esperienze.**  
+Un'**Esperienza (Experience)** è una parola o una frase che riassume un insieme preciso di abilità, tratti di personalità o attitudini che il personaggio ha acquisito nella sua vita. Quando il PG fa una mossa, può spendere una Speranza per aggiungere il modificatore di un'Esperienza pertinente a un tiro azione o a un tiro reazione (reaction roll).
 
-- Il tuo PG ottiene due Esperienze alla creazione del personaggio, ciascuna con un modificatore di +2.
-
-- Non esiste un elenco fisso di Esperienze da scegliere, ma un'Esperienza non può essere troppo ampiamente applicabile e non può conferire al tuo personaggio benefici meccanici specifici, come incantesimi magici o abilità speciali. Ad esempio, "Lucky" e "Highly Skilled" sono troppo ampi, perché potrebbero essere applicati a quasi ogni tiro. Allo stesso modo, "Supersonic Flight" e "Invulnerable" implicano abilità speciali che rompono il gioco.
+- Alla creazione il PG ottiene due Esperienze, ciascuna con modificatore +2.
+- Non c'è un elenco fisso tra cui scegliere, ma un'Esperienza non può valere per troppe situazioni né dare al personaggio benefici meccanici precisi, come incantesimi o capacità speciali. Per esempio, "Fortunato" e "Molto abile" sono troppo generiche, perché varrebbero per quasi ogni tiro. Allo stesso modo, "Volo supersonico" e "Invulnerabile" sottintendono capacità speciali che romperebbero il gioco.
 
 > **ESEMPI DI ESPERIENZE**
 > **Esperienze passate:** Assassino, Fabbro, Guardia del corpo, Cacciatore di taglie, Cuoco della famiglia reale, Artista circense, Truffatore, Monarca decaduto, Medico da campo, Somma sacerdotessa, Mercante, Nobile, Pirata, Politico, Fuggitivo, Studioso, Mercenario, Soldato, Cantastorie, Ladro, Vagabondo
@@ -111,18 +95,15 @@ Un'Esperienza è una parola o frase usata per racchiudere un insieme specifico d
 > **Frasi distintive:** Prendimi se ci riesci, Fingilo finché non ce la fai, La prima è quella buona, Mantieni la posizione, Non ti deluderò, Ti prenderò, Ti copro le spalle, La conoscenza è potere, Amico della natura, Mai più, Nessuno resta indietro, Provaci con uno della tua taglia, Lo spettacolo deve continuare, Non è una trattativa, Lupo travestito da agnello
 
 #### PASSO 8
-**Scegli le Carte di Dominio**
-La tua classe ha accesso a due dei nove Domini inclusi nel set base. Scegli due carte dai Domini della tua classe, che sono elencati in alto a sinistra sulla tua scheda personaggio. Puoi prendere una carta da ogni Dominio o due da un singolo Dominio, a seconda di cosa preferisci.
+**Scegli le carte dominio.**  
+La tua classe ha accesso a due dei dieci domini. Scegli due carte di livello 1 dai domini della tua classe, indicati in alto a sinistra sulla scheda. Puoi prendere una carta per dominio o due dallo stesso dominio, come preferisci. Vedi [Domini](./3-MATERIALI%20FONDAMENTALI/0-DOMINI.md) e le [carte dominio](./6-APPENDICE/7-CARTE%20DOMINIO/7-CARTE%20DOMINIO.md).
 
 #### PASSO 9
-**Crea i tuoi Legami.**
-I Legami sono le relazioni tra i PG. Per creare i Legami, segui questi passi:
+**Crea i tuoi Legami.**  
+I **Legami (Connections)** sono le relazioni tra i PG. Per crearli:
 
-- A turno, al tavolo, ogni giocatore descrive il proprio personaggio agli altri — almeno il nome, i pronomi, la descrizione del personaggio, le Esperienze e le risposte alle domande del suo background.
+- a turno, ogni giocatore descrive agli altri il proprio personaggio: almeno nome, pronomi, descrizione, Esperienze e risposte alle domande sul background;
+- parlate dei possibili Legami tra i PG, prendendo spunto dalle domande della sezione "Legami" della guida del personaggio;
+- proponi almeno un Legame tra il tuo personaggio e il PG di ciascun altro giocatore. Accetta i Legami proposti che vuoi esplorare e rifiuta gli altri.
 
-- Discutete potenziali Legami tra i PG usando le domande incluse nella sezione "Legami" della vostra guida del personaggio come ispirazione.
-
-- Suggerite almeno un Legame tra il vostro personaggio e il PG di ogni altro giocatore. Accettate qualsiasi Legame suggerito che volete esplorare, rifiutate quelli che non volete.
-
-> Nota: Un giocatore può rifiutare un Legame suggerito per qualsiasi motivo, e va bene se non c'è un Legame prestabilito tra ogni coppia di PG — potete sempre scoprire e sviluppare quelle relazioni durante il gioco.
-
+> **Nota:** Un giocatore può rifiutare un Legame proposto per qualsiasi motivo, e va bene se non ogni coppia di PG ha un Legame già stabilito: potete sempre scoprire e sviluppare queste relazioni giocando.

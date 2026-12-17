@@ -1,85 +1,76 @@
-Non tutti gli utilizzatori di magia innata scelgono di affinare la loro arte, ma coloro che lo fanno possono diventare potenti stregoni. I doni di questi utilizzatori vengono tramandati attraverso le famiglie, anche se la famiglia non è consapevole o riluttante a praticarli. Le abilità di uno stregone possono variare dall'elementale all'illusorio e oltre, e molti praticanti si uniscono in collettivi basati sui loro talenti. L'atto di diventare un formidabile stregone non è la pratica di acquisire potere, ma imparare a coltivare e controllare il potere che si possiede già. La magia di un stregone mal guidata o indisciplinata è una forza davvero pericolosa.
+Non tutti quelli che nascono con la magia scelgono di coltivarla, ma chi lo fa può diventare uno stregone potente. Questo dono si tramanda di famiglia in famiglia, anche quando la famiglia non lo sa o non ha voglia di usarlo. Le capacità di uno stregone vanno dalla magia elementale alle illusioni e oltre, e molti di loro si riuniscono in confraternite secondo il proprio talento. Diventare uno stregone temibile non significa conquistare potere, ma imparare a coltivare e a controllare quello che si ha già. La magia di uno stregone sconsiderato o indisciplinato è una forza davvero pericolosa.
 
-**DOMINI** - Arcano & Oscurità
-**EVASIONE INIZIALE** - 10
-**PUNTI FERITA INIZIALI** - 6
-**OGGETTI DI CLASSE** - Un globo sussurrante o un cimelio di famiglia
+**DOMINI (DOMAINS)** - Arcano (Arcana) e Mezzanotte (Midnight)
+**EVASIONE INIZIALE (STARTING EVASION)** - 10
+**PUNTI FERITA INIZIALI (STARTING HIT POINTS)** - 6
+**OGGETTI DI CLASSE (CLASS ITEMS)** - Un globo sussurrante o un cimelio di famiglia
 
-##### CARATTERISTICA SPERANZA DELLO STREGONE
-**Magia Volatile: Spendi 3 Speranza** per ritirare un qualsiasi numero dei tuoi dadi danno su un attacco che infligge danni magici.
+### PRIVILEGIO DELLA SPERANZA DELLO STREGONE
+**Magia Volatile (Volatile Magic):** Spendi 3 Speranze (Hope) per ritirare quanti vuoi dei tuoi dadi di danno in un attacco che infligge danni magici.
 
-##### CARATTERISTICHE DI CLASSE
-**Sensi Arcani:** Puoi percepire la presenza di persone e oggetti magici entro il raggio Vicino.
-**Illusione Minore:** Effettua un **Tiro Incantesimo (10)**. In caso di successo, crei una piccola illusione visiva non più grande di te stesso entro il raggio Vicino. Questa illusione è convincente per chiunque si trovi in un raggio Vicino o più lontano.
-**Incanalare il Potere Puro:** Una volta per riposo lungo, puoi mettere una carta di dominio dalla tua dotazione nella tua riserva e scegliere di:
+### PRIVILEGI DI CLASSE
+**Percezione Arcana (Arcane Sense):** Percepisci la presenza di persone e oggetti magici entro distanza Ravvicinata (Close).
 
-- Ottenere Speranza pari al livello della card.
+**Illusione Minore (Minor Illusion):** Fai un Tiro Incantesimo (Spellcast Roll) (10). Se riesci, crei entro distanza Ravvicinata una piccola illusione visiva, non più grande di te. L'illusione inganna chiunque la guardi da distanza Ravvicinata o da più lontano.
 
-- Potenziare un incantesimo che infligge danni, ottenendo un bonus al tuo tiro danno pari al doppio del livello della carta.
+**Incanalare il Potere Grezzo (Channel Raw Power):** Una volta per riposo lungo, puoi spostare una Carta Dominio (domain card) dalla tua Dotazione (loadout) alla tua Riserva (vault) e scegliere un effetto:
 
-### SOTTOCLASSI DELLO STREGONE
-Scegli la sottoclasse **Elemental Origin** o la **Primal Origin**.
+- Ottieni tante Speranze quanto il livello della carta.
+- Potenzi un incantesimo che infligge danni: ottieni al tiro di danno un bonus pari al doppio del livello della carta.
 
-#### ELEMENTAL ORIGIN
-Gioca la Elemental Origin se vuoi incanalare la magia grezza per prendere la forma di un particolare elemento.
+## SOTTOCLASSI DELLO STREGONE
+Scegli la sottoclasse **Potere Elementale (Elemental Origin)** oppure **Potere Primordiale (Primal Origin)**.
 
-##### TRATTO INCANTESIMI
-Istinto
+### POTERE ELEMENTALE (ELEMENTAL ORIGIN)
+Gioca il Potere Elementale se vuoi incanalare la magia grezza nella forma di un elemento.
 
-##### CARATTERISTICA BASE
-**Elementalista:** Scegli uno dei seguenti elementi alla creazione del personaggio: aria, terra, fuoco, fulmine, acqua. Puoi modellare questo elemento in effetti innocui. Inoltre, **spendi una Speranza** e descrivi come il tuo controllo su questo elemento aiuta un tiro azione che stai per fare, quindi ottieni un bonus di +2 al tiro o un bonus di +3 al danno del tiro.
+#### TRATTO DA INCANTATORE (SPELLCAST TRAIT)
+Istinto (Instinct)
 
-##### CARATTERISTICA DI SPECIALIZZAZIONE
-**Evasione Naturale:** Puoi invocare il tuo elemento per proteggerti dal male. Quando un tiro attacco contro di te riesce, puoi **segnare uno Stress** e descrivere come usi il tuo elemento per difenderti. Quando lo fai, tira un **d6** e aggiungi il suo risultato alla tua Evasione contro l'attacco.
+#### PRIVILEGI BASE
+**Elementalista (Elementalist):** Quando crei il personaggio, scegli uno di questi elementi: aria, terra, fuoco, fulmine, acqua. Puoi plasmarlo per creare effetti innocui. Inoltre, puoi spendere una Speranza e descrivere come il controllo del tuo elemento ti aiuta nel tiro azione che stai per fare: ottieni un bonus di +2 al tiro oppure un bonus di +3 ai danni del tiro.
 
-##### CARATTERISTICA DI MAESTRIA
-**Trascendenza:** Una volta per riposo lungo, puoi trasformarti in una manifestazione fisica del tuo elemento. Quando lo fai, descrivi la tua trasformazione e scegli due dei seguenti benefici da ottenere fino al tuo prossimo riposo:
+#### SPECIALIZZAZIONE
+**Scudo della Natura (Natural Evasion):** Puoi richiamare il tuo elemento perché ti protegga. Quando un tiro attacco contro di te riesce, puoi marcare uno Stress e descrivere come il tuo elemento ti difende. Se lo fai, tira un d6 e aggiungi il risultato alla tua Evasione (Evasion) contro quell'attacco.
 
-- Bonus di +4 alla tua soglia Grave
+#### MAESTRIA
+**Trascendenza (Transcendence):** Una volta per riposo lungo, puoi trasformarti in una manifestazione fisica del tuo elemento. Descrivi la trasformazione e scegli due di questi benefici, che durano fino al tuo prossimo riposo:
 
-- Bonus di +1 ad un Tratto a tua scelta
+- bonus di +4 alla soglia Grave (Severe);
+- bonus di +1 a un tratto del personaggio a tua scelta;
+- bonus di +1 alla Competenza (Proficiency);
+- bonus di +2 all'Evasione.
 
-- Bonus di +1 alla tua Competenza
+### POTERE PRIMORDIALE (PRIMAL ORIGIN)
+Gioca il Potere Primordiale se vuoi rendere i tuoi incantesimi molto più versatili.
 
-- Bonus di +2 alla tua Evasione
+#### TRATTO DA INCANTATORE (SPELLCAST TRAIT)
+Istinto (Instinct)
 
-#### PRIMAL ORIGIN
-Gioca la Primal Origin se vuoi estendere la versatilità dei tuoi incantesimi in modi potenti.
+#### PRIVILEGI BASE
+**Manipolare la Magia (Manipulate Magic):** La tua origine primordiale ti permette di modificare l'essenza stessa della magia. Dopo aver lanciato un incantesimo o fatto un attacco con un'arma che infligge danni magici, puoi marcare uno Stress per scegliere uno di questi effetti:
 
-##### TRATTO INCANTESIMI
-Istinto
+- la portata dell'incantesimo o dell'attacco aumenta di una distanza;
+- ottieni un bonus di +2 al risultato del tiro azione;
+- raddoppi un dado di danno a tua scelta;
+- colpisci un altro bersaglio a portata.
 
-##### CARATTERISTICA BASE
-**Manipolare la Magia:** La tua Primal Origin ti permette di modificare l'essenza stessa della magia. Dopo aver lanciato un incantesimo o effettuato un attacco usando un'arma che infligge danni magici, puoi **segnare uno Stress** per fare una delle seguenti cose:
+#### SPECIALIZZAZIONE
+**Aiuto Incantato (Enchanted Aid):** Puoi potenziare la magia degli altri con la tua essenza. Quando Aiuti un Alleato (Help an Ally) in un Tiro Incantesimo, puoi tirare un d8 come dado vantaggio. Una volta per riposo lungo, dopo che un alleato ha fatto un Tiro Incantesimo con il tuo aiuto, puoi scambiare tra loro i risultati dei suoi Dadi Dualità (Duality Dice).
 
-- Estendere la portata dell'incantesimo o dell'attacco di un raggio.
+#### MAESTRIA
+**Infusione Arcana (Arcane Charge):** Puoi accumulare energia magica per potenziare le tue capacità. Quando subisci danni magici diventi Infuso (Charged); in alternativa, puoi spendere 2 Speranze per diventarlo. Quando, mentre sei Infuso, un tuo attacco che infligge danni magici riesce, puoi consumare l'Infusione per scegliere: un bonus di +10 al tiro di danno, oppure un bonus di +3 alla Difficoltà del tiro reazione che l'incantesimo impone al bersaglio. Smetti di essere Infuso al tuo prossimo riposo lungo.
 
-- Ottenere un bonus di +2 al risultato del tiro azione.
-
-- Raddoppiare un dado danno a tua scelta.
-
-- Colpire un bersaglio aggiuntivo entro il raggio.
-
-##### CARATTERISTICA DI SPECIALIZZAZIONE
-**Aiuto Incantato:** Puoi potenziare la magia degli altri con la tua essenza. Quando aiuti un Alleato con un Tiro Incantesimi, puoi tirare un **d8** come tuo dado vantaggio. Una volta per riposo lungo, dopo che un alleato ha effettuato un Tiro Incantesimi con il tuo aiuto, puoi scambiare i risultati dei loro Dadi della Dualità.
-
-##### CARATTERISTICA DI MAESTRIA
-**Carica Arcana:** Puoi accumulare energia magica per migliorare le tue capacità. Quando subisci danni magici, diventi Carico. In alternativa, puoi spendere 2 Speranza per diventare Carico. Quando effettui con successo un attacco che infligge danni magici mentre sei Carico, puoi annullare la tua Carica per ottenere un bonus di +10 al tiro danno o un bonus di +3 alla Difficoltà di un tiro reazione che l'incantesimo causa al bersaglio. Smetti di essere Carico al tuo prossimo riposo lungo.
-
-> **DOMANDE DI BACKGROUND**
-> Rispondi a una qualsiasi delle seguenti domande di background. Puoi anche creare le tue domande.
-> 
-> - Cosa hai fatto che ha reso le persone nella tua Comunità diffidenti nei tuoi confronti?
-> 
-> - Quale mentore ti ha insegnato a controllare la tua magia indomita, e perché non è più in grado di guidarti?
-> 
-> - Hai una paura profonda che nascondi a tutti. Cos'è e perché ti spaventa?
-> 
-> **LEGAMI**
-> Chiedi ai tuoi compagni di gioco una delle seguenti domande a cui il loro personaggio dovrà rispondere, oppure crea le tue domande.
-> 
-> - Perché ti fidi così profondamente?
-> 
-> - Cosa ho fatto che ti rende cauto nei miei confronti?
-> 
-> - Perché teniamo segreto il nostro passato condiviso?
+> **DOMANDE SUL BACKGROUND (BACKGROUND QUESTIONS)**
+> Rispondi a una o più di queste domande, oppure inventane di tue.
+>
+> - Che cosa hai fatto per rendere diffidenti le persone della tua comunità?
+> - Quale mentore ti ha insegnato a controllare la tua magia selvaggia, e perché non può più guidarti?
+> - Hai una paura profonda che nascondi a tutti. Qual è, e perché ti spaventa?
+>
+> **LEGAMI (CONNECTIONS)**
+> Fai una di queste domande agli altri giocatori, perché il loro personaggio risponda, oppure inventane di tue.
+>
+> - Perché ti fidi così tanto di me?
+> - Che cosa ho fatto per renderti cauto in mia presenza?
+> - Perché teniamo segreto il passato che abbiamo in comune?

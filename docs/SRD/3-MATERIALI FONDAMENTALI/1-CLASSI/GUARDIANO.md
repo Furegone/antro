@@ -1,71 +1,69 @@
-Il titolo di Guardiano rappresenta un ventaglio di professioni marziali, definito più dalla forza morale e da una tempra incrollabile che non dai mezzi con cui combatte. Sebbene molti Guardiani si uniscano a gruppi armati al servizio di una nazione o di una causa, è più probabile che seguano coloro a cui tengono davvero, anche a costo di andare contro la maggioranza. I Guardiani sono noti per combattere con una ferocia straordinaria anche contro forze soverchianti, mettendo la protezione dei propri compagni al di sopra di ogni altra cosa. Guai a chi ferisce un alleato di un Guardiano: la risposta sarà implacabile e proporzionata all’offesa.
+Il titolo di guardiano abbraccia molti mestieri marziali: dice più della bussola morale e della tempra incrollabile di chi lo porta che del modo in cui combatte. Molti guardiani si uniscono a gruppi armati al servizio di un paese o di una causa, ma più spesso seguono le poche persone a cui tengono davvero, anche contro il parere di tutti. I guardiani sono famosi per combattere con una ferocia straordinaria anche quando tutto sembra perduto, difendendo i compagni prima di ogni altra cosa. Guai a chi ferisce un alleato di un guardiano: il torto verrà ripagato con la stessa moneta.
 
-**DOMINI** - Valore and Lama
-**EVASIONE INIZIALE** - 9
-**PUNTI FERITA INIZIALI** - 7
-**OGGETTI DI CLASSE** - Un totem del tuo mentore o una chiave segreta
+**DOMINI (DOMAINS)** - Valore (Valor) e Lame (Blade)
+**EVASIONE INIZIALE (STARTING EVASION)** - 9
+**PUNTI FERITA INIZIALI (STARTING HIT POINTS)** - 7
+**OGGETTI DI CLASSE (CLASS ITEMS)** - Un dono del tuo mentore o una chiave misteriosa
 
-##### CARATTERISTICA SPERANZA DEL GUARDIAN
-**Tank  in Prima Linea: Spendi 3 Speranza** per riparare 2 Slot Armatura.
+### PRIVILEGIO DELLA SPERANZA DEL GUARDIANO
+**Baluardo in Prima Linea (Frontline Tank):** Spendi 3 Speranze (Hope) per liberare 2 Caselle Armatura (Armor Slots).
 
-##### CARATTERISTICA DI CLASSE
-**Inarrestabile:** Una volta per riposo lungo, puoi diventare Inarrestabile. Ottieni un Dado Inarrestabile. Al livello 1, il tuo Dado Inarrestabile è un **d4**. Posizionalo sulla tua scheda del personaggio nello spazio fornito, iniziando con il valore 1 rivolto verso l'alto. Dopo aver effettuato un tiro danno che infligge 1 o più Punti Ferita a un bersaglio, aumenta il valore del Dado Inarrestabile di uno. Quando il valore del dado supera il suo valore massimo o quando la scena termina, rimuovi il dado e esci da Inarrestabile. Al livello 5, il tuo Dado Inarrestabile aumenta a un **d6**.
+### PRIVILEGI DI CLASSE
+**Inarrestabile (Unstoppable):** Una volta per riposo lungo, puoi diventare Inarrestabile. Ottieni un Dado Inarrestabile (Unstoppable Die), che al livello 1 è un **d4**. Mettilo sulla scheda del personaggio, nello spazio apposito, con la faccia 1 rivolta verso l'alto. Dopo ogni tiro di danno con cui fai perdere almeno 1 Punto Ferita a un bersaglio, aumenta di uno il valore del Dado Inarrestabile. Quando il valore dovrebbe superare il massimo del dado, oppure quando la scena finisce, togli il dado: non sei più Inarrestabile. Al livello 5 il Dado Inarrestabile diventa un **d6**.
 
-Mentre Inarrestabile, ottieni i seguenti benefici:
+Finché sei Inarrestabile:
 
-- Riduci la gravità del danno fisico di una soglia (Grave a Maggiore, Maggiore a Minore, Minore a Nessuno).
+- Riduci di una soglia la gravità dei danni fisici che subisci (da Grave a Maggiore, da Maggiore a Minore, da Minore a nessun danno).
+- Aggiungi al tuo tiro di danno il valore attuale del Dado Inarrestabile.
+- Non puoi essere Trattenuto (Restrained) né Vulnerabile (Vulnerable).
 
-- Aggiungi il valore attuale del Dado Inarrestabile al tuo tiro danno.
+> **Suggerimento:** se il tuo Dado Inarrestabile è un d4 e mostra il 4, lo togli la prossima volta che dovresti aumentarlo. Se invece è già diventato un d6 e mostra il 4, la volta successiva lo giri sul 5: in quel caso lo togli solo quando dovresti portarlo oltre il 6.
 
-- Non puoi essere Imprigionato o Vulnerabile.
+## SOTTOCLASSI DEL GUARDIANO
+Scegli la sottoclasse **Valoroso (Stalwart)** oppure **Vendicatore (Vengeance)**.
 
-> **Suggerimento:** Se il tuo Dado Inarrestabile è un d4 e il 4 è attualmente rivolto verso l'alto, rimuovi il dado la prossima volta che dovresti aumentarlo. Tuttavia, se il tuo Dado Inarrestabile è aumentato a un d6 e il 4 è attualmente rivolto verso l'alto, lo girerai a 5 la prossima volta che dovresti aumentarlo. In questo caso, rimuoverai il dado dopo che dovrai aumentarlo a più di 6.
+### VALOROSO (STALWART)
+Gioca il Valoroso se vuoi incassare colpi durissimi e continuare a combattere.
 
-### SOTTOCLASSI DEL GUARDIANO
-Scegli tra la sottoclasse **Stalwart** o **Vengeance**.
+#### PRIVILEGI BASE
+**Saldo (Unwavering):** Ottieni un bonus permanente di +1 alle soglie di danno (damage thresholds).
 
-#### STALWART
-Gioca lo Stalwart se vuoi subire colpi pesanti e continuare a combattere.
+**Volontà di Ferro (Iron Will):** Quando subisci danni fisici, puoi marcare una Casella Armatura in più per ridurne la gravità.
 
-##### CARATTERISTICHE BASE
-**Inamovibile:** Ottieni un bonus permanente di +1 alle tue soglie di danno.
-**Volontà di Ferro:** Quando subisci danni fisici, puoi marcare uno Slot Armatura aggiuntivo per ridurne la gravità.
+#### SPECIALIZZAZIONE
+**Implacabile (Unrelenting):** Ottieni un bonus permanente di +2 alle soglie di danno.
 
-##### CARATTERISTICHE DI SPECIALIZZAZIONE
-**Inarrestabile:** Ottieni un bonus permanente di +2 alle tue soglie di danno.
-**Compagni d'Arme:** Quando un alleato a distanza Molto Vicina subisce danni, puoi marcare uno Slot Armatura per ridurne la gravità di una soglia.
+**Compagni d'Arme (Partners-in-Arms):** Quando un alleato entro distanza Prossima (Very Close) subisce danni, puoi marcare una Casella Armatura per ridurne la gravità di una soglia.
 
-##### CARATTERISTICHE DI MAESTRIA
-**Impavido:** Ottieni un bonus permanente di +3 alle tue soglie di danno.
-**Protettore Leale:** Quando un alleato a distanza Vicina ha 2 o meno Punti Ferita e subirebbe danni, puoi **segnare uno Stress** per scattare al suo fianco e subire i danni al suo posto.
+#### MAESTRIA
+**Imperturbabile (Undaunted):** Ottieni un bonus permanente di +3 alle soglie di danno.
 
-#### VENGEANCE
-Gioca il Vengeance se vuoi abbattere i nemici che feriscono te o i tuoi alleati.
+**Protettore Fedele (Loyal Protector):** Quando un alleato entro distanza Ravvicinata (Close) ha 2 Punti Ferita o meno e sta per subire danni, puoi marcare uno Stress per scattare al suo fianco e subire tu quei danni al suo posto.
 
-##### CARATTERISTICHE BASE
-**A Proprio Agio:** Ottieni uno slot Stress aggiuntivo.
-**Vendetta:** Quando un avversario a distanza Vicina riesce in un attacco contro di te, puoi **segnare 2 Stress** per costringere l'attaccante a perdere un Punto Ferita.
+### VENDICATORE (VENGEANCE)
+Gioca il Vendicatore se vuoi abbattere i nemici che fanno del male a te o ai tuoi alleati.
 
-##### CARATTERISTICA DI SPECIALIZZAZIONE
-**Atto di Rappresaglia:** Quando un avversario danneggia un alleato a distanza Vicina, ottieni un bonus di +1 alla tua Competenza per il prossimo attacco riuscito che effettui contro quell'avversario.
+#### PRIVILEGI BASE
+**A Suo Agio (At Ease):** Ottieni una casella Stress in più.
 
-##### CARATTERISTICA DI MAESTRIA
-**Nemesi: Spendi 2 Speranza** per Prioritizzare un avversario fino al tuo prossimo riposo. Quando effettui un attacco contro il tuo avversario Prioritizzato, puoi scambiare i risultati dei tuoi Dadi Speranza e Paura. Puoi Prioritizzare un solo avversario alla volta.
+**Vendetta (Revenge):** Quando un avversario entro distanza di Mischia (Melee) ti colpisce con un attacco, puoi marcare 2 Stress per costringerlo a marcare un Punto Ferita.
 
-> **DOMANDE DI BACKGROUND**
-> Rispondi a una qualsiasi delle seguenti domande di background. Puoi anche creare le tue domande.
-> 
-> - Chi della tua comunita non sei riuscito a proteggere, e perché ci pensi ancora?
-> 
-> - Ti è stato affidato il compito di proteggere qualcosa di importante e di consegnarlo in un luogo pericoloso. Cos'è, e dove deve andare?
-> 
-> - Consideri un aspetto di te stesso una debolezza. Cos'è, e come ti ha influenzato?
-> 
-> **LEGAMI**
-> Chiedi ai tuoi compagni di gioco una delle seguenti domande a cui il loro personaggio può rispondere, oppure crea le tue domande.
-> 
+#### SPECIALIZZAZIONE
+**Rappresaglia (Act of Reprisal):** Quando un avversario infligge danni a un alleato entro distanza di Mischia, ottieni un bonus di +1 alla Competenza (Proficiency) per il tuo prossimo attacco riuscito contro quell'avversario.
+
+#### MAESTRIA
+**Nemesi (Nemesis):** Spendi 2 Speranze per Dare Priorità (Prioritize) a un avversario fino al tuo prossimo riposo. Quando attacchi l'avversario a cui hai Dato Priorità, puoi scambiare tra loro i risultati del Dado Speranza e del Dado Paura. Puoi Dare Priorità a un solo avversario alla volta.
+
+> **DOMANDE SUL BACKGROUND (BACKGROUND QUESTIONS)**
+> Rispondi a una o più di queste domande, oppure inventane di tue.
+>
+> - Chi, nella tua comunità, non sei riuscito a proteggere? Perché ci pensi ancora?
+> - Ti hanno affidato qualcosa di importante da proteggere e da portare in un luogo pericoloso. Che cos'è, e dove deve arrivare?
+> - C'è un lato di te che consideri una debolezza. Qual è, e che effetto ha avuto su di te?
+>
+> **LEGAMI (CONNECTIONS)**
+> Fai una di queste domande agli altri giocatori, perché il loro personaggio risponda, oppure inventane di tue.
+>
 > - Come ti ho salvato la vita la prima volta che ci siamo incontrati?
-> 
-> - Quale piccolo regalo mi hai fatto che noto porti sempre con te?
-> 
-> - Quale bugia mi hai raccontato su te stesso che io credo ciecamente?
+> - Quale piccolo regalo mi hai fatto, che noti che porto sempre con me?
+> - Quale bugia su di te mi hai raccontato, a cui credo ciecamente?

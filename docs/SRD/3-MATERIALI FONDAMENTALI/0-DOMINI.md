@@ -1,94 +1,93 @@
-Il set base di Daggerheart include 9 Mazzi Dominio , ognuno composto da una collezione di carte che concedono caratteristica o abilità speciali che esprimono un tema particolare. I 9 Domini sono:
+I **domini (domains)** sono dieci. Ognuno è un mazzo di carte che danno privilegi o capacità speciali legati a un tema preciso. Nota che il set base di Daggerheart comprende solo nove di questi domini: Arcano, Lame, Ossa, Codice, Grazia, Mezzanotte, Saggezza, Splendore e Valore.
 
 #### ARCANO
-![arcano](./immagini/arcana.png)
-Arcano è il dominio della magia innata e istintiva. Coloro che scelgono questo percorso attingono alle forze grezze ed enigmatiche dei regni per manipolare sia la propria energia che gli elementi. Arcano offre ai suoi possessori un potere volatile, ma incredibilmente potente se incanalato correttamente. Il dominio Arcano può essere utilizzato dalle classi Druido e Stregone.
+![arcano](./IMMAGINI/arcana.png)
+**Arcano (Arcana)** è il dominio della magia innata e istintiva. Chi sceglie questa strada attinge alle forze grezze e misteriose dei reami per manipolare la propria energia e gli elementi. L'Arcano dà a chi lo pratica un potere instabile, ma straordinario se incanalato nel modo giusto. Il dominio Arcano è accessibile alle classi Druido e Stregone. [Carte del dominio Arcano](../6-APPENDICE/7-CARTE%20DOMINIO/ARCANO.md)
 
-#### LAMA
-![blade](./immagini/blade.png)
-Lama è il dominio della maestria delle armi. Che sia con l'acciaio, l'arco, o forse un'arma più specializzata, coloro che seguono questo percorso hanno l'abilità di accorciare la vita degli altri. I possessori di Lama si dedicano a raggiungere un potere inesorabile sulla morte. Il dominio Lama può essere utilizzato dalle classi Guardiano e Guerriero.
+#### LAME
+![lame](./IMMAGINI/blade.png)
+**Lame (Blade)** è il dominio della maestria nelle armi. Con l'acciaio, con l'arco o con un'arma più particolare, chi segue questa strada sa come troncare la vita altrui. Chi pratica le Lame si dedica a ottenere un potere inesorabile sulla morte. Il dominio Lame è accessibile alle classi Assassin, Guardiano e Guerriero. [Carte del dominio Lame](../6-APPENDICE/7-CARTE%20DOMINIO/LAME.md)
 
 #### OSSA
-![bone](./immagini/bone.png)
-Ossa è il dominio delle tattiche e del corpo. I praticanti di questo dominio hanno un controllo straordinario sulle proprie capacità fisiche e un occhio per prevedere i comportamenti degli altri in combattimento. Gli aderenti a Ossa ottengono una comprensione impareggiabile dei corpi e dei loro movimenti. Il dominio Ossa può essere utilizzato dalle classi Ranger e Guerriero.
+![ossa](./IMMAGINI/bone.png)
+**Ossa (Bone)** è il dominio della tattica e del corpo. Chi lo pratica ha un controllo eccezionale delle proprie capacità fisiche e un occhio speciale per prevedere le mosse degli altri in combattimento. Chi segue le Ossa arriva a capire come nessun altro i corpi e il loro movimento. Il dominio Ossa è accessibile alle classi Brawler, Ranger e Guerriero. [Carte del dominio Ossa](../6-APPENDICE/7-CARTE%20DOMINIO/OSSA.md)
 
 #### CODICE
-![codex](./immagini/codex.png)
-Codice è il dominio dello studio magico intensivo. Coloro che cercano la conoscenza magica si rivolgono alle equazioni del potere registrate nei libri, scritte su pergamene, incise sui muri o tatuate sui corpi. Codice offre una comprensione dominante e versatile della magia ai devoti che perseguono la conoscenza oltre i confini della saggezza comune. Il dominio Codice può essere utilizzato dalle classi Bardo e Mago.
+![codice](./IMMAGINI/codex.png)
+**Codice (Codex)** è il dominio dello studio approfondito della magia. Chi cerca il sapere magico si rivolge alle formule del potere raccolte nei libri, scritte sulle pergamene, incise sui muri o tatuate sui corpi. Il Codice dà ai suoi devoti, che inseguono il sapere oltre i confini della conoscenza comune, una comprensione della magia ampia e autorevole. Il dominio Codice è accessibile alle classi Bardo e Mago. [Carte del dominio Codice](../6-APPENDICE/7-CARTE%20DOMINIO/CODICE.md)
+
+#### DREAD
+**Dread** è il dominio degli incubi e della paura. Chi sceglie questa strada può evocare mostruosità, indebolire i nemici e incanalare una magia terrificante per distruggerli. Il Dread dà a chi lo segue il potere su forze che quasi tutti hanno troppa paura di usare. Il dominio Dread è accessibile alle classi Warlock e Witch. [Carte del dominio Dread](../6-APPENDICE/7-CARTE%20DOMINIO/DREAD.md)
 
 #### GRAZIA
-![grace](./immagini/grace.png)
-Grazia è il dominio del carisma. Attraverso una narrazione estasiante, incantesimi affascinanti o un velo di menzogne, coloro che incanalano questo potere definiscono le realtà dei loro avversari, piegando la percezione alla loro volontà. Grazia offre ai suoi possessori un magnetismo grezzo e la padronanza del linguaggio. Il dominio Grazia può essere utilizzato dalle classi Bardo e Ladro.
-#### OSCURITA'
-![midnight](./immagini/midnight.png)
-Oscurità è il dominio delle ombre e del segreto. Che sia tramite astuti trucchi, abile magia o il manto della notte, coloro che incanalano queste forze praticano l'arte dell'oscurità e possono scoprire tesori nascosti. Oscurità offre ai praticanti il potere di controllare e creare enigmi. Il dominio Oscurità può essere utilizzato dalle classi Ladro e Stregone.
-#### SAGGIO
-![sage](./immagini/sage.png)
-Saggio è il dominio del mondo naturale. Coloro che percorrono questo sentiero attingono al potere sfrenato della terra e delle sue creature per scatenare magia pura. Saggio concede ai suoi adepti la vitalità di un fiore in bocciolo e la ferocia di un predatore famelico. Il dominio Saggio può essere utilizzato dalle classi Druido e Ranger.
+![grazia](./IMMAGINI/grace.png)
+**Grazia (Grace)** è il dominio del carisma. Con racconti che incantano, incantesimi seducenti o un velo di menzogne, chi incanala questo potere decide la realtà dei propri avversari e piega la loro percezione alla propria volontà. La Grazia dà un magnetismo naturale e la padronanza della parola. Il dominio Grazia è accessibile alle classi Bardo, Fuorilegge e Warlock. [Carte del dominio Grazia](../6-APPENDICE/7-CARTE%20DOMINIO/GRAZIA.md)
+
+#### MEZZANOTTE
+![mezzanotte](./IMMAGINI/midnight.png)
+**Mezzanotte (Midnight)** è il dominio delle ombre e della segretezza. Con trucchi astuti, magia abile o il manto della notte, chi incanala queste forze pratica l'arte di nascondere e sa scovare i tesori nascosti. La Mezzanotte dà il potere di controllare e creare enigmi. Il dominio Mezzanotte è accessibile alle classi Assassin, Fuorilegge e Stregone. [Carte del dominio Mezzanotte](../6-APPENDICE/7-CARTE%20DOMINIO/MEZZANOTTE.md)
+
+#### SAGGEZZA
+![saggezza](./IMMAGINI/sage.png)
+**Saggezza (Sage)** è il dominio del mondo naturale. Chi percorre questa strada attinge al potere sfrenato della terra e delle sue creature per liberare la magia pura. La Saggezza dà a chi la segue la vitalità di un fiore che sboccia e la ferocia di un predatore affamato. Il dominio Saggezza è accessibile alle classi Druido, Ranger e Witch. [Carte del dominio Saggezza](../6-APPENDICE/7-CARTE%20DOMINIO/SAGGEZZA.md)
+
 #### SPLENDORE
-![splendor](./immagini/splendor.png)
-Splendore è il dominio della vita. Attraverso questa magia, i seguaci ottengono la capacità di guarire e, in una certa misura, di controllare la morte. Splendore offre ai suoi discepoli la magnifica capacità di dare e di porre fine alla vita. Il dominio Splendore può essere utilizzato dalle classi Serafino e Mago.
+![splendore](./IMMAGINI/splendor.png)
+**Splendore (Splendor)** è il dominio della vita. Con questa magia i suoi seguaci imparano a guarire e, fino a un certo punto, a controllare la morte. Lo Splendore dà ai suoi discepoli la straordinaria capacità di dare la vita e di toglierla. Il dominio Splendore è accessibile alle classi Consacrato e Mago. [Carte del dominio Splendore](../6-APPENDICE/7-CARTE%20DOMINIO/SPLENDORE.md)
+
 #### VALORE
-![valor](./immagini/valor.png)
-Valore è il dominio della protezione. Che sia attraverso l'attacco o la difesa, coloro che scelgono questa disciplina incanalano una forza formidabile per proteggere i loro alleati in battaglia. Valore offre grande potere a coloro che alzano i loro scudi in difesa degli altri. Il dominio Valore può essere utilizzato dalle classi Guardiano e Serafino.
+![valore](./IMMAGINI/valor.png)
+**Valore (Valor)** è il dominio della protezione. In attacco o in difesa, chi sceglie questa disciplina incanala una forza formidabile per proteggere gli alleati in battaglia. Il Valore dà grande potere a chi alza lo scudo in difesa degli altri. Il dominio Valore è accessibile alle classi Brawler, Guardiano e Consacrato. [Carte del dominio Valore](../6-APPENDICE/7-CARTE%20DOMINIO/VALORE.md)
 
-### Domini delle Classi
-Ogni classe garantisce l'accesso a due domini:
+### DOMINI DELLE CLASSI
+Ogni classe dà accesso a due domini:
 
-- **Bardo**: Codice & Grazia
+- **Assassin:** Lame e Mezzanotte
+- **Bardo:** Codice e Grazia
+- **Consacrato:** Splendore e Valore
+- **Druido:** Arcano e Saggezza
+- **Fuorilegge:** Grazia e Mezzanotte
+- **Guardiano:** Lame e Valore
+- **Guerriero:** Lame e Ossa
+- **Brawler:** Valore e Ossa
+- **Mago:** Codice e Splendore
+- **Ranger:** Ossa e Saggezza
+- **Witch:** Dread e Saggezza
+- **Stregone:** Arcano e Mezzanotte
+- **Warlock:** Dread e Grazia
 
-- **Druido**: Arcano & Saggio
+Quando crei il personaggio ottieni due carte dominio di livello 1; ogni volta che sali di livello ottieni un'altra carta dominio di livello pari o inferiore al tuo.
 
-- **Guardiano**: Lama & Valore
+### CARTE DOMINIO
+Ogni **carta dominio (domain card)** dà uno o più privilegi che il tuo PG può usare durante le sue avventure. Alcune carte ti danno mosse da fare, come un attacco speciale o un incantesimo. Altre danno effetti passivi, nuove capacità per l'interludio (downtime) o per gli incontri sociali, oppure benefici da usare una volta sola.
 
-- **Ranger**: Ossa & Saggio
+#### ANATOMIA DI UNA CARTA DOMINIO
+Ogni carta dominio ha sei elementi.
 
-- **Ladro**: Grazia & Oscurità
+**Livello (Level):** Il numero in alto a sinistra indica il livello della carta. Non puoi prendere una carta dominio di livello superiore a quello del tuo PG.
 
-- **Serafino**: Splendore & Valore
+**Dominio (Domain):** Sotto il livello c'è un simbolo che indica il dominio della carta. Puoi scegliere solo carte dei due domini della tua classe.
 
-- **Stregone**: Arcano & Oscurità
+**Costo di Richiamo (Recall Cost):** Il numero con il fulmine in alto a destra è il Costo di Richiamo della carta: quanti Stress devi segnare per scambiare questa carta della tua riserva con una carta della tua dotazione.
 
-- **Guerriero**: Lama & Ossa
+> **Nota:** Durante l'interludio puoi scambiare le carte dominio senza pagare il Costo di Richiamo.
 
-- **Mago:** Codice & Splendore
+**Titolo (Title):** Il nome della carta.
 
-I PG acquisiscono due carte di dominio di 1° livello alla creazione del personaggio e una carta di dominio aggiuntiva di livello pari o inferiore al loro ogni volta che salgono di livello.
+**Tipo (Type):** Il tipo è indicato al centro, sopra il titolo. Le carte dominio sono di tre tipi: abilità (abilities), incantesimi (spells) e grimori (grimoires). Le abilità di solito non sono magiche, gli incantesimi sì. I grimori esistono solo nel dominio Codice e danno accesso a una raccolta di incantesimi meno potenti. Alcune regole valgono solo per certi tipi di carte.
 
-### CARTE DI DOMINIO
-Ogni carta di domino fornisce una o più caratteristiche che il tuo PG può utilizzare durante le sue avventure. Alcune carte di dominio forniscono mosse che puoi effettuare, come un attacco unico o un incantesimo. Altre offrono effetti passivi, nuove abilità di riposo o di incontro sociale, o benefici una tantum.
+**Privilegio (Feature):** Il testo nella metà inferiore della carta ne descrive i privilegi, con le eventuali regole speciali da seguire quando la usi.
 
-##### ANATOMIA DELLA CARTA DOMINIO
-Ogni carta dominio include sei elementi:
+#### DOTAZIONE E RISERVA
+La tua **dotazione (loadout)** è l'insieme delle carte che hai ottenuto e i cui effetti il tuo PG può usare durante il gioco. Puoi avere al massimo cinque carte dominio nella dotazione. Quando hai sei o più carte dominio, devi sceglierne cinque da tenere nella dotazione; le altre sono nella tua **riserva (vault)**. Le carte nella riserva sono inattive e non hanno effetto sul gioco.
 
-**Livello**
-Il numero in alto a sinistra della carta indica il livello della carta. Non puoi acquisire una carta di dominio con un livello superiore a quello del tuo PG.
+> **Nota:** Le carte sottoclasse, origine e comunità non contano per il limite della dotazione e sono sempre attive e disponibili.
 
-**Dominio**
-Sotto il livello della carta c'è un simbolo che indica il suo Dominio. Puoi scegliere solo carte dai due Domini della tua classe.
+All'inizio di un riposo, prima di usare le mosse di interludio, puoi spostare liberamente le carte tra la dotazione e la riserva, purché la dotazione non superi le cinque carte. Per spostare una carta dalla riserva alla dotazione in qualsiasi altro momento devi segnare tanti Stress quanto il Costo di Richiamo della carta (in alto a destra, accanto al fulmine). Se la dotazione è già piena, devi anche spostare una carta dalla dotazione alla riserva per fare spazio, ma questo non costa nulla.
 
-**Costo di Richiamo**
-Il numero e il fulmine in alto a destra della carta mostrano il suo Costo di Richiamo. Questo è l'ammontare di Stress che un giocatore deve segnare per scambiare questa carta dalla sua riserva con una carta dalla sua dotazione.
-> Nota: Un giocatore può scambiare carte di dominio durante il riposo senza pagare il Costo di Richiamo della carta di dominio.
+Quando ottieni una nuova carta dominio salendo di livello, puoi metterla subito nella dotazione gratis. Se la dotazione è già piena, devi anche spostare una carta dalla dotazione alla riserva per fare spazio.
 
-**Titolo**
-Il nome della carta.
+#### LIMITI D'USO
+Se una carta dominio limita quante volte puoi usarla, puoi tenere il conto come preferisci: girandola di lato, a faccia in giù o usando dei gettoni.
 
-**Tipo**
-Il tipo di carta è elencato al centro sopra il titolo. Ci sono tre tipi di carte di dominio: abilità, incantesimi e grimorii. Le abilità sono tipicamente di natura non magica, mentre gli incantesimi sono magici. I grimorii sono unici del dominio Codice e garantiscono l'accesso a una collezione di incantesimi meno potenti. Alcune meccaniche di gioco si applicano solo a determinati tipi di carte.
-
-**Caratteristica**
-Il testo nella metà inferiore della carta descrive le sue caratteristica, incluse eventuali regole speciali che devi seguire quando usi quella carta.
-
-##### DOTAZIONE & RISERVA
-La tua **dotazione** è l'insieme di carte di dominio acquisite i cui effetti il tuo PG può usare durante il gioco. Puoi avere fino a 5 carte di dominio nella tua dotazione alla volta. Una volta che hai acquisito sei o più carte di dominio, devi sceglierne cinque da tenere nella tua dotazione; le altre sono considerate nella tua **riserva**. Le carte nella riserva sono inattive e non influenzano il gioco.
-
-> **Nota:** Le tue carte sottoclasse, Ascendenze e Comunità non contano per la tua dotazione o riserva e sono sempre attive e disponibili.
-
-All'inizio di un riposo, prima di usare le mosse di riposo, puoi liberamente spostare le carte tra la tua dotazione e la tua riserva, purché la tua dotazione non superi il massimo di cinque carte. Per spostare una carta dalla tua riserva alla tua dotazione in qualsiasi altro momento, devi segnare un numero di Stress pari al Costo di Richiamo della carta in riserva (situato in alto a destra della carta, accanto al simbolo del fulmine). Se la tua dotazione è già piena, devi anche spostare una carta dalla tua dotazione alla tua riserva per fare spazio, anche se puoi farlo senza costi.
-Quando ottieni una nuova carta di dominio salendo di livello, puoi spostarla immediatamente nella tua dotazione gratuitamente. Se la tua dotazione è già piena, devi anche spostare una carta dalla tua dotazione alla tua riserva per fare spazio.
-
-##### LIMITI D'USO
-Se una carta Dominio limita la frequenza con cui può essere usata, puoi tenere traccia di tali limiti con il metodo che preferisci, come girare la carta di lato, capovolgerla a faccia in giù o usare dei segnalini.
-
-> Nota: se un effetto o un'abilità ti concede un numero di usi pari a un tratto con un modificatore di +0 o meno, ti concede 0 usi.
+> **Nota:** Se un effetto o una capacità ti dà tanti usi quanto un tratto, e quel tratto ha un modificatore di +0 o meno, non ti dà nessun uso.

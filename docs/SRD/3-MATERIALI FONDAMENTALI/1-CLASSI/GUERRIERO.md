@@ -1,66 +1,61 @@
-Diventare un guerriero richiede anni, spesso una vita intera, di addestramento e dedizione alla maestria delle armi e della violenza. Mentre molti che cercano di combattere affinano solo la loro forza, i guerrieri comprendono l'importanza di un corpo e di una mente agili, rendendoli alcuni dei combattenti più ricercati in tutti i regni. Spesso, i guerrieri trovano impiego in un esercito, una banda di mercenari o persino una guardia reale, ma il loro potenziale è sprecato in qualsiasi posizione in cui non possono continuare a migliorare ed espandere le loro abilità. I guerrieri sono noti per avere un'arma preferita; mettersi tra loro e la loro lama sarebbe un errore gravissimo.
+Diventare guerriero richiede anni, spesso una vita intera, di addestramento e di dedizione alla padronanza delle armi e della violenza. Molti di quelli che vogliono combattere allenano solo la forza; i guerrieri invece sanno quanto contino un corpo e una mente agili, ed è per questo che sono tra i combattenti più ricercati di tutti i reami. Spesso trovano impiego in un esercito, in una compagnia di mercenari o persino in una guardia reale, ma il loro talento va sprecato in qualunque ruolo che non permetta loro di continuare a migliorare e ad ampliare le proprie abilità. I guerrieri hanno di solito un'arma prediletta: mettersi tra loro e la loro lama sarebbe un errore gravissimo.
 
-**DOMINI** - Lama & Ossa
-**EVASIONE INIZIALE** - 11
-**PUNTI FERITA INIZIALI** - 6
-**OGGETTI DI CLASSE** - Il ritratto di un amante o una cote
+**DOMINI (DOMAINS)** - Lame (Blade) e Ossa (Bone)
+**EVASIONE INIZIALE (STARTING EVASION)** - 11
+**PUNTI FERITA INIZIALI (STARTING HIT POINTS)** - 6
+**OGGETTI DI CLASSE (CLASS ITEMS)** - Il disegno di un amante o una pietra per affilare
 
-##### CARATTERISTICA SPERANZA DEL GUERRIERO
-**Nessuna Pietà:** **Spendi 3 Speranza** per ottenere un bonus di +1 ai tuoi tiri attacco fino al tuo prossimo riposo.
+### PRIVILEGIO DELLA SPERANZA DEL GUERRIERO
+**Nessuna Tregua (No Mercy):** Spendi 3 Speranze (Hope) per ottenere un bonus di +1 ai tiri attacco fino al tuo prossimo riposo.
 
-##### CARATTERISTICHE DI CLASSE
-**Attacco di Opportunità:** Se un avversario entro il raggio di Mischia tenta di lasciare quel raggio, effettua un tiro reazione usando un tratto a tua scelta contro la loro Difficoltà. Scegli un effetto in caso di successo, o due se hai un successo critico:
+### PRIVILEGI DI CLASSE
+**Attacco di Opportunità (Attack of Opportunity):** Se un avversario entro distanza di Mischia (Melee) prova ad allontanarsi, fai un tiro reazione con un tratto a tua scelta contro la sua Difficoltà. Se riesci, scegli un effetto; con un successo critico, scegline due:
 
-- Non possono muoversi da dove si trovano.
+- Non può spostarsi da dove si trova.
+- Gli infliggi danni pari a quelli della tua arma primaria.
+- Ti sposti insieme a lui.
 
-- Infliggi loro danni pari al danno della tua arma primaria.
+**Addestrato al Combattimento (Combat Training):** Ignori l'impugnatura (burden) quando equipaggi le armi. Quando infliggi danni fisici, aggiungi al tiro di danno un bonus pari al tuo livello.
 
-- Ti muovi con loro.
+## SOTTOCLASSI DEL GUERRIERO
+Scegli la sottoclasse **Chiamata del Coraggio (Call of the Brave)** oppure **Chiamata dello Sterminatore (Call of the Slayer)**.
 
-**Addestramento al Combattimento:** Ignori l'ingombro quando equipaggi armi. Quando infliggi danni fisici, ottieni un bonus al tuo tiro danno pari al tuo livello.
+### CHIAMATA DEL CORAGGIO (CALL OF THE BRAVE)
+Gioca la Chiamata del Coraggio se vuoi trasformare la potenza dei tuoi nemici nel carburante della tua forza.
 
-### SOTTOCLASSI DEL GUERRIERO
-Scegli la sottoclasse **Call of the Brave** o  **Call of the Slayer**.
+#### PRIVILEGI BASE
+**Coraggio (Courage):** Quando fallisci un tiro con Paura (Fear), ottieni una Speranza.
 
-#### CALL OF THE BRAVE
-Gioca la Call of the Brave se vuoi usare la forza dei tuoi nemici per alimentare il tuo potere.
+**Riti di Battaglia (Battle Ritual):** Una volta per riposo lungo, prima di tentare qualcosa di estremamente pericoloso o di affrontare un nemico chiaramente più forte di te, descrivi il rituale che compi o i preparativi che fai. Quando lo fai, rimuovi 2 Stress e ottieni 2 Speranze.
 
-##### CARATTERISTICHE BASE
-**Coraggio:** Quando fallisci un tiro con Paura, guadagni una Speranza.
-**Rituale di Battaglia:** Una volta per riposo lungo, prima di tentare qualcosa di incredibilmente pericoloso o affrontare un nemico che ti sovrasta chiaramente, descrivi quale rituale esegui o quali preparativi fai. Quando lo fai, cancella 2 Stress e guadagni 2 Speranza.
+#### SPECIALIZZAZIONE
+**Raccogliere la Sfida (Rise to the Challenge):** Più il pericolo cresce, più sei all'erta. Finché hai 2 Punti Ferita non marcati o meno, puoi tirare un d20 come Dado Speranza.
 
-##### CARATTERISTICA DI SPECIALIZZAZIONE
-**Accetta la Sfida:** Sei vigile di fronte al crescente pericolo. Mentre hai 2 o meno Punti Ferita rimanenti, puoi tirare un d20 come tuo Dado Speranza.
+#### MAESTRIA
+**Commilitoni (Camaraderie):** Il tuo coraggio incrollabile è un punto di riferimento per i tuoi alleati. Puoi avviare un Tiro Combinato (Tag Team Roll) una volta in più per sessione. Inoltre, quando un alleato avvia un Tiro Combinato con te, gli bastano 2 Speranze per farlo.
 
-##### CARATTERISTICA DI MAESTRIA
-**Cameratismo:** La tua incrollabile audacia è un punto di riferimento per i tuoi alleati. Puoi avviare un Tiro Azione di Squadra una volta aggiuntiva per sessione. Inoltre, quando un alleato avvia un Tiro Azione di Squadra con te, deve spendere solo 2 Speranza per farlo.
+### CHIAMATA DELLO STERMINATORE (CALL OF THE SLAYER)
+Gioca la Chiamata dello Sterminatore se vuoi abbattere gli avversari con una forza immensa.
 
-#### CALL OF THE SLAYER
-Gioca la Call of the Slayer se vuoi abbattere gli avversari con immensa forza.
+#### PRIVILEGI BASE
+**Sterminatore (Slayer):** Ottieni una riserva di dadi chiamati Dadi dello Sterminatore (Slayer Dice). Quando ottieni un risultato con Speranza, invece di guadagnare una Speranza puoi mettere un d6 su questa carta, aggiungendolo alla riserva. Puoi tenere un numero di Dadi dello Sterminatore pari alla tua Competenza (Proficiency). Quando fai un tiro attacco o un tiro di danno, puoi spendere quanti Dadi dello Sterminatore vuoi: tirali e aggiungi il risultato al tiro. Alla fine di ogni sessione, togli dalla carta i Dadi dello Sterminatore non spesi e ottieni una Speranza per ciascuno.
 
-##### CARATTERISTICA BASE
-**Sterminatore:** Ottieni un pool di dadi chiamato Dado dello Sterminatore. Su un tiro con Speranza, puoi posizionare un d6 su questa carta invece di guadagnare una Speranza, aggiungendo il dado al pool. Puoi conservare un numero di Dadi dello Sterminatore pari alla tua Competenza. Quando effettui un tiro attacco o un tiro danno, puoi spendere un qualsiasi numero di questi Dadi dello Sterminatore, tirandoli e aggiungendo il loro risultato al tiro. Alla fine di ogni sessione, annulla tutti i Dadi dello Sterminatore non spesi su questa carta e guadagna una Speranza per dado annullato.
+#### SPECIALIZZAZIONE
+**Specialista delle Armi (Weapon Specialist):** Maneggi più armi con pericolosa disinvoltura. Quando un tuo attacco riesce, puoi spendere una Speranza per aggiungere al tiro di danno uno dei dadi di danno della tua arma secondaria. Inoltre, una volta per riposo lungo, quando tiri i Dadi dello Sterminatore, puoi ritirare tutti gli 1.
 
-##### CARATTERISTICA DI SPECIALIZZAZIONE
-**Specialista in Armi:** Puoi impugnare più armi con pericolosa facilità. Quando hai successo in un attacco, puoi **spendere una Speranza** per aggiungere uno dei dadi danno della tua arma secondaria al tiro danno. Inoltre, una volta per riposo lungo quando tiri i tuoi Dadi dello Sterminatore, ritira tutti gli 1.
+#### MAESTRIA
+**Addestramento Marziale (Martial Preparation):** Sei un guerriero che ispira tutti quelli che viaggiano con te. Il tuo gruppo ottiene la mossa di interludio (downtime move) Addestramento Marziale. Per usarla durante un riposo, descrivi come istruisci il gruppo e ti alleni insieme a loro. Tu e ogni alleato che sceglie questa mossa ottenete un Dado dello Sterminatore d6. Un PG con un Dado dello Sterminatore può spenderlo per tirarlo e aggiungere il risultato a un tiro attacco o a un tiro di danno a sua scelta.
 
-##### CARATTERISTICA DI MAESTRIA
-**Preparazione Marziale:** Sei un guerriero ispiratore per tutti coloro che viaggiano con te. Il tuo party ottiene accesso alla mossa di riposo "Preparazione Marziale". Per usare questa mossa durante un riposo, descrivi come istruisci e ti alleni con il tuo party. Tu e ogni alleato che sceglie questa mossa di riposo guadagnate un **d6** Dado dello Sterminatore. Un PG con un Dado dello Sterminatore può spenderlo per tirare il dado e aggiungere il risultato a un tiro attacco o danno a sua scelta.
-
-> **DOMANDE DI BACKGROUND**
-> Rispondi a una qualsiasi delle seguenti domande di background. Puoi anche creare le tue domande.
-> 
-> - Chi ti ha insegnato a combattere, e perché sono rimasti indietro quando hai lasciato casa?
-> 
-> - Qualcuno ti ha sconfitto in battaglia anni fa e ti ha lasciato morire. Chi era, e come ti ha tradito?
-> 
+> **DOMANDE SUL BACKGROUND (BACKGROUND QUESTIONS)**
+> Rispondi a una o più di queste domande, oppure inventane di tue.
+>
+> - Chi ti ha insegnato a combattere, e perché è rimasto indietro quando hai lasciato casa?
+> - Anni fa qualcuno ti ha sconfitto in battaglia e ti ha lasciato a morire. Chi era, e come ti ha tradito?
 > - Quale luogo leggendario hai sempre voluto visitare, e perché è così speciale?
-> 
-> **LEGAMI**
-> Chiedi ai tuoi compagni di gioco una delle seguenti domande a cui il loro personaggio dovrà rispondere, oppure crea le tue domande.
-> 
-> - Ci conoscevamo molto prima che questo party si formasse. Come?
-> 
-> - Quale compito mondano di solito mi aiuti a svolgere fuori dal campo di battaglia?
-> 
+>
+> **LEGAMI (CONNECTIONS)**
+> Fai una di queste domande agli altri giocatori, perché il loro personaggio risponda, oppure inventane di tue.
+>
+> - Ci conoscevamo molto prima che si formasse questo gruppo. Come?
+> - In quale faccenda di tutti i giorni ti aiuto di solito, lontano dal campo di battaglia?
 > - Quale paura ti sto aiutando a superare?

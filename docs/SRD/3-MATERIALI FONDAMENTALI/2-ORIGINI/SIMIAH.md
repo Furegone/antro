@@ -1,0 +1,5 @@
+I **Simiah** somigliano a scimmie antropomorfe, con arti lunghi e piedi prensili. Il loro aspetto richiama ogni tipo di primate, dal gorilla più grosso all'uistitì più piccolo, ma la taglia non corrisponde a quella dell'animale: possono essere alti da 60 centimetri a 1,8 metri. Tutti i simiah usano i piedi agili per comunicare senza parole, per lavorare e per combattere. Alcuni hanno anche una coda prensile, che afferra oggetti o aiuta a stare in equilibrio nelle manovre difficili. Questi tratti danno ai simiah un'agilità unica, utile in tante attività fisiche. In particolare sono ottimi scalatori e passano con facilità dal camminare su due gambe all'appoggiarsi sulle nocche e all'arrampicarsi, e viceversa. In media vivono circa 100 anni.
+
+### PRIVILEGI DI ORIGINE
+**Scalatore Naturale (Natural Climber):** Hai vantaggio (advantage) ai tiri di Agilità (Agility) per mantenere l'equilibrio e per arrampicarti.  
+**Scioltezza (Nimble):** Quando crei il personaggio, ottieni un bonus permanente di +1 all'Evasione (Evasion).

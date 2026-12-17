@@ -1,0 +1,5 @@
+I **Fatati** sono creature umanoidi alate con tratti da insetto. Questi tratti coprono una gamma ampia, dall'umanoide all'insettoide: alcuni hanno braccia in più, occhi composti, organi luminosi, esoscheletri di chitina o pungiglioni. Per il loro stretto legame con il mondo naturale hanno spesso anche caratteristiche che li aiutano a confondersi tra le piante. Sono alti in media tra 60 centimetri e 1,5 metri, ma alcuni arrivano a 2,1 metri. Tutti i fatati hanno ali membranose e passano per una metamorfosi. Il processo e i cambiamenti variano da fatato a fatato, ma durante questa trasformazione ognuno assume l'aspetto unico che avrà per il resto della sua vita, che dura circa 50 anni.
+
+### PRIVILEGI DI ORIGINE
+**Portafortuna (Luckbender):** Una volta per sessione, dopo che tu o un alleato consenziente entro distanza Ravvicinata (Close) avete fatto un tiro azione (action roll), puoi spendere 3 Speranze (Hope) per ritirare i Dadi Dualità (Duality Dice).  
+**Ali (Wings):** Puoi volare. Mentre voli, dopo che un avversario ha fatto un attacco contro di te, puoi segnare uno Stress per ottenere un bonus di +2 all'Evasione (Evasion) contro quell'attacco.

@@ -1,70 +1,75 @@
-PSia attraverso un'istituzione che uno studio individuale, coloro conosciuti come maghi acquisiscono e affinano un immenso potere magico nel corso di anni di apprendimento utilizzando una varietà di strumenti, inclusi libri, pietre, pozioni ed erbe. Alcuni maghi dedicano la loro vita a padroneggiare una particolare scuola di magia, mentre altri imparano da una vasta gamma di discipline. Molti maghi diventano figure sagge e potenti nelle loro Comunità, consigliando i governanti, fornendo medicine e guarigioni, e persino guidando consigli di guerra. Mentre questi maghi lavorano tutti verso l'obiettivo comune di raccogliere conoscenza magica, i maghi spesso hanno il maggior conflitto tra le loro stesse fila, poiché l'acquisizione, la conservazione e la condivisione di potenti segreti è un argomento di intenso dibattito che ha portato a innumerevoli morti.
+Che studino in un'istituzione o da soli, i maghi acquisiscono e affinano un immenso potere magico in anni di apprendimento, servendosi di molti strumenti: libri, pietre, pozioni ed erbe. Alcuni dedicano la vita a padroneggiare una sola scuola di magia, altri imparano da discipline diversissime. Molti diventano figure sagge e potenti nella loro comunità: consigliano i sovrani, preparano medicine e curano i malati, e a volte guidano persino i consigli di guerra. Tutti i maghi puntano allo stesso obiettivo, raccogliere sapere magico, eppure è proprio tra le loro file che nascono i conflitti più duri: come ottenere, custodire e condividere segreti potenti è una questione accesissima, che è già costata innumerevoli vite.
 
-**DOMINI** - Codice & Splendore
-**EVASIONE INIZIALE** - 11
-**PUNTI FERITA INIZIALI** - 5
-**OGGETTI DI CLASSE** - Un libro che stai cercando di tradurre o un minuscolo, innocuo famiglio elementale
+**DOMINI (DOMAINS)** - Codice (Codex) e Splendore (Splendor)
+**EVASIONE INIZIALE (STARTING EVASION)** - 11
+**PUNTI FERITA INIZIALI (STARTING HIT POINTS)** - 5
+**OGGETTI DI CLASSE (CLASS ITEMS)** - Un libro che stai cercando di tradurre o un piccolo e innocuo animaletto elementale
 
-##### CARATTERISTICA SPERANZA DEL MAGO
-**Non Questa Volta:** **Spendi 3 Speranza** per costringere un avversario entro il raggio Lontano a ritirare un tiro attacco o danno.
+### PRIVILEGIO DELLA SPERANZA DEL MAGO
+**Non Questa Volta (Not This Time):** Spendi 3 Speranze (Hope) per costringere un avversario entro distanza Lontana (Far) a ritirare un tiro attacco o un tiro di danno.
 
-##### CARATTERISTICHE DI CLASSE
-**Prestidigitazione:** Puoi eseguire effetti magici innocui e sottili a piacimento. Ad esempio, puoi cambiare il colore di un oggetto, creare un odore, accendere una candela, far galleggiare un piccolo oggetto, illuminare una stanza o riparare un piccolo oggetto.
-**Strani Schemi:** Scegli un numero tra 1 e 12. Quando tiri quel numero su un Dado della Dualità, guadagni una Speranza o annulli uno Stress. Puoi cambiare questo numero quando effettui un riposo lungo.
+### PRIVILEGI DI CLASSE
+**Prestidigitazione (Prestidigitation):** Puoi produrre a volontà piccoli effetti magici, discreti e innocui. Per esempio puoi cambiare il colore di un oggetto, creare un odore, accendere una candela, far fluttuare un oggettino, illuminare una stanza o riparare un piccolo oggetto.
 
-### SOTTOCLASSI DEL MAGO
-Scegli la sottoclasse **School of Knowledge** o la **School of War** .
+**Segni Misteriosi (Strange Patterns):** Scegli un numero da 1 a 12. Quando quel numero esce su uno dei Dadi Dualità (Duality Dice), ottieni una Speranza o rimuovi uno Stress.
 
-#### SCHOOL OF KNOWLEDGE
-Gioca la School of Knowledge se vuoi avere una profonda comprensione del mondo che ti circonda.
+Puoi cambiare il numero quando fai un riposo lungo.
 
-##### TRATTO INCANTESIMI
-Conoscenza
+## SOTTOCLASSI DEL MAGO
+Scegli la sottoclasse **Scuola della Conoscenza (School of Knowledge)** oppure **Scuola della Guerra (School of War)**.
 
-##### CARATTERISTICHE BASE
-**Preparato:** Prendi una carta di dominio aggiuntiva del tuo livello o inferiore da un dominio a cui hai accesso.
-**Adepto:** Quando utilizzi un'Esperienza, puoi **segnare uno Stress** invece di spendere una Speranza. Se lo fai, raddoppia il tuo modificatore Esperienza per quel tiro.
+### SCUOLA DELLA CONOSCENZA (SCHOOL OF KNOWLEDGE)
+Gioca la Scuola della Conoscenza se vuoi capire a fondo il mondo che ti circonda.
 
-##### CARATTERISTICHE DI SPECIALIZZAZIONE
-**Completo:** Prendi una carta di dominio aggiuntiva del tuo livello o inferiore da un dominio a cui hai accesso.
-**Richiamo Perfetto:** Una volta per riposo, quando richiami una carta di dominio nel tuo riserva, puoi ridurre il suo Costo di Richiamo di 1.
+#### TRATTO DA INCANTATORE (SPELLCAST TRAIT)
+Conoscenza (Knowledge)
 
-##### CARATTERISTICHE DI MAESTRIA
-**Brillante:** Prendi una carta di dominio aggiuntiva del tuo livello o inferiore da un dominio a cui hai accesso.
-**Competenza Affinata:** Quando usi un'Esperienza, tira un **d6**. Con un risultato di 5 o superiore, puoi usarlo senza spendere Speranza.
+#### PRIVILEGI BASE
+**Preparato (Prepared):** Prendi una Carta Dominio (domain card) in più, di livello pari o inferiore al tuo, da un dominio a cui hai accesso.
 
-#### SCHOOL OF WAR
-Gioca la School of War se vuoi utilizzare la magia specializzata per il combattimento.
+**Iniziato (Adept):** Quando Utilizzi un'Esperienza (Utilize an Experience), puoi marcare uno Stress invece di spendere una Speranza. Se lo fai, il modificatore di Esperienza vale il doppio per quel tiro.
 
-##### TRATTO INCANTESIMI
-Conoscenza
+#### SPECIALIZZAZIONE
+**Esperto (Accomplished):** Prendi una Carta Dominio in più, di livello pari o inferiore al tuo, da un dominio a cui hai accesso.
 
-CARATTERISTICHE BASE
-**Mago Guerriero:** Hai concentrato i tuoi studi sul diventare una forza inarrestabile sul campo di battaglia. Guadagni uno slot Punto Ferita aggiuntivo.
-**Affronta la Paura:** Quando hai successo con Paura su un tiro attacco, infliggi un danno magico extra di **1d10**.
+**Memoria Perfetta (Perfect Recall):** Una volta per riposo, quando richiami una Carta Dominio dalla tua Riserva (vault), puoi ridurne di 1 il Costo di Richiamo (Recall Cost).
 
-##### CARATTERISTICHE DI SPECIALIZZAZIONE
-**Evoca Scudo:** Puoi mantenere una barriera protettiva di magia. Finché hai almeno 2 Speranza, aggiungi la tua Competenza alla tua Evasione.
-**Alimentato dalla Paura**: Il danno magico extra della tua funzione "Affronta la Paura" aumenta a **2d10**.
+#### MAESTRIA
+**Brillante (Brilliant):** Prendi una Carta Dominio in più, di livello pari o inferiore al tuo, da un dominio a cui hai accesso.
 
-##### CARATTERISTICHE DI MAESTRIA
-**Prosperare nel Caos:** Quando hai successo in un attacco, puoi **segnare uno Stress** dopo aver tirato i danni per costringere il bersaglio a perdere un Punto Ferita aggiuntivo.
-**Non ho Paura**: Il danno magico extra della tua funzione "Affronta la Paura" aumenta a **3d10**.
+**Padronanza Affinata (Honed Expertise):** Quando usi un'Esperienza, tira un d6. Con 5 o più, puoi usarla senza spendere Speranza.
 
-> **DOMANDE DI BACKGROUND**
-> Rispondi a una qualsiasi delle seguenti domande di background. Puoi anche creare le tue domande.
-> 
-> - Quali responsabilità la tua Comunità si aspettava da te? Come li hai delusi?
-> 
-> - Hai passato la vita a cercare un libro o un oggetto di grande importanza. Cos'è, e perché è così importante per te?
-> 
-> - Hai un potente rivale. Chi è, e perché sei così determinato a sconfiggerlo?
-> 
-> **LEGAMI**
-> Chiedi ai tuoi compagni di gioco una delle seguenti domande a cui il loro personaggio dovrà rispondere, oppure crea le tue domande.
-> 
-> - Quale favore ti ho chiesto che non sei sicuro di poter esaudire?
-> 
-> - Quale strano hobby o strana fascinazione condividiamo entrambi?
-> 
-> - Quale segreto su di te hai affidato solo a me?
+### SCUOLA DELLA GUERRA (SCHOOL OF WAR)
+Gioca la Scuola della Guerra se vuoi usare la magia che hai studiato come arma.
+
+#### TRATTO DA INCANTATORE (SPELLCAST TRAIT)
+Conoscenza (Knowledge)
+
+#### PRIVILEGI BASE
+**Magia da Battaglia (Battlemage):** Hai dedicato i tuoi studi a diventare una forza invincibile sul campo di battaglia. Ottieni una casella Punti Ferita in più.
+
+**Affronta la Tua Paura (Face Your Fear):** Quando un tuo tiro attacco riesce con Paura (Fear), infliggi 1d10 danni magici in più.
+
+#### SPECIALIZZAZIONE
+**Evoca Scudo (Conjure Shield):** Riesci a tenere attiva una barriera magica protettiva. Finché hai almeno 2 Speranze, aggiungi la tua Competenza (Proficiency) all'Evasione (Evasion).
+
+**Alimentato dalla Paura (Fueled by Fear):** I danni magici in più di "Affronta la Tua Paura" salgono a 2d10.
+
+#### MAESTRIA
+**Prosperare nel Caos (Thrive in Chaos):** Quando un tuo attacco riesce, dopo aver tirato i danni puoi marcare uno Stress per costringere il bersaglio a marcare un Punto Ferita in più.
+
+**Non Conoscerai la Paura (Have No Fear):** I danni magici in più di "Affronta la Tua Paura" salgono a 3d10.
+
+> **DOMANDE SUL BACKGROUND (BACKGROUND QUESTIONS)**
+> Rispondi a una o più di queste domande, oppure inventane di tue.
+>
+> - Quali responsabilità ti aveva affidato un tempo la tua comunità? Come l'hai delusa?
+> - Hai passato la vita a cercare un libro o un oggetto di grande importanza. Che cos'è, e perché conta tanto per te?
+> - Hai un rivale potente. Chi è, e perché sei così deciso a sconfiggerlo?
+>
+> **LEGAMI (CONNECTIONS)**
+> Fai una di queste domande agli altri giocatori, perché il loro personaggio risponda, oppure inventane di tue.
+>
+> - Quale favore ti ho chiesto, che non sei sicuro di poter mantenere?
+> - Quale hobby bizzarro o strana passione abbiamo in comune?
+> - Quale segreto su di te hai confidato soltanto a me?
