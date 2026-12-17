@@ -1,0 +1,1 @@
+"use strict";(self.webpackChunkantro_del_furegone=self.webpackChunkantro_del_furegone||[]).push([[3222],{5106:e=>{e.exports=JSON.parse('{"name":"glossario","id":"default"}')}}]);
