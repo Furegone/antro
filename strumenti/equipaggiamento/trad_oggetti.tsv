@@ -1,0 +1,120 @@
+core	1	Durante l'interludio rimuovi automaticamente uno Stress.
+core	2	Questo fischietto fatto a mano ha un suono inconfondibile. Quando ci soffi dentro, il suo fischio acuto si sente nel raggio di un chilometro e mezzo.
+core	3	Quando un attacco con una freccia tenuta in questa faretra riesce, ottieni al tiro di danno un bonus pari al tuo Rango attuale.
+core	4	Puoi accendere questa torcia magica a volontà. La sua fiamma illumina uno spazio molto più grande del normale, abbastanza da rendere una caverna chiara come il giorno.
+core	5	Questa coppia di sfere permette alle creature che le tengono in mano di parlarsi a qualsiasi distanza.
+core	6	Un paio di ceppi con serratura, completi di chiave.
+core	7	Una creatura con un Tratto da Incantatore che indossa questo mantello può cambiarne colore, tessuto e taglia a volontà.
+core	8	Puoi fare un tiro di Astuzia con questa rete per intrappolare una creatura piccola. Il bersaglio intrappolato si libera con un tiro d'attacco riuscito (16).
+core	9	Puoi versare lo strano liquido contenuto in questa giara per far nascere subito del fuoco. Il contenuto si rigenera quando fai un riposo lungo.
+core	10	Questa verga piatta è incisa di rune. Quando la attivi, resta subito sospesa dove si trova: finché non la disattivi, non si muove, ignora la gravità e rimane ferma lì.
+core	11	Attiva questa pietra grande come un ciottolo per memorizzare l'aspetto di qualcuno che vedi. Spendi una Speranza per ricreare quell'aspetto su di te come illusione.
+core	12	Questo baule magico sembra vuoto. Quando pronunci una parola o compi un gesto preciso prima di aprirlo, vedi gli oggetti che contiene.
+core	13	In questa custodia entra un piccolo compagno animale. Finché è dentro, l'animale e la custodia sono immuni a tutti i danni e agli effetti dannosi.
+core	14	Tre volte per riposo, quando un attacco con una di queste frecce riesce, puoi aggiungere la tua Competenza al tiro di danno.
+core	15	Puoi fissare questa pietra a un'armatura che non ha già una caratteristica. L'armatura ottiene la caratteristica seguente. **Resilient:** prima di segnare la tua ultima Casella Armatura, tira un d6. Con 6 riduci la gravità dei danni di una soglia senza segnare la casella.
+core	16	Quando usi questa chiave per aprire una porta chiusa a chiave, hai vantaggio al tiro di Astuzia.
+core	17	Metti questo prisma dove vuoi e attivalo. Tutti gli alleati entro distanza Ravvicinata dal prisma hanno +1 ai Tiri Incantesimo. Mentre è attivo, il prisma non si può spostare. Una volta disattivato, non si può riattivare fino al tuo prossimo riposo lungo.
+core	18	Con una mossa di interludio puoi usare l'osso di una creatura per preparare una Pozione di Recupero Minore.
+core	19	Con una mossa di interludio puoi usare una fiala di sangue per preparare una Pozione di Guarigione Minore.
+core	20	Queste due bussole puntano l'una verso l'altra, a qualunque distanza si trovino.
+core	21	Questo minuscolo folletto si accomoda nell'orecchio e in combattimento ti sussurra consigli utili. Una volta per riposo breve puoi avere vantaggio a un tiro d'attacco.
+core	22	Puoi arrampicarti su superfici verticali e camminare sui soffitti.
+core	23	In questo libro puoi registrare il nome e i dettagli di un massimo di tre creature ostili. Hai +1 ai tiri azione contro quelle creature.
+core	24	Con una mossa di interludio puoi segnare uno Stress per preparare un Vial of Darksmoke.
+core	25	Puoi fissare questa pietra a un'arma che non ha già una caratteristica. L'arma ottiene la caratteristica seguente. **Brutal:** quando un dado di danno dà il risultato massimo, tira un dado di danno in più.
+core	26	Puoi fissare questa pietra a un'arma che non ha già una caratteristica. L'arma ottiene la caratteristica seguente. **Potente:** se l'attacco riesce, tira un dado di danno in più e scarta il risultato più basso.
+core	27	Mentre cadi, puoi segnare uno Stress per aprire questo piccolo paracadute e planare fino a terra senza danni.
+core	28	Spendi una Speranza per attivare questo anello. I tuoi passi sono silenziosi fino al tuo prossimo riposo.
+core	29	Quando dovresti segnare il tuo ultimo Stress, tira un d6. Con 5 o più non lo segni.
+core	30	Questa fiaschetta contiene due liquidi diversi. Passi dall'uno all'altro con una levetta sul fianco.
+core	31	Con un tiro di Presenza riuscito (10) puoi convincere questo sacchetto di sabbia a diventare molto più pesante o più leggero. Inoltre, con un tiro di Astuzia riuscito (10), puoi soffiare un po' di sabbia in faccia a un bersaglio e renderlo temporaneamente Vulnerabile.
+core	32	Una volta per riposo lungo, dopo un attacco riuscito contro di te, puoi attivare questo anello per dimezzare i danni.
+core	33	Se hai con te almeno una Phoenix Feather quando perdi i sensi, hai +1 al tiro che decide se ottieni una cicatrice.
+core	34	Una volta per riposo lungo puoi aprire questa scatoletta e tirare un d12. Con 1–6 è vuota. Con 7–10 contiene un consumabile comune a caso. Con 11–12 ne contiene due.
+core	35	Puoi fissare questo amuleto a un'arma con portata Mischia. Tre volte per riposo puoi attivarlo e attaccare un bersaglio entro distanza Ravvicinata.
+core	36	Pianta questo seme nel terreno per far crescere lì un portale, pronto all'uso in 24 ore. Con il portale puoi viaggiare in qualsiasi altro luogo dove hai piantato un seme di portale. Un portale si distrugge infliggendogli qualsiasi quantità di danni magici.
+core	37	Con una mossa di interludio puoi meditare su un ideale o un principio a cui tieni e concentrare la tua volontà in questa catena. Una volta per riposo lungo, nei tiri direttamente legati a quel principio, puoi spendere una Speranza per usare un d20 come Dado Speranza.
+core	38	Una volta per riposo lungo puoi attivare questo amuleto per diventare Nascosto finché non ti muovi. Mentre sei Nascosto così, resti invisibile anche se un avversario si sposta dove normalmente ti vedrebbe.
+core	39	Durante un riposo lungo, se hai 6 Speranze, puoi spenderne una per infondere in questo medaglione la tua determinazione. Quando hai 0 Speranze, puoi usare il medaglione per ottenerne subito una. Prima di riusarlo, il medaglione va infuso di nuovo.
+core	40	Gli oggetti che metti in questa borsa finiscono in una dimensione tascabile che non si riempie mai. Puoi riprenderne uno in qualsiasi momento.
+core	41	Hai +1 all'Agilità. Puoi portare con te una sola reliquia.
+core	42	Hai +1 alla Forza. Puoi portare con te una sola reliquia.
+core	43	Hai +1 all'Astuzia. Puoi portare con te una sola reliquia.
+core	44	Hai +1 all'Istinto. Puoi portare con te una sola reliquia.
+core	45	Hai +1 alla Presenza. Puoi portare con te una sola reliquia.
+core	46	Hai +1 alla Conoscenza. Puoi portare con te una sola reliquia.
+core	47	Hai +1 a un'Esperienza a tua scelta. Puoi portare con te una sola reliquia.
+core	48	Finché porti questo ciondolo, le tue armi con portata Mischia che infliggono danni fisici hanno un riflesso velato e possono attaccare bersagli entro distanza Prossima.
+core	49	Puoi camminare sulla superficie dell'acqua come su un terreno morbido.
+core	50	Quando modelli questa palla d'argilla a forma di animale, si comporta come quell'animale: un ragno d'argilla tesse ragnatele d'argilla, un uccello d'argilla vola. Il compagno conserva memoria e identità in ogni forma, ma con ciascuna può prendere abitudini nuove.
+core	51	Con una mossa di interludio puoi usare una manciata di polvere d'oro fine per preparare la Mythic Dust.
+core	52	Una volta per riposo lungo puoi spendere 2 Speranze per richiamare una carta dominio dalla riserva invece di pagarne il Costo di Richiamo.
+core	53	Puoi incastonare questa gemma in un'arma: negli attacchi con quell'arma potrai usare l'Agilità.
+core	54	Puoi incastonare questa gemma in un'arma: negli attacchi con quell'arma potrai usare la Forza.
+core	55	Puoi incastonare questa gemma in un'arma: negli attacchi con quell'arma potrai usare l'Astuzia.
+core	56	Puoi incastonare questa gemma in un'arma: negli attacchi con quell'arma potrai usare l'Istinto.
+core	57	Puoi incastonare questa gemma in un'arma: negli attacchi con quell'arma potrai usare la Presenza.
+core	58	Puoi incastonare questa gemma in un'arma: negli attacchi con quell'arma potrai usare la Conoscenza.
+core	59	Una volta per sessione, quando il GM spende una Paura, puoi spendere 4 Speranze per annullare gli effetti di quella Paura.
+core	60	Una volta per sessione puoi spendere 5 Speranze per avviare un Tiro Combinato con tre PG invece che con due.
+hf	1	Puoi spargere questi triboli in un'area a distanza Prossima intorno a te. Una creatura che attraversa l'area di corsa deve segnare uno Stress.
+hf	2	Hai vantaggio ai tiri azione per scalare pareti a strapiombo.
+hf	3	Questo sacchetto contiene sfere di metallo perfettamente lisce.
+hf	4	Questa tabacchiera è piena di una polvere che prende fuoco facilmente.
+hf	5	Spendi una Speranza per attivare la gemma di questo anello fino alla fine della scena. Mentre è attiva, la gemma cambia colore a seconda di quanto chi la porta è vicino a un tesoro nascosto: colori caldi se è vicino, freddi se è lontano.
+hf	6	Questo cannocchiale ingrandisce la vista di cento volte.
+hf	7	Questa polvere saporita rende delizioso e sano qualsiasi cibo su cui la spargi, per quanto insipido o marcio.
+hf	8	Puoi smontare questa pertica di 5,5 metri in sei segmenti di 90 cm che si incastrano tra loro.
+hf	9	Questa penna non finisce mai l'inchiostro e non va mai temperata.
+hf	10	La lama di 7,5 cm di questo coltello taglia facilmente qualsiasi cosa, tranne il manico in cui si richiude.
+hf	11	Questo piccolo congegno meccanico ha la forma di un cucciolo di lupo strix e si può programmare per fare semplici numeri.
+hf	12	Con un tiro di Astuzia riuscito (14) scegli il risultato di questi dadi truccati. Se tiri con Paura, chiunque guardi capisce che i dadi sono truccati.
+hf	13	Suona questo corno per chiamare una piccola creatura del bosco che svolga un compito semplice.
+hf	14	Puoi ordinare a questa corda di legarsi o slegarsi da sola.
+hf	15	Questa bussola indica l'uscita più vicina quando sei al chiuso e l'ingresso più vicino quando sei all'aperto.
+hf	16	Una volta per riposo lungo puoi suonare questa campana per aprire con la magia, per 1 ora, il sentiero sicuro più breve attraverso un terreno difficile.
+hf	17	Questa torcia fa una luce che vede solo chi la porta.
+hf	18	Con questi stivali ai piedi non lasci tracce né impronte.
+hf	19	Durante il maltempo puoi aprire questa giara vuota per catturare la tempesta e lasciare il cielo sereno. La tempesta resta dentro finché non riapri la giara.
+hf	20	Quando lanci l'arma primaria mentre porti questo anello, l'arma ti riappare in mano subito dopo l'attacco.
+hf	21	Una volta per riposo lungo puoi usare questa rete per tirare fuori un pesce vivo da qualsiasi specchio d'acqua, anche il più improbabile.
+hf	22	Una volta per scena puoi attivare questa cintura per avere +1 alla Competenza nel tuo prossimo attacco.
+hf	23	Questo copricapo a maglie di ferro rende chi lo porta invisibile alle creature fatate.
+hf	24	Una volta per riposo puoi tirare fuori da questa borsa 2d20 creaturine pelose e innocue, grandi come gatti, di origine e specie sconosciute.
+hf	25	Questa cavigliera rende silenziosi i tuoi passi finché non ti muovi più veloce del passo.
+hf	26	Con questa lente vedi attraverso illusioni e incantamenti.
+hf	27	Una volta per riposo lungo puoi ordinare a questa sfera d'argento grande come un pugno di catturare sulla sua superficie un'immagine a tutto tondo di ciò che la circonda. L'immagine dura fino al tuo prossimo riposo lungo.
+hf	28	Quando lanci questa moneta, puoi spendere una Speranza per decidere su che faccia cade.
+hf	29	Questa campana suona quando un fantasma o un non morto si avvicina entro distanza Lontana.
+hf	30	Quando fai la mossa finale Risk It All, hai +1 al Dado Speranza.
+hf	31	Puoi sintonizzare questa mappa su una creatura alla volta. La mappa mostra sempre dove si trova quella creatura.
+hf	32	Gli archivisti usano questa lastra sottilissima di vetro vulcanico per prendere appunti. Quello che vi incidi scompare, ma lo puoi richiamare con un comando che stabilisci tu.
+hf	33	Una volta per riposo puoi spendere una Speranza per far comparire in questa sacca un oggetto comune grande al massimo trenta centimetri per lato.
+hf	34	Una volta per riposo, lancia una moneta. Con testa hai +1 ai tiri d'attacco fino al tuo prossimo attacco riuscito. Con croce hai +1 all'Evasione finché un attacco contro di te non fallisce.
+hf	35	Questo cappello blu a punta è coperto di stelle d'argento. Una volta per riposo puoi lanciare un incantesimo dalla tua riserva con Costo di Richiamo pari o inferiore al tuo Rango. Non funziona con le carte messe nella riserva in modo permanente.
+hf	36	Quando attacchi con un'arma fisica indossando questi guanti, i danni contano sia come fisici sia come magici.
+hf	37	Quando dovresti segnare uno Stress per ricaricare un'arma, non lo segni.
+hf	38	Quando riposi senza rimuovere Punti Ferita né Stress, hai +2 ai tiri d'attacco e di danno fino al tuo prossimo riposo.
+hf	39	Questa sella fa capire all'animale su cui è fissata i comandi di chi lo cavalca.
+hf	40	Questa coppia di diademi si può indossare in due. Puoi spendere una Speranza per scambiarti di posto con chi porta l'altro diadema.
+hf	41	Una volta per sessione puoi tirare questi dadi runici per scoprire il nome completo dell'ultima persona che hai toccato.
+hf	42	Questi occhiali rivelano i punti deboli di oggetti e creature. Tre volte per riposo puoi spendere una Speranza per avere vantaggio a un tiro d'attacco.
+hf	43	Una volta per riposo, lancia una moneta. Con testa diventi immune ai prossimi danni fisici che subisci. Con croce, ai prossimi danni magici.
+hf	44	Quando un attacco con un'arma riesce, puoi spingere il bersaglio indietro fino a distanza Ravvicinata dal punto in cui si trova.
+hf	45	Questo disco scintillante e piatto di forza magica ha un diametro di 1,2 metri ed è legato con la magia a un sassolino. Galleggia sempre 90 cm a nord del sassolino, alla sua stessa altezza. Il sassolino ha una massa pari a un centesimo di quella che il disco trasporta.
+hf	46	Spendi una Speranza per nuotare nella terra come nell'acqua per i prossimi 10 minuti.
+hf	47	A ogni riposo puoi scegliere una mossa di interludio in più.
+hf	48	Una volta per riposo lungo puoi spendere una Speranza e dire al ciondolo il nome di una creatura. Fino al tuo prossimo riposo lungo il ciondolo ti tira dolcemente verso il punto in cui si trova quella creatura.
+hf	49	Un animale che porta questo collare impara a parlare e capire la lingua comune.
+hf	50	Un PG che riposa nel santuario temporale può scegliere una mossa di interludio in più.
+hf	51	Quando ottieni un successo critico in un attacco, tutti gli alleati entro distanza Ravvicinata ottengono una Speranza.
+hf	52	Questa coppia di anelli a forma di serpente arrotolato si può indossare in due. Puoi spendere le Speranze di chi porta l'altro anello (con il suo permesso) come se fossero tue.
+hf	53	Questa coppia di anelli di legno si può indossare in due. Puoi segnare lo Stress di chi porta l'altro anello (con il suo permesso) come se fosse tuo.
+hf	54	Questa coppia di anelli d'oro rosa si può indossare in due. Una volta per sessione puoi avviare un Tiro Combinato con chi porta l'altro anello senza spendere Speranza e senza che conti nel tuo limite per sessione.
+hf	55	Quando il GM spende una Paura, tira un d4. Una volta per scena, con 4 rimuovi uno Stress.
+hf	56	Se un avversario ti attacca in Mischia, deve riuscire in un tiro reazione (12) o segnare un Punto Ferita.
+hf	57	Una volta per riposo, segna uno Stress per teletrasportarti in un punto che vedi chiaramente.
+hf	58	Queste due piccole cornici decorate, una rossa e una blu, sono collegate: ciò che entra in una esce dall'altra.
+hf	59	Una volta per riposo puoi spendere una Speranza per usare un'Esperienza di un alleato come se fosse tua. Puoi portare con te una sola reliquia.
+hf	60	Una volta per riposo lungo puoi attivare il tuo Privilegio della Speranza senza spendere Speranza. Puoi portare con te una sola reliquia.

@@ -1,0 +1,735 @@
+@ ACID BURROWER
+d: Un insetto grande come un cavallo, con artigli da scavo e sangue acido.
+m: Scavare, trascinare via, nutrirsi, riposizionarsi
+e: Senso Sismico +2
+a: Artigli
+f: =
+f: Segna uno Stress perché l'Acid Burrower sbuchi dal terreno. Tutte le creature entro distanza Prossima devono riuscire in un tiro reazione di Agilità o finire a terra, diventando Vulnerabili fino alla loro prossima azione.
+f: Fai un attacco contro tutti i bersagli davanti all'Acid Burrower entro distanza Ravvicinata. I bersagli colpiti subiscono 2d6 danni fisici e devono segnare una Casella Armatura senza riceverne i benefici (possono comunque usare l'armatura per ridurre i danni). Chi non può segnare una Casella Armatura deve segnare 1 PF in più, e tu ottieni una Paura.
+f: Quando l'Acid Burrower subisce danni Gravi, tutte le creature entro distanza Ravvicinata vengono inzuppate dal suo sangue acido e subiscono 1d10 danni fisici. Gli schizzi coprono di sangue il terreno entro distanza Prossima: tutte le creature, tranne l'Acid Burrower, che lo attraversano subiscono 1d6 danni fisici.
+
+@ AHUIZOTL
+d: Un predatore simile a un cane che tende agguati: in cima alla lunga coda prensile ha una mano artigliata, con cui trascina le vittime nei fiumi per annegarle.
+m: Tendere agguati, annegare, trattenere
+e: Furtività +2, Nuoto +2
+a: Morso
+f: Quando l'Ahuizotl attacca dall'acqua, ha vantaggio all'attacco e infligge 1d6 danni in più.
+f: Segna uno Stress per fare un attacco contro un bersaglio entro distanza Prossima. Se riesce, infligge 1d8+2 danni fisici.
+f: Spendi una Paura perché l'Ahuizotl afferri con la coda un bersaglio entro distanza Ravvicinata, lo tiri in Mischia e lo renda temporaneamente Trattenuto. L'Ahuizotl ha vantaggio agli attacchi contro i bersagli trattenuti così.
+
+@ ATOTOTL
+d: Un maestoso uccello acquatico verde, con un'apertura alare di tre metri, cacciato per la pietra divinatoria che porta nello stomaco.
+m: Evitare, fuggire, depistare
+e: Volo +3, Giungle +3
+a: Artigli
+f: Mentre l'Atototl vola, gli attacchi contro di lui hanno svantaggio.
+f: Dentro l'Atototl c'è una pietra che predice buona o cattiva sorte a seconda del colore. Un PG che fruga tra i resti dell'Atototl trova la pietra e fa un Tiro del Fato. Con un risultato pari, ottiene Speranze pari a metà del risultato, da dividere tra i PG come preferisce. Con un risultato dispari, tu ottieni Paure pari a metà del risultato.
+f: Quando una creatura oltre la distanza Prossima sta per infliggere danni all'Atototl con un attacco con un'arma, puoi spendere una Paura per fare un tiro d'attacco contro di lei. Se riesce, venti vorticosi respingono l'attacco e gli infliggono i suoi stessi danni.
+
+@ BEAR
+d: Un grosso orso dalla pelliccia folta e dagli artigli possenti.
+m: Arrampicarsi, difendere il territorio, colpire a ripetizione, seguire le tracce
+e: Agguato +3, Sensi Acuti +2
+a: Artigli
+f: I bersagli che segnano PF per l'attacco standard del Bear vengono scagliati indietro fino a distanza Prossima.
+f: Segna uno Stress per fare un attacco contro un bersaglio in Mischia. Se riesce, infligge 3d4+10 danni fisici e il bersaglio è Trattenuto finché non si libera con un tiro di Forza riuscito.
+f: =
+
+@ BUGBOAR
+d: Una grossa creatura bipede, con il muso armato di zanne e il pelo ispido.
+m: Tendere agguati, fare il prepotente, cercare carneficine e oggetti luccicanti
+e: Trappole +3
+a: Mazza Chiodata
+f: Se il Bugboar fa il suo primo attacco della scena prima di aver segnato PF o Stress, ha vantaggio all'attacco e infligge 1d8 danni in più.
+f: Quando il Bugboar mette a segno un attacco standard, puoi segnare uno Stress per infliggere 1d6 danni in più.
+f: Quando al Bugboar sta per essere imposta una condizione, puoi spendere una Paura per annullarla.
+
+@ CAVE OGRE
+d: Un umanoide enorme che considera cibo ogni forma di vita senziente.
+m: Staccare teste a morsi, banchettare, strappare arti, calpestare, scagliare i nemici
+e: Lanciare +2
+a: Clava
+f: Per mettere il Cave Ogre sotto i riflettori devi spendere una Paura. Mentre è sotto i riflettori, può fare il suo attacco standard contro tutti i bersagli entro la portata.
+f: Gli attacchi del Cave Ogre infliggono danni diretti.
+f: Segna uno Stress perché il Cave Ogre raccolga oggetti pesanti e li scagli contro tutti i bersagli davanti a sé entro distanza Lontana. Fai un attacco contro questi bersagli: quelli colpiti subiscono 1d10+2 danni fisici. Se il Cave Ogre colpisce più di un bersaglio, ottieni una Paura.
+f: Quando il Cave Ogre segna 2 o più PF, può scatenarsi: spostalo in un punto entro distanza Ravvicinata e infliggi 2d6+3 danni fisici diretti a tutti i bersagli sul suo percorso.
+
+@ COMMON RUFFIAN
+d: Un lavoratore o un artigiano del posto che le circostanze hanno spinto ad aggredire gli altri.
+m: Usare la violenza, cercare sicurezza e sopravvivenza
+e: Disperato +3
+a: Arma Improvvisata
+f: =
+f: Quando il Furfante segna metà dei suoi PF, tira un d6. Con 4 o più fugge dalla scena; altrimenti ottieni una Paura.
+
+@ CONSTRUCT
+d: Un essere vagamente umanoide di pietra e acciaio, assemblato e animato dalla magia.
+m: Distruggere l'ambiente, servire il creatore, schiacciare il bersaglio, travolgere i gruppi
+a: Pugno Schiacciante
+f: =
+f: Quando il Construct segna PF per danni fisici, deve segnarne 1 in più.
+f: Segna uno Stress per fare un attacco contro tutti i bersagli sul percorso del Construct mentre si muove. I bersagli colpiti subiscono 1d8 danni fisici.
+f: Prima di tirare i danni di un attacco del Construct, puoi segnare uno Stress per avere +10 al tiro di danno. Poi il Construct può tornare sotto i riflettori.
+f: Quando il Construct segna il suo ultimo PF, la magia che lo alimenta si spezza in un'esplosione di forza. Fai un attacco con vantaggio contro tutti i bersagli entro distanza Prossima: quelli colpiti subiscono 1d12+2 danni magici.
+
+@ COURTIER
+d: Un frequentatore di salotti, ambizioso e vestito in modo vistoso.
+m: Screditare, guadagnarsi favori, manovrare, tramare
+e: Vita Mondana +3
+a: Pugnali
+f: Segna uno Stress per dire qualcosa di sarcastico e costringere un bersaglio entro distanza Ravvicinata a fare un tiro reazione di Presenza (14) per salvare la faccia. Se fallisce, segna 2 Stress ed è Vulnerabile fino alla fine della scena.
+f: Spendi una Paura e scegli un PG come bersaglio. Il Courtier convince una folla o una persona influente che il bersaglio è la causa del conflitto o della sventura del momento.
+
+@ DARKWEAVE CRAWLER
+d: Un ragno grande come una testa umana, tessuto di seta d'ombra.
+m: Nascondersi nell'ombra, colpire chi non sta attento, aspettare un'apertura
+e: Oscurità +3
+a: Morso
+f: =
+f: Spendi una Paura per costringere tutti i PG in Mischia con il Darkweave Crawler a segnare uno Stress.
+f: =
+f: Quando il Darkweave Crawler mette a segno un attacco, puoi segnare uno Stress per rendere il bersaglio Sfinito finché non riesce in un tiro di Forza (9). Un bersaglio Sfinito deve segnare uno Stress ogni volta che fa un tiro azione.
+
+@ DARKWEAVE QUEEN
+d: Un ragno grande come un carro, tessuto di seta d'ombra da un dio dimenticato da tempo. Ognuno dei suoi tanti occhi ha il volto di una vittima diversa.
+m: Tendere agguati alle prede, arrampicarsi su pareti e soffitti, depistare, paralizzare, mettere da parte i corpi per dopo, rubare volti
+e: Gigantesca +3, Cacciatrice +3
+a: Morso di Ragno
+f: =
+f: Quando un PG fallisce un tiro d'attacco contro la Darkweave Queen, ottieni una Paura.
+f: Una volta per scena, spendi 2 Paure per evocare fino a due avversari di Tramascura (che non siano Darkweave Queen), che compaiono entro distanza Ravvicinata e vanno subito sotto i riflettori.
+f: Spendi una Paura per spostarti fino a distanza Lontana e fare un attacco standard con vantaggio.
+f: Quando la Darkweave Queen mette a segno un attacco standard, puoi spendere una Paura per rendere il bersaglio Vulnerabile e Trattenuto finché non riesce in un tiro di Forza (12) o non riposa.
+
+@ DARKWEAVE SPINNER
+d: Un aracnide grande come un cinghiale, tessuto di seta d'ombra primordiale.
+m: Mordere, restare nel buio
+e: Tane +2, Ragnatele +2
+a: Zanne
+f: Segna uno Stress per fare un attacco contro un bersaglio in Mischia. Se riesce, il bersaglio è Vulnerabile e Trattenuto finché non riesce in un tiro di Forza (10).
+f: Quando il Darkweave Spinner mette a segno un attacco contro un bersaglio in Mischia, puoi spendere una Paura per renderlo Tremante finché non riesce in un tiro di Istinto (10). Un bersaglio Tremante ha svantaggio ai tiri d'attacco.
+
+@ DARKWEAVE SWARMLINGS
+d: Un brulicante sciame di ragnetti tessuti di seta d'ombra.
+m: Sbucare dalle fessure, salire su per le gambe, infilarsi nelle orecchie, sgattaiolare sotto i vestiti
+e: Arrampicarsi +2
+a: Morsicchiare
+f: =
+f: Quando un attacco dei Darkweave Swarmlings fa segnare PF a un bersaglio, puoi segnare uno Stress per renderlo temporaneamente Coperto di Ragni. Un bersaglio Coperto di Ragni tira un d6 quando fa un tiro azione: con 4 o più deve segnare uno Stress, oppure tu ottieni una Paura.
+
+@ DEEPROOT DEFENDER
+d: Una massiccia creatura vegetale con rampicanti che afferrano.
+m: Tendere agguati, afferrare, proteggere, colpire a ripetizione
+e: Enorme +3
+a: Rampicanti
+f: Colpisce il terreno e scaglia tutti i bersagli entro distanza Prossima fino a distanza Lontana. Ogni bersaglio scagliato così deve segnare uno Stress.
+f: Fai un attacco contro un bersaglio entro distanza Ravvicinata. Se riesce, spendi una Paura per tirarlo in Mischia, infliggergli 1d6+2 danni fisici e renderlo Trattenuto finché il Deeproot Defender non subisce danni Gravi.
+
+@ DIRE WOLF
+d: Un grosso lupo dai denti minacciosi, che di rado si incontra da solo.
+m: Difendere il territorio, tormentare, proteggere il branco, circondare, seguire le tracce
+e: Sensi Acuti +3
+a: Artigli
+f: Se il Dire Wolf mette a segno un attacco standard e un altro Dire Wolf è in Mischia con il bersaglio, infligge 1d6+5 danni fisici invece dei suoi danni standard, e tu ottieni una Paura.
+f: Segna uno Stress per fare un attacco contro un bersaglio in Mischia. Se riesce, infligge 3d4+10 danni fisici diretti e il bersaglio diventa Vulnerabile finché non rimuove almeno 1 PF.
+
+@ ELK
+d: Un grosso cervo.
+m: Fuggire a balzi, pascolare, andare in amore, fiutare il pericolo
+e: Sensi Acuti +3, Corsa +3
+a: Palchi
+f: Quando l'Elk si sposta da distanza Ravvicinata o più lontano prima di fare un attacco standard, infligge 1d12+2 danni fisici invece dei suoi danni standard.
+f: Quando l'Elk segna un PF o uno Stress, deve riuscire in un tiro reazione (10) o fuggire dalla scena.
+
+@ FALCON
+d: Un rapace con ali lunghe e appuntite e il becco a uncino.
+m: Volteggiare, ghermire, picchiare, spiare
+e: Sensi Acuti +4, Volo +3
+a: Artigli
+f: Mentre vola, il Falcon ha +3 alla Difficoltà.
+f: Segna uno Stress per fare un attacco standard contro un bersaglio dall'alto. Il Falcon ha +2 al tiro d'attacco e al tiro di danno.
+
+@ GIANT MOSQUITOES
+d: Decine di zanzare grandi come un pugno, che volano insieme per proteggersi.
+m: Volare via, tormentare, rubare sangue
+e: Mimetismo +2
+a: Proboscide
+f: =
+f: Mentre volano, le Giant Mosquitoes hanno +2 alla Difficoltà.
+f: Quando l'attacco delle Giant Mosquitoes fa segnare PF a un bersaglio, puoi segnare uno Stress per costringerlo a segnare 1 PF in più.
+
+@ GIANT RAT
+d: Un roditore grande come un gatto, abile a rovistare e a sopravvivere.
+m: Scavare, avere fame, rovistare, sfiancare
+e: Sensi Acuti +3
+a: Artigli
+f: =
+f: =
+
+@ GIANT SCORPION
+d: Un aracnide grande come un umano, con chele che squarciano e una coda col pungiglione.
+m: Tendere agguati, nutrirsi, afferrare, avvelenare
+e: Mimetismo +2
+a: Chele
+f: Segna uno Stress per fare un attacco standard contro due bersagli in Mischia.
+f: Fai un attacco contro un bersaglio entro distanza Prossima. Se riesce, spendi una Paura per infliggergli 1d4+4 danni fisici e renderlo Avvelenato fino al suo prossimo riposo o finché non riesce in un tiro di Conoscenza (16). Un bersaglio Avvelenato tira un d6 prima di ogni tiro azione: con 4 o meno deve segnare uno Stress.
+f: =
+
+@ GLASS SNAKE
+d: Un serpente trasparente dalla testa enorme, che ovunque passi lascia una scia di schegge di vetro.
+m: Arrampicarsi, nutrirsi, tenere le distanze, spaventare
+a: Zanne di Vetro
+f: Dopo aver messo a segno un attacco in Mischia contro il Glass Snake, chi attacca deve segnare una Casella Armatura; se non può, segna 1 PF.
+f: Segna uno Stress per fare un attacco contro tutti i bersagli entro distanza Prossima. I bersagli colpiti subiscono 1d6+1 danni fisici.
+f: Spendi una Paura per mettere in gioco un Dado dello Sputo (d6). Quando il Glass Snake è sotto i riflettori, tira il dado: con 5 o più, tutti i bersagli davanti al Glass Snake entro distanza Lontana devono riuscire in un tiro reazione di Agilità o subire 1d4 danni fisici. Il Glass Snake può tornare sotto i riflettori una seconda volta in questo turno del GM.
+
+@ GRIMMLING WARBAND
+d: Un gruppetto di creaturine strane, con armature fatte di rifiuti e di utensili domestici rubati.
+m: Tendere agguati, festeggiare un po' troppo presto, colpire e scappare, litigare tra loro, sabotare, seminare il caos
+e: Trappole +3
+a: Forbici da Sarto
+f: =
+f: Quando la Grimmling Warband segna il suo ultimo Stress o un Leader alleato viene sconfitto, tira un d6. Con 2 o meno, la Grimmling Warband fugge dalla scena.
+
+@ ARCHER GUARD
+d: Una guardia alta con arco lungo e faretra, con frecce impennate nei colori dell'insediamento.
+m: Arrestare, chiudere le porte, arrivare a fine giornata, inchiodare sul posto
+e: Conoscenza del Posto +3
+a: Arco Lungo
+f: Fai un attacco contro un bersaglio entro distanza Lontana. Se riesce, segna uno Stress per infliggergli 1d12+3 danni fisici. Se il bersaglio segna PF per questo attacco, ha svantaggio ai tiri di Agilità finché non rimuove almeno 1 PF.
+
+@ BLADED GUARD
+d: Una guardia in armatura con spada e scudo dipinto nei colori dell'insediamento.
+m: Arrestare, chiudere le porte, arrivare a fine giornata, inchiodare sul posto
+e: Conoscenza del Posto +3
+a: Spada Lunga
+f: Una creatura che cerca di avvicinarsi entro distanza Prossima dalla Bladed Guard deve riuscire in un tiro di Agilità. Se altre Bladed Guard sono schierate in fila con la prima, ciascuna in Mischia con un'altra guardia della fila, la Difficoltà aumenta del numero totale di guardie nella fila.
+f: Fai un attacco contro un bersaglio entro distanza Prossima. Se riesce, segna uno Stress per renderlo Trattenuto finché non si libera con un attacco, un tiro di Astuzia o un tiro di Forza riusciti.
+
+@ HEAD GUARD
+d: Una guardia esperta con una mazza, un fischietto e una voce tonante.
+m: Arrestare, chiudere le porte, inchiodare sul posto, cercare la gloria
+e: Comandante +2, Conoscenza del Posto +2
+a: Mazza
+f: Spendi 2 Paure per mettere sotto i riflettori l'Head Guard e fino a 2d4 alleati entro distanza Lontana.
+f: Conto alla Rovescia (5). La prima volta che l'Head Guard va sotto i riflettori, attiva il conto alla rovescia, che scende quando un PG fa un tiro d'attacco. Quando si attiva, tutte le Guardie Arciere entro distanza Lontana fanno un attacco standard con vantaggio contro il bersaglio più vicino entro la loro portata. Se più attacchi colpiscono lo stesso bersaglio, somma i danni.
+f: =
+
+@ HARPY
+d: Un uccello feroce e maleodorante con un'apertura alare di due metri e mezzo, il busto e il volto di un umano.
+m: Difendere il nido, lasciar cadere i nemici da grandi altezze, razziare dall'alto, strillare senza sosta
+e: Isole +3
+a: Artigli
+f: L'Harpy emana un fetore che rende Vulnerabile chiunque, tranne le arpie, si trovi entro distanza Prossima.
+f: Segna uno Stress perché l'Harpy voli in linea retta fino a un punto entro distanza Lontana e attacchi un bersaglio sul suo percorso. Se riesce, gli infligge 3d6 danni fisici.
+
+@ HARRIER
+d: Un combattente agile armato di giavellotti.
+m: Aggirare, tormentare, colpire e ritirarsi, guadagnarci
+e: Mimetismo +2
+a: Giavellotto
+f: Dopo un attacco standard, l'Harrier può spostarsi ovunque entro distanza Lontana.
+f: Quando una creatura si avvicina in Mischia per attaccare, prima del tiro d'attacco puoi segnare uno Stress per spostare l'Harrier ovunque entro distanza Ravvicinata e fargli attaccare quella creatura. Se riesce, le infligge 1d10+2 danni fisici.
+
+@ JAGGED KNIFE BANDIT
+d: Un criminale astuto, avvolto in un mantello, che porta uno dei coltelli simbolo della banda.
+m: Fuggire, guadagnarci, rubare, lanciare fumogeni
+e: Ladro +2
+a: Pugnali
+f: Il Jagged Knife Bandit si arrampica con la stessa facilità con cui corre.
+f: Quando il Jagged Knife Bandit mette a segno un attacco standard da sopra il bersaglio, infligge 1d10+1 danni fisici invece dei suoi danni standard.
+
+@ JAGGED KNIFE HEXER
+d: Un bandito armato di bastone, con un mantello ornato di amuleti magici, che tormenta i nemici con le maledizioni.
+m: Comandare, maledire, guadagnarci
+e: Conoscenze Magiche +2
+a: Bastone
+f: Scegli un bersaglio entro distanza Lontana e rendilo temporaneamente Hexed. Finché è Hexed, quando tira con Speranza puoi segnare uno Stress perché il tiro sia invece con Paura.
+f: Fai un attacco contro un massimo di tre bersagli entro distanza Prossima. Segna uno Stress per infliggere 2d6+3 danni magici ai bersagli colpiti.
+
+@ JAGGED KNIFE KNEEBREAKER
+d: Un attaccabrighe imponente che si porta dietro una grossa clava.
+m: Afferrare, intimidire, guadagnarci, rubare
+e: Ladro +2, Minacce Esplicite +3
+a: Clava
+f: Le creature Trattenute dal Jagged Knife Kneebreaker subiscono danni doppi dagli attacchi degli altri avversari.
+f: Fai un attacco contro un bersaglio in Mischia. Se riesce, il bersaglio non subisce danni ma è Trattenuto e Vulnerabile. Si libera da entrambe le condizioni con un tiro di Forza riuscito, oppure automaticamente se il Jagged Knife Kneebreaker subisce danni Maggiori o superiori.
+
+@ JAGGED KNIFE LACKEY
+d: Un ladro vestito in modo semplice, con piccoli pugnali e tanta voglia di mettersi in mostra.
+m: Fuggire, guadagnarci, lanciare fumogeni
+e: Ladro +2
+a: Pugnali
+f: =
+f: =
+
+@ JAGGED KNIFE LIEUTENANT
+d: Un bandito esperto, in un buon equipaggiamento di cuoio, con la voce decisa e lo sguardo astuto.
+m: Fare il prepotente, comandare, guadagnarci, mandare rinforzi
+e: Conoscenza del Posto +2
+a: Giavellotto
+f: Quando metti il Jagged Knife Lieutenant sotto i riflettori, segna uno Stress per metterci anche due alleati entro distanza Ravvicinata.
+f: Evoca tre Jagged Knife Lackey, che compaiono a distanza Lontana.
+f: Spendi una Paura per fare un attacco contro un bersaglio Vulnerabile entro distanza Ravvicinata. Se riesce, infligge 2d6+12 danni fisici e il bersaglio deve segnare uno Stress.
+f: =
+
+@ JAGGED KNIFE SHADOW
+d: Un furfante agile con un coltello micidiale, che usa la magia delle ombre per isolare i bersagli.
+m: Tendere agguati, nascondersi, dividere, guadagnarci
+e: Intrusione +3
+a: Pugnali
+f: Quando la Jagged Knife Shadow mette a segno un attacco standard con vantaggio, infligge 1d6+6 danni fisici invece dei suoi danni standard.
+f: La Jagged Knife Shadow diventa Nascosta fino a dopo il suo prossimo attacco. Gli attacchi fatti mentre è Nascosta grazie a questo privilegio hanno vantaggio.
+
+@ JAGGED KNIFE SNIPER
+d: Un bandito allampanato che colpisce da dietro un riparo con l'arco corto.
+m: Tendere agguati, nascondersi, guadagnarci, riposizionarsi
+e: Furtività +2
+a: Arco Corto
+f: Se il Jagged Knife Sniper è Nascosto quando mette a segno un attacco standard, infligge 1d10+4 danni fisici invece dei suoi danni standard.
+
+@ KELPIE
+d: Un mutaforma che vive nei fiumi e preferisce, in acqua e fuori, un'affascinante forma equina.
+m: Prendere una forma attraente o utile, annegare e divorare, attirare viaggiatori incauti
+e: Intrappolare +3, Leggere nel Pensiero +3
+a: Zoccoli
+f: Un PG deve segnare uno Stress per uscire dalla Mischia con il Kelpie.
+f: Dopo aver osservato una creatura o averci interagito per almeno cento battiti di cuore, il Kelpie sa quale forma fisica quella creatura troverebbe più piacevole o seducente.
+f: Segna uno Stress perché il Kelpie prenda la forma di qualsiasi creatura o oggetto più piccolo di un carro. Una creatura ha svantaggio ai tiri contro il Kelpie mentre il Kelpie ha una forma che lei trova piacevole o seducente.
+f: Spendi una Paura perché il Kelpie seduca un PG entro distanza Ravvicinata. Il PG deve riuscire in un tiro reazione di Istinto o diventare Ammaliato finché non subisce danni. Un PG Ammaliato vede il Kelpie come un amico o un alleato fidato e fa ciò che gli dice, a meno che non vada contro i suoi principi più profondi.
+
+@ MASQUE MUERTE
+d: L'anima furiosa di un perfido lottatore mascherato.
+m: Provocare, umiliare, scaldare il pubblico, inchiodare gli avversari al tappeto
+e: Lottatore +3, Esibizionista +3
+a: Colpo a Mano Aperta
+f: La Masque Muerte non può essere Trattenuta.
+f: Segna uno Stress per fare un attacco contro un PG entro distanza Ravvicinata. Se riesce, il bersaglio deve segnare uno Stress ed è temporaneamente Vulnerabile, mentre la Masque Muerte lo travolge con una raffica di insulti.
+f: Spendi una Paura perché la Masque Muerte faccia un suplex a un PG Trattenuto, infliggendogli 1d10+6 danni magici.
+f: Spendi una Paura perché la Masque Muerte si tolga per un istante la maschera, mostrando l'orribile volto che nasconde. Ogni PG entro distanza Ravvicinata deve riuscire in un tiro reazione di Presenza o segnare uno Stress.
+f: Quando la Masque Muerte infligge danni a un PG, puoi spendere una Paura perché compaia un lottatore spettrale che Inchioda il bersaglio finché non si libera con un tiro di Forza riuscito. Un bersaglio Inchiodato è Trattenuto e subisce 1d12 danni magici in più dagli attacchi della Masque Muerte.
+
+@ MECHANORB
+d: Una sfera a orologeria fluttuante, con arti telescopici, venuta da un regno di macchine e metallo.
+m: Coordinarsi, (s)montare, muoversi ad angolo retto, parlare in binario
+e: Macchine +2
+a: Ago
+f: La Mechanorb ha +1 alla Difficoltà per ogni altra Mechanorb entro distanza Ravvicinata.
+f: Riserva. Quando una Mechanorb fallisce un tiro d'attacco, aggiungi un gettone alla Riserva delle Mechanorb. Tutte le Mechanorb della scena hanno ai tiri d'attacco un bonus pari ai gettoni nella Riserva. Togli tutti i gettoni quando una Mechanorb subisce danni Gravi o viene sconfitta.
+
+@ MERCHANT
+d: Un commerciante ben vestito, con l'occhio attento al guadagno.
+m: Comprare a poco e vendere a tanto, creare domanda, gonfiare i prezzi, cercare il profitto
+e: Negoziatore Scaltro +3
+a: Clava
+f: Un PG che riesce in un tiro di Presenza contro il Merchant ottiene uno sconto sugli acquisti. Un PG che fallisce deve pagare di più e ha svantaggio ai successivi tiri di Presenza contro il Merchant.
+f: Quando un PG ottiene 14 o meno in un tiro di Presenza contro il Merchant, deve segnare uno Stress.
+
+@ MINOR CHAOS ELEMENTAL
+d: Una massa scintillante di magia incontrollabile.
+m: Confondere, destabilizzare, trasmutare
+a: Raffica Distorcente
+f: Il Minor Chaos Elemental è resistente ai danni magici.
+f: Segna un PF per costringere tutti i bersagli entro distanza Ravvicinata a segnare uno Stress e diventare Vulnerabili fino al loro prossimo riposo o finché non rimuovono un PF.
+f: Spendi una Paura per trasformare l'area entro distanza Prossima in un ambiente naturale diverso. Tutti i bersagli nell'area subiscono 2d6+3 danni magici diretti.
+f: Quando il Minor Chaos Elemental subisce danni da un attacco entro distanza Ravvicinata, infligge a chi lo ha attaccato danni pari alla metà di quelli ricevuti.
+f: =
+
+@ MINOR FIRE ELEMENTAL
+d: Una fiamma vivente grande come un falò.
+m: Accerchiare i nemici, ingrandirsi, intimidire, appiccare incendi
+a: Raffica Elementale
+f: =
+f: Segna uno Stress per scegliere un punto entro distanza Lontana. Il terreno entro distanza Prossima da quel punto prende subito fuoco: tutte le creature nell'area fanno un tiro reazione di Agilità. Chi fallisce subisce 2d8 danni magici dalle fiamme, chi riesce la metà.
+f: Spendi una Paura per esplodere in una deflagrazione di fuoco. Fai un attacco contro tutti i bersagli entro distanza Ravvicinata: quelli colpiti subiscono 1d8 danni magici e vengono scagliati fino a distanza Lontana.
+f: Tre volte per scena, quando il Minor Fire Elemental si sposta su oggetti molto infiammabili, può consumarli per rimuovere un PF o uno Stress.
+f: =
+
+@ MINOR DEMON
+d: Una creatura cremisi delle Cerchie Infere, divorata dalla rabbia contro tutti i mortali.
+m: Agire in modo imprevedibile, radunare i bersagli, godere del dolore, tormentare
+a: Artigli
+f: =
+f: Quando un PG ottiene un fallimento con Paura entro distanza Ravvicinata dal Minor Demon, perde una Speranza.
+f: Spendi una Paura per far piovere fuoco infernale entro distanza Lontana. Tutti i bersagli nell'area fanno un tiro reazione di Agilità: chi fallisce subisce 1d20+3 danni magici, chi riesce la metà.
+f: Prima di tirare i danni di un attacco del Minor Demon, puoi segnare uno Stress per avere al tiro di danno un bonus pari ai PF che il Minor Demon ha segnato in quel momento.
+f: =
+
+@ MINOR TREANT
+d: Un alberello che cammina e si solleva per difendere la sua foresta.
+m: Schiacciare, sopraffare, proteggere
+a: Ramo Artigliato
+f: =
+f: =
+
+@ MOUNTAIN TROLL
+d: Un orrendo gigante nato da un'enorme roccia. Indossa armature rubate e una cintura di teste mozzate o di teschi.
+m: Tendere agguati, ruggire, scagliare grossi massi, fracassare, calpestare
+e: Montagne +4
+a: Flagello di Teschi
+f: =
+f: Conto alla rovescia. Quando inizia il combattimento, attiva un conto alla rovescia con valore pari al numero di PG. Quando il Mountain Troll subisce danni, riduci la gravità di una soglia, poi fai scendere il conto alla rovescia. Quando si attiva, il Mountain Troll si evolve (vedi "Enraged Mountain Troll").
+f: Segna uno Stress per fare un attacco contro tutti i bersagli davanti al Mountain Troll entro distanza Prossima. I bersagli colpiti subiscono 2d8+2 danni fisici.
+f: Il Mountain Troll perde i privilegi "Stolen Armor" e "Flail Swipe" e ottiene +1 alla Difficoltà. Inoltre ottiene il privilegio "Double Swipe" e sostituisce il "Flagello di Teschi" con questo attacco standard: Fendente d'Artigli: Prossima | 1d10+3 fis.
+f: Spendi una Paura per spostarti fino a distanza Ravvicinata e fare due attacchi standard contro un bersaglio in Mischia. Se entrambi riescono, somma i danni; il bersaglio perde una Speranza.
+
+@ OCTOPUS
+d: Un mollusco acquatico dal corpo molle, con otto braccia piene di ventose e una dura mascella a becco.
+m: Strisciare sul fondale, mangiare pesci, spruzzare inchiostro per fuggire
+e: Destrezza +3, Acqua +3
+a: Becco
+f: Fai un tiro d'attacco contro un bersaglio entro distanza Ravvicinata. Se riesce, il bersaglio diventa Trattenuto e Vulnerabile finché non si libera con un tiro di Forza riuscito.
+f: Segna uno Stress perché l'Octopus spruzzi inchiostro. Sulla terraferma, l'inchiostro copre il terreno entro distanza Prossima: ogni creatura che attraversa l'area deve riuscire in un tiro reazione di Agilità o scivolare e cadere, restando Vulnerabile finché non esce dall'area. Sott'acqua crea invece una nube di oscurità che riempie un'area entro distanza Prossima e blocca la linea di vista.
+
+@ GREEN OOZE
+d: Un cumulo semovente di melma verde e traslucida.
+m: Mimetizzarsi, consumare e moltiplicarsi, avvicinarsi di soppiatto, avvolgere
+e: Mimetismo +3
+a: Appendice di Melma
+f: Quando metti la Green Ooze sotto i riflettori e non c'è un gettone sul suo profilo, non può ancora agire: metti un gettone sul profilo e descrivi che cosa si prepara a fare. Quando la metti sotto i riflettori e c'è un gettone, toglilo: ora può agire.
+f: Quando la Green Ooze mette a segno un attacco, il bersaglio deve segnare una Casella Armatura senza riceverne i benefici (può comunque usare l'armatura per ridurre i danni). Se non può, deve segnare 1 PF in più.
+f: Fai un attacco standard contro un bersaglio in Mischia. Se riesce, la Green Ooze lo avvolge e il bersaglio deve segnare 2 Stress; deve poi segnare uno Stress in più ogni volta che fa un tiro azione. Se la Green Ooze subisce danni Gravi, il bersaglio si libera.
+f: Quando la Green Ooze ha 3 o più PF segnati, puoi spendere una Paura per dividerla in due Tiny Green Ooze (senza PF né Stress segnati). Mettile subito entrambe sotto i riflettori.
+@ TINY GREEN OOZE
+d: Un piccolo cumulo semovente di melma verde e traslucida.
+m: Mimetizzarsi, avvicinarsi di soppiatto
+a: Appendice di Melma
+f: Quando la Tiny Green Ooze mette a segno un attacco, il bersaglio deve segnare una Casella Armatura senza riceverne i benefici (può comunque usare l'armatura per ridurre i danni). Se non può, deve segnare 1 PF in più.
+
+@ RED OOZE
+d: Un cumulo semovente di melma rossa, traslucida e infuocata.
+m: Mimetizzarsi, consumare e moltiplicarsi, incendiare, appiccare fuochi
+e: Mimetismo +3
+a: Appendice di Melma
+f: Con il suo movimento normale, la Red Ooze può spostarsi solo entro distanza Prossima. Dà fuoco a ogni oggetto infiammabile che tocca.
+f: Fai un attacco contro un bersaglio entro distanza Prossima. Se riesce, il bersaglio subisce 1d8 danni magici ed è Ignited finché non si spegne con un tiro di Astuzia riuscito (14). Un bersaglio Ignited subisce 1d4 danni magici quando fa un tiro azione.
+f: Quando la Red Ooze ha 3 o più PF segnati, puoi spendere una Paura per dividerla in due Tiny Red Ooze (senza PF né Stress segnati). Mettile subito entrambe sotto i riflettori.
+
+@ TINY RED OOZE
+d: Un piccolo cumulo semovente di melma rossa, traslucida e infuocata.
+m: Ardere, mimetizzarsi
+a: Appendice di Melma
+f: Quando una creatura in Mischia infligge danni alla Tiny Red Ooze, subisce 1d6 danni magici diretti.
+
+@ PANTHER
+d: Un grosso felino predatore che bracca la preda dall'ombra.
+m: Arrampicarsi sugli alberi, balzare, braccare
+e: Sensi Acuti +3, Muoversi Furtivo +3
+a: Zanne e Artigli
+f: Mentre è Nascosta, la Panther ha +2 ai tiri d'attacco.
+f: Segna uno Stress perché la Panther balzi in Mischia con un bersaglio entro distanza Lontana e lo attacchi. Se riesce, gli infligge 1d12+2 danni fisici.
+
+@ PETTY NOBLE
+d: Un aristocratico riccamente vestito e ingioiellato, traboccante di superbia.
+m: Abusare del potere, accumulare risorse, mobilitare i sottoposti
+e: Aristocratico +3
+a: Stocco
+f: Tutte le azioni sociali contro il Petty Noble, sulle sue terre, hanno svantaggio.
+f: Una volta per scena, segna uno Stress per evocare 1d4 Bladed Guard, che compaiono a distanza Lontana per far rispettare la volontà del Petty Noble.
+f: Spendi una Paura e scegli un PG come bersaglio. Il Petty Noble proclama che il bersaglio e i suoi alleati sono esiliati dal suo territorio. Finché sono in esilio, hanno svantaggio nelle situazioni sociali dentro i domini del Petty Noble.
+
+@ PHANTOM
+d: L'eco di un'anima perduta in forma di ombra ectoplasmatica.
+m: Creare zone di gelo, sfrecciare nell'aria, sussurrare presagi oscuri
+e: Inquietante +3
+a: Tocco Gelido
+f: Il Phantom ha resistenza ai danni fisici e può attraversare gli oggetti solidi.
+f: Un PG che va sotto i riflettori entro distanza Prossima dal Phantom deve riuscire in un tiro reazione di Presenza (10) o segnare uno Stress.
+f: Conto alla Rovescia (1d6). Quando il Phantom viene sconfitto, puoi spendere una Paura per attivare il conto alla rovescia, che scende quando un PG tira con Paura. Quando si attiva, rimuovi tutti i PF del Phantom e mettilo subito sotto i riflettori.
+
+@ PIRATE CAPTAIN
+d: Un lupo di mare carismatico con un cappello vistoso, impaziente di razziare e saccheggiare.
+m: Comandare, far camminare sulla tavola, saccheggiare, razziare
+e: Comandante +2, Marinaio +3
+a: Sciabola
+f: Quando il Pirate Captain segna 2 PF o meno per un attacco in Mischia, chi lo ha attaccato deve segnare uno Stress.
+f: Una volta per scena, segna uno Stress per evocare un gruppo di Pirate Raiders (Horde), che compare a distanza Lontana.
+f: Spendi una Paura per scegliere un bersaglio che abbia in Mischia tre o più pirati. Il Pirate Captain guida i pirati in un coro di minacce e promesse di una tomba in fondo al mare. Il bersaglio fa un tiro reazione di Presenza: se fallisce segna 1d4+1 Stress, se riesce ne segna uno.
+f: =
+
+@ PIRATE RAIDERS
+d: Canaglie di mare che si muovono in un branco devastatore.
+m: Fare gruppo, saccheggiare, razziare
+e: Marinaio +3
+a: Sciabola
+f: =
+f: Quando i Predoni segnano 2 PF o meno per un attacco in Mischia, chi li ha attaccati deve segnare uno Stress.
+
+@ PIRATE TOUGH
+d: Un pirata muscoloso e tatuato, con pugni grandi come meloni.
+m: Saccheggiare, razziare, fracassare, terrorizzare
+e: Marinaio +2
+a: Pugni Enormi
+f: Quando il Pirate Tough segna 2 PF o meno per un attacco in Mischia, chi lo ha attaccato deve segnare uno Stress.
+f: Fai un attacco contro un bersaglio entro distanza Prossima. Se riesce, segna uno Stress per spostarti in Mischia con il bersaglio, infliggergli 3d4 danni fisici e scagliarlo indietro fino a distanza Ravvicinata.
+
+@ POLTERGEIST
+d: Uno spirito maligno e traslucido che possiede gli oggetti inanimati.
+m: Far tremolare le candele, scuotere catene, far vibrare le finestre, sbattere la gente per la stanza
+e: Inquietante +3
+a: Oggetto Lanciato
+f: Il Poltergeist ha resistenza ai danni fisici. Segna uno Stress per spostarlo fino a distanza Ravvicinata attraverso oggetti solidi.
+f: Segna uno Stress perché il Poltergeist si insedi in un oggetto non magico che si trova tutto entro distanza Ravvicinata, avvolgendolo di un bagliore spettrale. La prossima volta che il Poltergeist dovrebbe subire danni, viene invece distrutto l'oggetto e il Poltergeist ne viene espulso.
+f: Spendi una Paura perché il Poltergeist risucchi in un vortice violento tutti gli oggetti non magici e non equipaggiati entro distanza Prossima. Ogni bersaglio nell'area fa un tiro reazione di Agilità: chi fallisce subisce 1d12+2 danni fisici, chi riesce la metà.
+
+@ RABBLE MAWB
+d: Palle di pelo, zampe e denti grandi come gatti, che girano in combriccole di una dozzina.
+m: Squittire e masticare, ammucchiarsi, rotolare
+e: Sottosuolo +2
+a: Morsicata
+f: =
+f: Quando la Rabble Mawb viene sconfitta, puoi spendere una Paura per riportarla in vita, rimuovendo tutti i PF e lo Stress. La Rabble Mawb ha a tutti i tiri un bonus pari al numero di volte in cui ha usato questo privilegio.
+
+@ REDCAP BITERS
+d: Una truppa di creature fatate grandi come un pugno, con denti aguzzi come aghi e berretti rossi a cono sigillati sulla testa con la cera di candela.
+m: Abbattere i nemici, festeggiare piccole vittorie, ridacchiare e squittire, correre dentro i muri
+e: Angoli e Fessure +3
+a: Digrignare
+f: =
+f: Un PG deve segnare uno Stress per uscire dalla Mischia con i Redcap Biters.
+
+@ REDCAP BREAKER
+d: Una grossa creatura fatata, brutale, con un berretto rosso a cono sigillato sulla testa con la cera di candela.
+m: Battersi il petto e ruggire, sballottare i nemici come bambole, gettarsi avanti alla cieca
+e: Ossa +2
+a: Mazzuolo di Legno
+f: Segna uno Stress per fare un attacco contro un bersaglio in Mischia. Se riesce, infligge 3d4+10 danni fisici. Un bersaglio che segna PF per questo attacco è Trattenuto finché non rimuove un PF.
+f: Quando il Redcap Breaker mette a segno un attacco standard, puoi spendere una Paura per rendere il bersaglio temporaneamente Vulnerabile.
+
+@ REDCAP BUTCHER
+d: Una creatura fatata grande come un halfling, che fa a pezzi le vittime con un assortimento di lame. Porta un berretto rosso a cono sigillato sulla testa con la cera di candela.
+m: Sogghignare in modo inquietante, tagliare e squarciare, sgattaiolare
+e: Sgusciare +2
+a: Mannaia
+f: Segna uno Stress per fare un attacco standard contro un massimo di tre bersagli. Per ogni bersaglio che segna PF, ottieni una Paura.
+f: Segna uno Stress per fare un attacco standard contro un bersaglio entro distanza Lontana. Se il Redcap Butcher è Nascosto, attacca con vantaggio.
+
+@ REDCAP CANDLEMAKER
+d: Un capo di setta pallido ed emaciato, con un berretto rosso a cono sigillato sulla testa con la cera di candela. Impugna una lunga asta con in cima una candela fatta con la mano di un criminale impiccato.
+m: Proiettare lunghe ombre, stare fuori dalla mischia, mostrare loro la luce
+e: Vigilanza +3
+a: Candeliere Ardente
+f: Quando il Redcap Candlemaker compare, metti 5 gettoni su questo profilo. Togline uno ogni volta che il Redcap Candlemaker segna un PF. Finché sul profilo c'è almeno un gettone, il Redcap Candlemaker è Nascosto.
+f: La luce dell'Hand of Glory del Redcap Candlemaker accende la sete di sangue dei suoi alleati. Finché sul profilo c'è almeno un gettone, ogni avversario del Cappuccio Rosso entro distanza Ravvicinata ha +1 ai tiri di danno.
+f: Spendi un gettone da questo profilo. Il Redcap Candlemaker evoca una palla di fuoco su un gruppo di PG entro distanza Lontana. Ogni bersaglio fa un tiro reazione di Agilità: chi fallisce subisce 2d10 danni magici, chi riesce la metà.
+
+@ REDCAP SKINNER
+d: Una creatura fatata grande come un gatto, armata di rasoio e con un berretto rosso a cono sigillato sulla testa con la cera di candela.
+m: Scarnificare, ridacchiare, raschiare, affettare
+e: Lavorare il Cuoio +3
+a: Rasoio
+f: =
+f: Quando un PG fallisce un tiro, subisce 1 danno fisico per ogni Redcap Skinner in Mischia con lui. Somma questi danni.
+f: =
+
+@ RUGARU
+d: Un umanoide dalla testa di lupo, maledetto dagli dèi a vagare per le paludi in cerca di sangue.
+m: Bestemmiare, puntare alla gola, braccare, terrorizzare
+e: Paludi +3
+a: Fauci Scattanti
+f: =
+f: Al chiaro di luna, il Rugaru ha +2 alla Difficoltà.
+f: Quando un PG segna PF per l'attacco standard del Rugaru, metti un gettone su questo profilo. Il Rugaru ha ai tiri d'attacco un bonus pari ai gettoni sul profilo. Togli tutti i gettoni quando il Rugaru subisce danni Gravi.
+f: Segna uno Stress per costringere ogni PG entro distanza Lontana a fare un tiro reazione di Presenza (15). Chi fallisce perde una Speranza, e tu ottieni una Paura per ogni Speranza persa. Un PG senza Speranza deve invece segnare uno Stress e diventa Vulnerabile finché non tira con Speranza.
+f: Segna uno Stress per fare un attacco contro un bersaglio in Mischia. Se riesce, infligge 1d12+2 danni fisici diretti.
+
+@ SAWTOOTHED GILLBEAST
+d: Una tozza creatura pesce con file di denti affilati come rasoi.
+m: Arrampicarsi sulla riva, colpire e scappare, sbirciare dal pelo dell'acqua
+e: Acquatico +2
+a: Armi Fradice
+f: Segna uno Stress per attaccare un bersaglio in Mischia. Se riesce, il bersaglio subisce 1d12 danni fisici e deve segnare una Casella Armatura senza riceverne i benefici (può comunque usare l'armatura per ridurre i danni).
+f: Quando una creatura segna PF, puoi spendere una Paura per mettere sotto i riflettori tutte le Sawtoothed Gillbeast entro distanza Prossima da lei. Si spostano in Mischia con la creatura e fanno ciascuna un attacco standard contro di lei. Se più attacchi riescono, somma i danni.
+f: Quando la Sawtoothed Gillbeast dovrebbe segnare PF, tira un d6. Con 6 puoi invece segnare uno Stress.
+
+@ SELLSWORD
+d: Un mercenario armato che tenta la fortuna.
+m: Caricare, lacerare, sopraffare, guadagnarci
+a: Spada Lunga
+f: =
+f: =
+
+@ SKELETON ARCHER
+d: Uno scheletro fragile con arco corto e frecce.
+m: Trafiggere i bersagli distratti, fingersi morto, rubare la pelle
+a: Arco Corto
+f: Quando due o più avversari sono entro distanza Prossima da una creatura, tutti i danni che lo Skeleton Archer le infligge raddoppiano.
+f: Fai un attacco contro un bersaglio Vulnerabile entro distanza Lontana. Se riesce, segna uno Stress per infliggergli 3d4+8 danni fisici.
+
+@ SKELETON DREDGE
+d: Un mucchio di ossa che sferraglia.
+m: Andare in pezzi, sopraffare, fingersi morto, rubare la pelle
+a: Artigli d'Osso
+f: =
+f: =
+
+@ SKELETON KNIGHT
+d: Un grosso scheletro in armatura, con una lama enorme.
+m: Abbattere i vivi, rubare la pelle, seminare distruzione
+a: Spadone Arrugginito
+f: Quando lo Skeleton Knight mette a segno un attacco, tutti i PG entro distanza Ravvicinata perdono una Speranza e tu ottieni una Paura.
+f: Segna uno Stress per fare un attacco contro tutti i bersagli entro distanza Prossima. Quelli colpiti subiscono 1d8+2 danni fisici e devono segnare uno Stress.
+f: Quando lo Skeleton Knight viene sconfitto, fa un attacco contro un bersaglio entro distanza Prossima (di preferenza la creatura che lo ha ucciso). Se riesce, il bersaglio subisce 1d4+8 danni fisici e perde 1d4 Speranze.
+
+@ SKELETON WARRIOR
+d: Uno scheletro coperto di terra, armato di una lama arrugginita.
+m: Fingersi morto, fare gruppo, rubare la pelle
+a: Spada
+f: Lo Skeleton Warrior è resistente ai danni fisici.
+f: Quando lo Skeleton Warrior viene sconfitto, puoi metterlo sotto i riflettori e tirare un d6. Con 6, se sul campo di battaglia ci sono altri avversari, lo Skeleton Warrior si ricompone senza PF segnati.
+
+@ SOUL-SHATTERED MAGE
+d: Un incantatore con la psiche spezzata da conoscenze che era meglio lasciare nascoste.
+m: Farfugliare in una lingua sconosciuta, ridere in modo inquietante, usare un potere fuori controllo
+e: Conoscenze Proibite +2
+a: Bastone d'Assenzio
+f: =
+f: Segna uno Stress e tira un d6. Il Soul-Shattered Mage usa la mossa corrispondente. **1–2: Squarcio Dimensionale.** Scegli un bersaglio entro distanza Lontana: si teletrasporta in un punto a tua scelta entro distanza Ravvicinata dalla sua posizione e subisce 2d6 danni magici diretti mentre corpo e mente si ricompongono. **3–4: Dilatazione Temporale.** Scegli un gruppo di PG entro distanza Lontana: ogni bersaglio è Rallentato finché non tira con Speranza. Un bersaglio Rallentato è Vulnerabile e deve segnare uno Stress quando si muove. **5–6: Visioni Dissonanti.** Fai un attacco contro un massimo di tre bersagli entro distanza Ravvicinata: quelli colpiti subiscono 2d8 danni magici diretti.
+f: Quando il Soul-Shattered Mage segna PF, tira tanti d6 quanti sono gli Stress che ha segnato. Il Soul-Shattered Mage infligge danni magici diretti pari al totale a tutti i PG entro distanza Prossima.
+
+@ SPELLBLADE
+d: Un mercenario che unisce scherma e magia con effetti letali.
+m: Fulminare, comandare, resistere
+e: Conoscenze Magiche +2
+a: Spada Lunga Potenziata
+f: I danni dell'attacco standard dello Spellblade contano sia come fisici sia come magici.
+f: Segna uno Stress e scegli un gruppo entro distanza Lontana. Tutti i bersagli devono riuscire in un tiro reazione di Agilità o subire 1d8+2 danni magici. Ottieni una Paura per ogni bersaglio che segna PF per questo attacco.
+f: Spendi 2 Paure per mettere sotto i riflettori fino a cinque alleati entro distanza Lontana.
+f: =
+
+@ SPELLBOUND ARMOR
+d: Un'armatura completa vuota, circondata da un tenue alone di luce spettrale.
+m: Sferragliare rumorosamente, muoversi come un congegno a orologeria, osservare in silenzio
+e: Guardiano +2
+a: Spadone a Due Mani
+f: La Spellbound Armor non può essere costretta a segnare Stress: quando un effetto glielo farebbe segnare, ignora quella parte dell'effetto.
+f: Una volta per scena, quando la Spellbound Armor viene sconfitta, puoi spendere una Paura per riattivarla. Rimuovi 2 PF e mettila subito sotto i riflettori.
+
+@ SWARM OF RATS
+d: Una massa frenetica di roditori comuni che si muove come un'unica onda affamata.
+m: Divorare, oscurare, sciamare
+a: Artigli
+f: =
+f: Tutti i bersagli in Mischia con lo Swarm of Rats hanno svantaggio agli attacchi contro bersagli diversi dallo Swarm of Rats.
+
+@ SYLVAN SOLDIER
+d: Un guerriero fatato con un'armatura di foglie e corteccia.
+m: Tendere agguati, nascondersi, sopraffare, proteggere, seguire le tracce
+e: Seguire Tracce +2
+a: Falce
+f: Se lo Sylvan Soldier fa un attacco standard e un altro Sylvan Soldier è in Mischia con il bersaglio, infligge 1d8+5 danni fisici invece dei suoi danni standard.
+f: Spendi una Paura per abbattere un albero entro distanza Ravvicinata. Una creatura colpita dall'albero deve riuscire in un tiro reazione di Agilità (15) o subire 1d10 danni fisici.
+f: Quando lo Sylvan Soldier mette a segno un attacco, puoi segnare uno Stress perché diventi Nascosto fino al suo prossimo attacco o finché un PG non lo trova con un tiro di Istinto riuscito (14).
+
+@ TANGLE BRAMBLE SWARM
+d: Un ammasso di cespugli rotolanti animati che bevono sangue, ognuno grande come una grossa zucca.
+m: Digerire, avviluppare, immobilizzare
+e: Mimetismo +2
+a: Spine
+f: =
+f: Segna uno Stress per infliggere 2d6+8 danni fisici diretti a un bersaglio con 3 o più gettoni rovo.
+f: Quando il Tangle Bramble Swarm mette a segno un attacco, dai al bersaglio un gettone rovo. Un bersaglio con gettoni rovo è Trattenuto; con 3 o più è anche Vulnerabile. Tutti i gettoni rovo si tolgono riuscendo in un tiro di Astuzia (12 + il numero di gettoni rovo) o infliggendo al Tangle Bramble Swarm danni Maggiori o superiori. Se i gettoni vengono tolti con un tiro di Astuzia, in Mischia compaiono tanti Minion Tangle Bramble quanti sono i gettoni tolti.
+
+@ TANGLE BRAMBLE
+d: Un cespuglio rotolante animato che beve sangue.
+m: Unirsi, prosciugare, avviluppare
+a: Spine
+f: =
+f: =
+f: Quando un attacco del Tangle Bramble fa segnare PF a un bersaglio e ci sono tre o più Tangle Bramble entro distanza Ravvicinata, puoi unirli in un Tangle Bramble Swarm (Horde). I PF dello Swarm sono pari al numero di Tangle Bramble uniti.
+
+@ VIPER
+d: Un piccolo serpente che avvelena la preda con zanne mobili.
+m: Restare in agguato, strisciare, colpire
+e: Rasoterra +4
+a: Morso
+f: =
+f: Quando la Viper mette a segno un attacco standard, il bersaglio diventa temporaneamente Avvelenato. Un bersaglio Avvelenato deve segnare uno Stress ogni volta che fa un tiro azione.
+f: =
+
+@ WAXWORK CREATION
+d: Un costrutto di cera di candela alto tre metri, semisolido (e semisenziente).
+m: Avanzare minaccioso, gemere per il dolore della non vita, soffocare
+e: Gigantesca +2
+a: Pugni
+f: =
+f: La Waxwork Creation non subisce danni extra dagli attacchi che ottengono un successo critico contro di lei.
+f: Segna uno Stress perché la Waxwork Creation lanci una palla di cera contro un bersaglio entro distanza Lontana. Fai un attacco contro il bersaglio: se riesce, subisce 1d12+2 danni fisici e diventa Trattenuto finché non riesce in un tiro di Forza (15).
+f: Quando un PG in Mischia con la Waxwork Creation la attacca con un'arma, tira un d6. Con 5 o più l'arma resta incastrata nella Waxwork Creation e si può estrarre solo con un tiro di Forza riuscito (15).
+f: Quando la Waxwork Creation mette a segno un attacco standard contro un bersaglio in Mischia, puoi spendere una Paura per Intrappolarlo nel suo corpo di cera. Un bersaglio Intrappolato è Trattenuto e, ogni volta che la Waxwork Creation va sotto i riflettori, deve segnare uno Stress e muoversi con lei. Si libera quando la Waxwork Creation subisce danni Maggiori o superiori.
+
+@ WEAPONMASTER
+d: Un maestro d'armi che impugna una spada grande il doppio di lui.
+m: Agire per primo, puntare al più debole, intimidire
+a: Claymore
+f: Fai un attacco standard contro un bersaglio. Se riesce, segna uno Stress per Provocarlo fino al suo prossimo attacco riuscito. La prossima volta che il bersaglio Provocato attacca, ha svantaggio contro bersagli diversi dal Weaponmaster.
+f: Una volta per scena, spendi una Paura per rimuovere 2 PF e 2 Stress.
+f: =
+
+@ WILL-O’-THE-WISPS
+d: Sfere di luce fatata dai colori cangianti, che fluttuano pigre.
+m: Abbagliare e distrarre, disorientare, sviare
+e: Oscurità +3
+a: Lampo
+f: =
+f: I Will-o’-the-Wisps pulsano e danzano in motivi ipnotici e cangianti che incantano chiunque li guardi. Tutti i bersagli entro distanza Prossima dai Will-o’-the-Wisps sono Vulnerabili.
+f: Spendi una Paura perché i Will-o’-the-Wisps traccino nell'aria scie di luce ad anello, lasciando immagini residue che chiedono di essere decifrate. Ogni PG entro distanza Lontana deve riuscire in un tiro reazione di Istinto (13) o segnare uno Stress e avanzare fino a distanza Ravvicinata verso i Will-o’-the-Wisps.
+
+@ YOUNG DRYAD
+d: Una creatura arborea dai modi imperiosi, alla guida delle difese della sua foresta.
+m: Comandare, nutrire, potare gli indesiderati
+e: Comando +3
+a: Falce
+f: Segna uno Stress per mettere sotto i riflettori 1d4 alleati che hanno entro portata un bersaglio attaccabile senza muoversi. Se riescono, i loro attacchi infliggono metà dei danni.
+f: Spendi una Paura per far crescere una gabbia intorno a un bersaglio entro distanza Prossima e renderlo Trattenuto finché non si libera con un tiro di Forza riuscito. Una creatura che fa un tiro azione contro la gabbia deve segnare uno Stress.
+f: =
+
+@ YUFO
+d: Una grossa creatura interdimensionale simile a una medusa, che entra ed esce dal flusso del tempo.
+m: Scambiare informazioni sulle linee temporali possibili, nutrirsi di emozioni intense, osservare dall'ombra
+e: Segreti +3, Stranezza Fluttuante +3
+a: Frustata di Tentacolo
+f: Lo Yufo comunica con la mente con le creature entro distanza Remota.
+f: Lo Yufo è immune alle capacità e ai privilegi che influenzerebbero o modificherebbero i suoi pensieri o le sue emozioni.
+f: Spendi una Paura e scegli fino a tre bersagli entro distanza Ravvicinata. Ogni bersaglio deve riuscire in un tiro reazione di Istinto o perdere la sincronia con la realtà, con svantaggio ai tiri di Istinto finché non usa una mossa di interludio per ancorare la mente al presente.
+f: Quando lo Yufo mette a segno un attacco standard, puoi segnare uno Stress perché trasudi dalla pelle un acido entropico: il bersaglio ha −2 alle soglie di danno finché non usa una mossa di interludio per riparare l'armatura.
+
+@ BRAWNY ZOMBIE
+d: Un grosso cadavere, gonfio di putrefazione e furioso.
+m: Schiacciare, distruggere, scagliare detriti, sbattere a terra
+e: Danni Collaterali +2, Lanciare +4
+a: Schianto
+f: Quando metti il Brawny Zombie sotto i riflettori e non c'è un gettone sul suo profilo, non può ancora agire: metti un gettone sul profilo e descrivi che cosa si prepara a fare. Quando lo metti sotto i riflettori e c'è un gettone, toglilo: ora può agire.
+f: Fai un attacco standard con vantaggio contro un bersaglio che il Brawny Zombie tiene Trattenuto. Se riesce, l'attacco infligge danni diretti.
+f: Quando il Brawny Zombie mette a segno un attacco standard, puoi segnare uno Stress per rendere il bersaglio temporaneamente Trattenuto e costringerlo a segnare 2 Stress.
+
+@ PATCHWORK ZOMBIE HULK
+d: Un'imponente massa di cadaveri che si muove come un corpo solo, con arti grossi come busti e pugni grandi come un halfling adulto.
+m: Assorbire cadaveri, menare colpi a casaccio, avere fame, terrorizzare
+e: Intimidire +2, Fare a Pezzi +2
+a: Troppe Braccia
+f: Quando il Patchwork Zombie Hulk subisce danni Maggiori o superiori, segna 1 PF in più.
+f: Quando il Patchwork Zombie Hulk fa un attacco standard, può attaccare tutti i bersagli entro distanza Prossima.
+f: Quando è entro distanza Prossima da un cadavere, il Patchwork Zombie Hulk può inglobarlo, rimuovendo un PF e uno Stress.
+f: Segna uno Stress per costringere tutti i PG entro distanza Lontana a fare un tiro reazione di Presenza (13). Chi fallisce perde una Speranza, e tu ottieni una Paura per ciascuno; chi riesce deve segnare uno Stress.
+
+@ ROTTED ZOMBIE
+d: Un cadavere in decomposizione che si trascina verso la preda.
+m: Mangiare carne, avere fame, sbranare, circondare
+a: Morso
+f: =
+f: =
+
+@ SHAMBLING ZOMBIE
+d: Un cadavere animato che si muove barcollando, spinto solo dalla fame.
+m: Divorare, avere fame, accerchiare il nemico, lacerare la carne
+a: Morso
+f: Quando lo Shambling Zombie è in Mischia con una creatura e almeno un altro Shambling Zombie è entro distanza Ravvicinata, tutti gli attacchi contro quella creatura hanno vantaggio.
+f: I bersagli che segnano PF per gli attacchi dello Shambling Zombie devono segnare anche uno Stress.
+
+@ ZOMBIE PACK
+d: Un gruppo di cadaveri barcollanti che si muovono insieme d'istinto.
+m: Divorare carne, avere fame, sbranare
+a: Morso
+f: =
+f: Quando gli Zombi segnano PF per un attacco in Mischia, puoi segnare uno Stress per fare un attacco standard contro chi li ha attaccati.

@@ -1,0 +1,700 @@
+@ ARCHER SQUADRON
+d: Un gruppo di arcieri addestrati, armati di archi enormi.
+m: Restare uniti, sopravvivere, tirare a raffica
+a: Arco Lungo
+f: =
+f: Spendi una Paura per scegliere un punto entro distanza Lontana. Fai un attacco con vantaggio contro tutti i bersagli entro distanza Ravvicinata da quel punto. I bersagli colpiti dall'Archer Squadron subiscono 1d10+4 danni fisici.
+f: Segna uno Stress per scegliere un punto entro distanza Lontana. Fino al prossimo tiro con Paura, una creatura che si muove entro distanza Ravvicinata da quel punto deve fare un tiro reazione di Agilità: se fallisce subisce 2d6+3 danni fisici, se riesce subisce metà dei danni.
+
+@ APPRENTICE ASSASSIN
+d: Un giovane allievo che non vede l'ora di mettersi alla prova.
+m: Agire d'impulso, uccidere, dimostrare il proprio valore, mettersi in mostra
+e: Intrusione +2
+a: Pugnale da Lancio
+f: =
+f: =
+
+@ ASSASSIN POISONER
+d: Un furfante astuto, esperto sia di veleni sia di agguati.
+m: Anticipare le mosse, farsi pagare, uccidere, contaminare cibo e acqua
+e: Intrusione +2
+a: Pugnale da Lancio Avvelenato
+f: I bersagli che segnano PF per gli attacchi dell'Assassin Poisoner sono Vulnerabili finché non rimuovono un PF.
+f: L'Assassin Poisoner ha vantaggio agli attacchi mentre è Nascosto.
+f: Lancia una bomba fumogena che riempie di fumo l'aria entro distanza Ravvicinata, Stordendo tutti i bersagli nell'area. Un bersaglio Stordito ha svantaggio al suo prossimo tiro azione, poi la condizione si rimuove.
+
+@ MASTER ASSASSIN
+d: Un assassino navigato, dalla voce minacciosa e dalla lama letale.
+m: Tendere agguati, uscirne vivo, uccidere, prepararsi a ogni evenienza
+e: Comando +3, Intrusione +3
+a: Pugnale Seghettato
+f: Mentre è Nascosto, l'Assassin infligge danni diretti.
+f: Segna uno Stress per mettere sotto i riflettori tanti altri Assassin quanti sono gli Stress non segnati dell'Assassin.
+f: Quando l'Assassin riesce in un attacco standard contro un bersaglio Vulnerabile, puoi spendere una Paura per infliggere danni Gravi invece dei suoi danni standard.
+f: =
+
+@ BANSHEE
+d: Uno spirito fatato corrotto che infesta la notte, in forma di spettro esile avvolto in un abito di garza luminosa.
+m: Tendere agguati da dentro gli oggetti solidi, spaventare a morte, piangere la vita e la bellezza perdute, urlare minacciosa
+e: Vanitosa +3, Collerica +3
+a: Unghie
+f: La Banshee ha resistenza ai danni fisici. Segna uno Stress per muoversi fino a distanza Ravvicinata attraverso gli oggetti solidi.
+f: Quando la Banshee riesce in un attacco, tutti i PG entro distanza Ravvicinata perdono una Speranza e tu ottieni una Paura.
+f: Fino a tre volte per scena, spendi una Paura perché la Banshee si teletrasporti fino a distanza Remota e spaventi un PG in Mischia. Il PG segna 1d4 Stress; se questo gli fa segnare PF, perde anche una Speranza.
+f: Segna uno Stress perché la Banshee lanci un grido lugubre di dolore e angoscia. Ogni PG entro distanza Ravvicinata fa un tiro reazione di Presenza: chi riesce subisce 1d12+1 danni magici; chi fallisce subisce il doppio dei danni e viene scagliato indietro fino a distanza Ravvicinata.
+
+@ BASILISK
+d: Un varano a sei zampe con la testa di avvoltoio, la spina dorsale coperta di aculei e uno sguardo che pietrifica.
+m: Muoversi lento e costante, gustarsi le prede pietrificate, trasformare tutti in pietra, osservare e attendere
+a: Fauci e Artigli
+f: Spendi una Paura per costringere un PG entro distanza Lontana a fare un tiro reazione di Istinto. Se riesce, segna uno Stress. Se fallisce, diventa Irrigidito; se è già Irrigidito, diventa Pietrificato. Un PG Irrigidito deve segnare uno Stress ogni volta che agisce, finché non fa un riposo o il Basilisk non viene sconfitto. Un PG Pietrificato non può agire; la condizione si rimuove solo spalmando sul bersaglio la saliva del Basilisk.
+f: Segna uno Stress perché il Basilisk azzanni un PG Pietrificato in Mischia. Il bersaglio deve fare una mossa finale.
+
+@ BATTLE BOX
+d: Un costrutto a forma di cubo, con una runa diversa su ognuna delle sei facce.
+m: Cambiare tattica, travolgere i nemici, attendere camuffato
+e: Camuffamento +2
+a: Schianto
+f: =
+f: Segna uno Stress e tira un d6. La Battle Box usa la mossa corrispondente: ¶ 1. **Raggio di Mana.** La Battle Box spara un raggio rovente. Fai un attacco contro un bersaglio entro distanza Lontana; se riesce, infliggi 2d10+2 danni magici. ¶ 2. **Getti di Fuoco.** La Battle Box schizza in aria girando su sé stessa e sputando getti di fiamme. Fai un attacco contro tutti i bersagli entro distanza Ravvicinata; quelli colpiti subiscono 2d8 danni fisici. ¶ 3. **Trample.** La Battle Box sfreccia qua e là senza controllo. Fai un attacco contro tutti i PG entro distanza Ravvicinata; quelli colpiti subiscono 1d6+5 danni fisici e sono Vulnerabili fino al loro prossimo tiro con Speranza. ¶ 4. **Gas Elettrico.** La Battle Box spruzza un gas argenteo che crepita di fulmini. Tutti i bersagli entro distanza Ravvicinata devono riuscire in un tiro reazione di Astuzia o segnare 3 Stress. ¶ 5. **Schiocco Stordente.** La Battle Box salta e sbatte le facce tra loro, provocando un piccolo boato. Tutti i bersagli entro distanza Prossima devono riuscire in un tiro reazione di Forza o diventare Vulnerabili finché il cubo non viene sconfitto. ¶ 6. **Ronzio Psionico.** La Battle Box libera uno sciame di api meccaniche, il cui ronzio scuote le menti mortali. Tutti i bersagli entro distanza Ravvicinata devono riuscire in un tiro reazione di Presenza o subire 2d4+9 danni magici diretti.
+f: Prima di tirare i danni di un attacco della Battle Box, puoi segnare uno Stress per aggiungere un d6 al tiro dei danni. Inoltre ottieni una Paura.
+f: Quando la Battle Box segna il suo ultimo PF, la magia che la alimenta erompe in un'esplosione di forza. Tutti i bersagli entro distanza Ravvicinata devono riuscire in un tiro reazione di Istinto o subire 2d8+1 danni magici.
+
+@ BERSERKER ALPHA
+d: Un comandante veterano che beve elisir magici per trasformarsi in bestia e guidare il branco a caccia.
+m: Abbracciare la trasformazione, ululare alla luna, guidare il branco, inseguire i nemici
+e: Caccia +3, Sensi Acuti +2
+a: Zanne e Artigli
+f: L'Alfa ha +1 ai tiri d'attacco per ogni alleato entro distanza Prossima dal bersaglio del suo attacco.
+f: Una volta per scena, spendi una Paura perché ogni alleato entro distanza Ravvicinata dall'Alfa rimuova un PF e uno Stress.
+f: La prima volta in una scena che l'Alfa segna il suo ultimo Stress, ottiene +6 ai tiri dei danni.
+
+@ BERSERKER INITIATE
+d: Un guerriero furioso che beve intrugli rituali per dare al proprio corpo tratti di una bestia predatrice.
+m: Coordinarsi con il branco, danzare intorno al fuoco, ululare alla luna
+e: Caccia +3
+a: Zanne e Artigli
+f: L'Iniziato ha +1 ai tiri d'attacco per ogni alleato entro distanza Prossima dal bersaglio del suo attacco.
+f: La prima volta in una scena che l'Iniziato segna il suo ultimo Stress, ottiene +4 ai tiri dei danni.
+
+@ CENTAUR WARDEN
+d: Un guardiano per metà umano e per metà cavallo, che pattuglia i confini di terre idilliache, non ancora toccate dalla civiltà.
+m: Vivere in armonia con la natura, proteggere le terre selvagge, usare la mobilità e la distanza per scacciare gli intrusi
+e: Natura +2, Filosofia +2
+a: Arco Ricurvo
+f: Quando il Guardiano fa un attacco standard contro un bersaglio in Mischia con uno o più dei suoi alleati, ottiene +2 al tiro d'attacco.
+f: Segna uno Stress per fare un attacco standard. Il Guardiano ha vantaggio al tiro d'attacco e ottiene un successo critico con 19–20.
+f: Spendi una Paura perché il Guardiano galoppi in linea retta fino a distanza Lontana. Ogni bersaglio sul suo percorso fa un tiro reazione di Agilità: chi riesce subisce 1d6+2 danni fisici; chi fallisce subisce il doppio dei danni e deve segnare uno Stress.
+f: Quando il Guardiano fa un attacco standard, puoi segnare quanti Stress vuoi per colpire altrettante creature in più entro portata.
+
+@ CHAOS SKULL
+d: Un teschio umanoide fluttuante, animato da una magia scintillante.
+m: Ridacchiare, consumare la magia, servire il proprio creatore
+a: Raffica di Energia
+f: Il Chaos Skull fluttua a qualche spanna da terra e non può essere Trattenuto.
+f: Il Chaos Skull ha resistenza ai danni magici.
+f: Segna uno Stress per fare un attacco contro tutti i bersagli entro distanza Ravvicinata. I bersagli colpiti subiscono 2d6+4 danni magici.
+f: Spendi una Paura per fare un attacco contro un PG con un Tratto da Incantatore entro distanza Prossima. Se riesce, il bersaglio segna 1d4 Stress e il Chaos Skull rimuove altrettanti Stress; inoltre il Chaos Skull può tornare subito sotto i riflettori.
+
+@ CHICKEN-FOOT HUT
+d: Un'alta baracca di legno che si sposta su gigantesche zampe di gallina.
+m: Artigliare, proteggere il padrone, correre e saltare, travolgere
+e: Foreste +2
+a: Zampe Artigliate
+f: Quando è sotto i riflettori, il Chicken-Foot Hut può muoversi fino a distanza Lontana.
+f: Segna uno Stress per fare due attacchi standard. Se entrambi riescono contro lo stesso bersaglio, somma i danni.
+f: Quando il Chicken-Foot Hut riesce in un attacco standard, puoi segnare uno Stress per rendere il bersaglio temporaneamente Trattenuto. Quando il Chicken-Foot Hut si muove, si trascina dietro il bersaglio Trattenuto.
+
+@ CONSCRIPT
+d: Un civile malamente addestrato, costretto ad andare in guerra.
+m: Eseguire gli ordini, attaccare in gruppo, sopravvivere
+a: Lance
+f: =
+f: =
+
+@ COURTESAN
+d: Un manipolatore consumato, maestro delle arti sociali.
+m: Sedurre, manovrare, assicurarsi protettori
+e: Manipolazione +3, Vita Mondana +3
+a: Pugnale
+f: Quando un PG entro distanza Ravvicinata fa un tiro di Presenza, puoi segnare uno Stress per lanciargli un'occhiata sulle conseguenze. Se il bersaglio fallisce, deve segnare 2 Stress ed è Vulnerabile fino alla fine della scena o finché non riesce in un'azione sociale contro il Courtesan. Se riesce, deve segnare uno Stress.
+
+@ CULT ADEPT
+d: Un mago esperto che padroneggia ombra e paura.
+m: Ingraziarsi i superiori, ostacolare i nemici, scoprire conoscenze
+e: Sapere dei Caduti +2, Rituali +2
+a: Verga Runica
+f: Spendi una Paura per fare un attacco standard contro un bersaglio entro portata. Se riesce, il bersaglio deve segnare uno Stress.
+f: Segna uno Stress per avvolgere un alleato entro distanza Ravvicinata in un sudario di Protezione, finché il Cult Adept non segna il suo ultimo PF. Un bersaglio Protetto ha resistenza a tutti i danni.
+f: Spendi una Paura e scegli un punto entro distanza Lontana. Tutti i bersagli entro distanza Ravvicinata da quel punto sono Trattenuti da catene di fumo finché non si liberano con un tiro di Forza o di Istinto riuscito. Un bersaglio Trattenuto da questo privilegio deve spendere una Speranza per fare un tiro azione.
+f: Due volte per scena, quando un PG ottiene un fallimento con Paura, rimuovi uno Stress.
+
+@ CULT FANG
+d: Un assassino di professione diventato cultista.
+m: Catturare vittime sacrificali, isolare le prede, salire di grado
+a: Coltellaccio
+f: La Cult Fang può arrampicarsi e camminare sulle superfici verticali. Segna uno Stress per spostarsi da un'ombra a un'altra entro distanza Lontana.
+f: Segna uno Stress per costringere un bersaglio in Mischia a fare un tiro reazione di Istinto. Se fallisce, deve segnare 2 Stress e viene teletrasportato con la Cult Fang in un'ombra entro distanza Lontana, diventando temporaneamente Vulnerabile. Se riesce, deve segnare uno Stress.
+
+@ CULT INITIATE
+d: Un cultista di basso rango in una semplice tunica, smanioso di ottenere potere.
+m: Eseguire gli ordini, ottenere potere, cercare conoscenze proibite
+a: Pugnale Rituale
+f: =
+f: =
+
+@ DEMONIC HOUND PACK
+d: Segugi innaturali, illuminati dall'interno da un fuoco infernale.
+m: Seminare paura, divorare carne, compiacere i padroni
+e: Fiutare Tracce +3
+a: Artigli e Zanne
+f: =
+f: Segna uno Stress perché tutti i bersagli entro distanza Prossima perdano una Speranza. Un bersaglio che non può perdere una Speranza deve invece segnare 2 Stress.
+f: =
+
+@ DIRE PANGOLATI
+d: Un incrocio tra pangolino e coati, grande come una carrozza e coperto di placche corazzate. Ha una coda a lama con cui scaglia scaglie affilate come rasoi.
+m: Scappare con un pasto, affettare e sminuzzare, buttarsi nel pericolo
+e: Arrampicarsi +3, Fiutare Tracce +3
+a: Sferzata di Coda
+f: Quando il Dire Pangolati riesce in un attacco contro un PG, quel PG deve segnare una Casella Armatura in più per ridurre la gravità dei danni.
+f: Spendi una Paura perché il Dire Pangolati ruoti velocemente su sé stesso. Ogni bersaglio entro distanza Prossima deve riuscire in un tiro reazione di Agilità o subire 2d8 danni fisici.
+f: Segna uno Stress perché il Dire Pangolati sferzi la coda e scagli una placca affilata. Fai un attacco contro un bersaglio entro distanza Lontana; se riesce, infligge 2d6+10 danni fisici.
+f: Quando il Dire Pangolati sta per segnare PF per un attacco, puoi segnare uno Stress per ridurre di 1 i PF che segna.
+
+@ DOPPELHOUND
+d: Un canide magico e feroce, con gli occhi luminosi e due code uncinate come fruste. Confonde i nemici evocando un doppio illusorio di sé.
+m: Tendere agguati alle prede, uccidere per sport, giocare con il cibo, ingannare
+e: Ombre +3
+a: Frustata di Coda Uncinata
+f: Quando inizia il combattimento, metti un doppio entro distanza Ravvicinata dal Doppelhound. Il Doppelhound occupa sia il suo posto sia quello del doppio. Il doppio può muoversi quando il Doppelhound è sotto i riflettori, e il Doppelhound può attaccare i nemici come se fosse al posto del doppio. Quando il Doppelhound o il doppio vengono attaccati, l'attaccante tira un d6: con un risultato pari colpisce il Doppelhound, con un dispari colpisce il doppio e l'attacco fallisce. Se un attacco riesce contro il Doppelhound, il doppio si dissolve finché non spendi una Paura per evocarlo di nuovo.
+f: Segna uno Stress per fare due attacchi standard. Se entrambi riescono contro lo stesso bersaglio, somma i danni.
+
+@ DRAGON KNIGHT
+d: Un cavaliere in armatura di scaglie di drago, con un elmo a forma di testa di drago.
+m: Sfruttare un varco, prendere le distanze, sbilanciare i nemici, colpire dall'alto
+e: Giostre +2
+a: Lancia da Cavaliere
+f: Il Dragon Knight ha vantaggio agli attacchi contro i bersagli che si trovano più in basso di lui.
+f: Segna uno Stress perché il Dragon Knight balzi in Mischia con un bersaglio entro distanza Lontana e faccia un attacco standard contro di lui. Se riesce, l'attacco infligge 1d12 danni in più e il bersaglio deve segnare una Casella Armatura senza riceverne i benefici (può comunque usare l'armatura per ridurre i danni).
+f: Quando il Dragon Knight fallisce un attacco standard, puoi spendere una Paura per ritirare l'attacco con vantaggio.
+
+@ ELECTRIC EELS
+d: Uno sciame di anguille che accerchiano e folgorano.
+m: Evitare i predatori più grossi, folgorare le prede, fare a brandelli
+a: Morso Elettrico
+f: =
+f: Segna uno Stress per fare un attacco standard contro tutti i bersagli entro distanza Prossima. Ottieni una Paura per ogni bersaglio che segna PF.
+
+@ ELEPHANT
+d: Un enorme pachiderma con grandi orecchie e una proboscide prensile.
+m: Mangiare vegetali, proteggere il branco, socializzare
+e: Enorme +2, Non Dimentica Mai +2
+a: Zampe e Zanne
+f: Segna uno Stress perché l'Elephant carichi in linea retta fino a distanza Lontana. Ogni bersaglio sul suo percorso deve riuscire in un tiro reazione di Agilità o subire 2d10+3 danni fisici.
+f: Quando l'Elephant riesce in un attacco standard, puoi spendere una Paura perché scagli il bersaglio in un altro punto entro distanza Ravvicinata e gli infligga 1d12 danni in più.
+
+@ ELITE SOLDIER
+d: Uno scudiero in armatura o un popolano esperto, in cerca di avanzamento.
+m: Conquistare la gloria, mantenere l'ordine, stringere alleanze
+a: Lancia
+f: Segna uno Stress per entrare in Mischia con un alleato e fare un attacco standard contro un bersaglio entro distanza Prossima. Se riesce, infliggi 2d10+2 danni fisici e l'alleato può rimuovere uno Stress.
+f: Quando l'Elite Soldier è entro distanza Prossima da un cavaliere o da un altro nobile che sta per subire danni, puoi segnare uno Stress perché entri in Mischia con lui e subisca i danni al suo posto.
+
+@ ENTOMBED CAT BEAST
+d: Un grosso scheletro umanoide non morto, con un cranio di pantera al posto della testa.
+m: Attaccare d'impeto, dilaniare, terrorizzare
+e: Ferino +2
+a: Artigli Affilati
+f: =
+f: Un PG che segna 3 o più PF per un attacco dell'Entombed Cat Beast deve segnare un PF in più.
+f: Segna uno Stress per costringere ogni PG entro distanza Lontana dall'Entombed Cat Beast a fare un tiro reazione di Presenza. Chi fallisce diventa Scosso finché non tira con Speranza. Quando l'Entombed Cat Beast riesce in un attacco contro un PG Scosso, tira i danni due volte e tieni il risultato migliore, poi il bersaglio rimuove la condizione.
+f: Quando l'Entombed Cat Beast compare per la prima volta, puoi fargli assorbire l'essenza dei suoi alleati. Sconfiggi subito quanti alleati vuoi sul campo di battaglia, e ottieni una Paura per ogni alleato sconfitto così.
+f: Quando l'Entombed Cat Beast subisce danni da un attacco di un PG entro distanza Prossima, puoi segnare uno Stress per fare un attacco standard contro quel PG.
+
+@ ENTOMBED ELITE GUARD
+d: Un soldato scelto non morto, sepolto con la sua imperatrice per difendere la tomba da furti e profanazioni.
+m: Serrare i ranghi, proteggere l'imperatrice, colpire all'unisono
+e: Soldato +3
+a: Lama Ricurva
+f: L'Entombed Elite Guard ha +1 alla Difficoltà per ogni alleato entro distanza Prossima.
+f: Fai un attacco contro un bersaglio entro distanza Remota. Se riesce, infliggi 2d6+2 danni fisici.
+
+@ ENTOMBED EMPRESS
+d: La sovrana non morta di un regno dimenticato. Ha ricevuto riti funebri blasfemi perché la sua anima non potesse andarsene.
+m: Comandare i sottoposti, maledire gli invasori
+e: Sovrana +4, Non Morti +2
+a: Fendente
+f: L'Entombed Empress ha resistenza ai danni fisici.
+f: Gli organi interni dell'Entombed Empress sono stati rimossi e messi in sei contenitori di cristallo nascosti nella sua tomba. Ogni volta che i PG ne trovano e distruggono uno, l'Entombed Empress segna un PF.
+f: Segna uno Stress perché l'Entombed Empress cerchi di legare con la telecinesi una creatura entro distanza Ravvicinata con le sue catene funebri. Fai un attacco contro un bersaglio entro distanza Ravvicinata. Se riesce, l'Entombed Empress tira il bersaglio in Mischia, gli infligge 2d8 danni fisici e lo rende temporaneamente Trattenuto.
+f: Fino a tre volte per scena, puoi spendere una Paura per mettere sotto i riflettori quanti alleati vuoi entro distanza Ravvicinata. Se più attacchi riescono contro lo stesso bersaglio, somma i danni.
+f: Quando l'Entombed Empress riesce in un attacco standard contro un PG, puoi spendere una Paura per attivare per quel PG un Conto alla Rovescia della Rovina (1d6+1), che scende quando un PG tira con Paura. Quando si attiva, il PG segna tutti i PF e fa una mossa finale. Se l'Entombed Empress viene sconfitta o i PG fanno un riposo, tutti i Conti alla Rovescia della Rovina finiscono.
+f: Quando l'Entombed Empress segna il suo ultimo PF, sostituiscila con l'Entombed Cat Beast e mettilo subito sotto i riflettori.
+
+@ ENTOMBED NECROPRIEST
+d: Un negromante incaricato di preservare la vita dell'imperatrice oltre la morte.
+m: Rafforzare gli alleati, vincere il tempo, bloccare i nemici, servire l'imperatrice, usare la morte come arma
+e: Magia Oscura +4, Protezione +2
+a: Dardo di Morte
+f: Segna uno Stress per scegliere fino a tre alleati entro distanza Lontana. Ognuno ha vantaggio al suo prossimo tiro d'attacco.
+f: Spendi una Paura per scegliere un PG entro distanza Lontana. Mani scheletriche sbucano dal terreno ai suoi piedi e lo rendono Trattenuto finché non si libera con un tiro di Forza riuscito. Quando un bersaglio Trattenuto così spende Speranza, tu ottieni una Paura.
+f: Segna uno Stress per fare un attacco standard contro un bersaglio in Mischia. Se riesce, il bersaglio subisce i danni standard e deve segnare 1d4 Stress. Se con questo attacco segna il suo ultimo Stress, tu ottieni una Paura.
+
+@ ENTOMBED SKIN BEETLES
+d: Entombed Skin Beetles carnivori che scavano sotto la pelle.
+m: Coprire il terreno, divorare i vivi, infilarsi sotto i vestiti
+e: Tombe +3
+a: Chele
+f: =
+f: =
+f: Segna un PF perché 5 Entombed Skin Beetles scavino sotto la pelle di un PG in Mischia, costringendolo a segnare uno Stress e rendendolo Infestato. Un bersaglio Infestato subisce 6 danni fisici diretti ogni volta che tira con Paura. La condizione si rimuove quando il PG rimuove un PF o uno Stress.
+
+@ ENTOMBED STONEMASON
+d: Uno sventurato operaio non morto, estratto a sorte per murare dall'interno la tomba della sua imperatrice.
+m: Non smettere mai di lavorare, sacrificarsi per l'imperatrice
+e: Costruttore +2
+a: Martello e Scalpello
+f: L'Entombed Stonemason viene sconfitto quando subisce danni di qualsiasi entità. Ogni 5 danni che un PG infligge all'Entombed Stonemason, il PG sconfigge un altro Minion entro portata contro cui il suo attacco riuscirebbe.
+f: =
+f: Quando l'Entombed Stonemason viene sconfitto da un attacco che infligge danni fisici, puoi spendere una Paura perché l'Entombed Stonemason rimuova i suoi PF e il suo Stress.
+
+@ FAILED EXPERIMENT
+d: Un esperimento magico di negromanzia andato storto, che lo ha lasciato deforme e sgraziato.
+m: Divorare, cacciare, seguire le tracce
+e: Imitazione +3
+a: Morso e Artigli
+f: Il Failed Experiment ha resistenza ai danni fisici.
+f: Quando un bersaglio attaccato dal Failed Experiment ha altri avversari entro distanza Prossima, il Failed Experiment infligge il doppio dei danni.
+f: Segna uno Stress per mettere il Failed Experiment sotto i riflettori come mossa del GM aggiuntiva, invece di spendere Paura.
+
+@ FLOCK OF FEATHER FIENDS
+d: Uno stormo di cadaveri di corvi non morti, con gli occhi accesi di luce necroplasmica.
+m: Gracchiare senza sosta, graffiare i volti, svolazzare, cavare gli occhi
+e: Volo +2, Sciame +2
+a: Becchi e Artigli
+f: =
+f: Segna uno Stress per costringere ogni PG entro distanza Prossima a fare un tiro reazione di Istinto. Chi fallisce deve spendere una Speranza o diventare Vulnerabile finché non infligge danni al Flock of Feather Fiends o il Flock of Feather Fiends non viene sconfitto.
+
+@ FOWLBEAR
+d: Un orso grizzly con il pelo di piume e la testa di un'oca gigante.
+m: Spingere le prede in un'imboscata, combattere fino alla morte, cacciare in coppia
+e: Sensi Acuti +3, Stagni +3
+a: Denti d'Oca e Artigli d'Orso
+f: =
+f: Segna uno Stress per fare due attacchi standard. Se entrambi riescono contro lo stesso bersaglio, somma i danni.
+f: Spendi una Paura perché il Fowlbear lanci uno starnazzo terrificante e assordante. Ogni PG entro distanza Ravvicinata fa un tiro reazione di Presenza. Chi fallisce deve segnare uno Stress, allontanarsi dal Fowlbear fino a distanza Lontana e diventare Vulnerabile finché il Fowlbear non gli infligge danni. Chi riesce deve segnare uno Stress o allontanarsi dal Fowlbear fino a distanza Lontana.
+
+@ FUNGISPUNJ SPORELING
+d: Una creatura fungo grande come un halfling, che si difende dagli aggressori con piccoli sbuffi di spore neurotossiche.
+m: Evitare la violenza, spruzzare gli aggressori
+e: Oscurità +3
+a: Spora Neurotossica
+f: =
+f: =
+f: Spendi una Paura per unire tre Fungispunj Sporeling entro un'area Ravvicinata e sostituirle con un Fungispunj Sporophore.
+
+@ FUNGISPUNJ SPOROPHORE
+d: Una gigantesca creatura fungo capace di comandare i morti.
+m: Risvegliare i caduti, difendere la colonia, diffondere spore
+e: Comandante +5, Guardiano +4
+a: Pugno Spugnoso
+f: Segna uno Stress perché il Fungispunj Sporophore spruzzi una nube di spore su tutti i bersagli entro distanza Ravvicinata. Ogni PG deve riuscire in un tiro reazione di Agilità o diventare Avvelenato finché non spende una Speranza per rimuovere la condizione. Un bersaglio Avvelenato deve tirare un d6 prima di ogni tiro azione: con 4 o meno, deve segnare uno Stress.
+f: Spendi una Paura perché il Fungispunj Sporophore spruzzi una nube di spore psichiche su un cadavere entro distanza Prossima. Il cadavere rimuove tutti i PF e lo Stress, poi si rianima sotto il controllo psichico del Fungispunj Sporophore. Quando il Fungispunj Sporophore è sotto i riflettori, puoi metterci anche tutti i cadaveri che controlla.
+f: Segna quanti Stress vuoi perché il Fungispunj Sporophore evochi altrettante Fungispunj Sporeling entro distanza Ravvicinata.
+f: Tutti i Fungispugna comunicano tra loro con la telepatia. Quando il Fungispunj Sporophore sarebbe costretto a segnare Stress per un attacco, può farlo segnare al suo posto agli alleati Fungispugna nella scena, distribuendolo tra loro come preferisce.
+
+@ GARGOYLE
+d: Una statua animata dalla magia, che ricorda una bestia o un demone terrificante.
+m: Nascondersi in bella vista, sorvegliare dall'alto, piombare sulle prede
+e: Camuffamento +4, Rovine +3
+a: Artigli di Pietra
+f: Il Gargoyle ha resistenza ai danni magici.
+f: Scegli un punto entro distanza Lontana. Il Gargoyle si sposta in quel punto e fa un attacco standard contro un bersaglio lungo il percorso.
+f: Quando il Gargoyle infligge danni, il bersaglio deve riuscire in un tiro reazione di Forza o diventare Vulnerabile. Se è già Vulnerabile, diventa Trattenuto. Se è già Vulnerabile e Trattenuto, deve fare una mossa finale. Il PG può spendere una Speranza per ogni condizione per rimuoverla.
+
+@ GIANT BEASTMASTER
+d: Un guerriero vestito di cuoio, armato di frusta e di un arco enorme.
+m: Comandare, guadagnarsi da vivere, manovrare, inchiodare, proteggere gli animali compagni
+e: Addestrare Animali +3
+a: Arco Lungo
+f: Quando il Signore delle Bestie è sotto i riflettori, puoi metterci anche un animale avversario di Rango 1 sotto il suo controllo.
+f: Fai un attacco standard contro un bersaglio. Se riesce, puoi segnare uno Stress per inchiodarlo a una superficie vicina. Il bersaglio inchiodato è Trattenuto finché non si libera con un tiro di Astuzia o di Forza riuscito.
+f: Due volte per scena, evoca un Bear, un Dire Wolf o un altro animale avversario di Rango 1 simile, sotto il controllo del Signore delle Bestie. L'avversario compare a distanza Ravvicinata e va subito sotto i riflettori.
+
+@ GIANT BRAWLER
+d: Un gigante particolarmente muscoloso, armato di un martello da guerra più grande di un umano.
+m: Guadagnarsi da vivere, sopraffare, schiantare, abbattere
+e: Intrusione +2
+a: Martello da Guerra
+f: Segna uno Stress perché il Giant Brawler carichi un oggetto inanimato entro distanza Ravvicinata che potrebbe ragionevolmente sfondare (un muro, un carro, una bancarella) e lo distrugga. Tutti i bersagli entro distanza Prossima dall'oggetto devono riuscire in un tiro reazione di Agilità o subire 2d4+3 danni fisici dalle schegge.
+f: Quando il Giant Brawler segna 2 o più PF per un attacco entro distanza Prossima, puoi fare un attacco standard contro l'attaccante. Se riesce, il Giant Brawler infligge 2d6+15 danni fisici invece dei suoi danni standard.
+f: =
+
+@ GIANT EAGLE
+d: Un gigantesco rapace con gli artigli sporchi di sangue.
+m: Cacciare le prede, restare in movimento, colpire con decisione
+a: Artigli e Becco
+f: Mentre vola, la Giant Eagle ha +3 alla Difficoltà.
+f: Segna uno Stress per attaccare un bersaglio entro distanza Lontana. Se riesce, infliggi 2d10+2 danni fisici e fai cadere a terra il bersaglio, rendendolo Vulnerabile fino alla sua prossima azione.
+f: Fai un attacco contro un bersaglio entro distanza Prossima. Se riesce, infliggi 2d4+3 danni fisici e il bersaglio deve riuscire in un tiro reazione di Agilità o restare temporaneamente Trattenuto tra gli enormi artigli della Giant Eagle. Se il bersaglio è Trattenuto, la Giant Eagle si alza subito in volo fino a distanza Remota sopra il campo di battaglia, tenendolo stretto.
+f: Mentre vola, la Giant Eagle può lasciar cadere un bersaglio Trattenuto che tiene tra gli artigli. Il bersaglio non è più Trattenuto ma comincia a cadere: se la caduta non viene fermata durante la prossima azione dei PG, quando tocca terra subisce 2d20 danni fisici.
+
+@ GIANT OCTOPUS
+d: Un mostruoso mollusco marino con otto tentacoli pieni di ventose e un duro becco al posto della bocca.
+m: Stritolare e mordere, afferrare, tormentare le navi, cacciare le prede
+e: Intelligente +3
+a: Sferzata di Tentacolo
+f: =
+f: Quando la Giant Octopus compare per la prima volta, metti un d8 su questo profilo, con l'8 rivolto verso l'alto. Quando la Giant Octopus riesce in un attacco standard contro un PG, puoi aggiungere il valore del dado ai danni inflitti. Dopo averlo aggiunto a un tiro, abbassa di 1 il valore del dado.
+f: Quando la Giant Octopus riesce in un attacco standard, puoi spendere una Paura perché Afferri il bersaglio. Un bersaglio Afferrato è Trattenuto e Vulnerabile finché non si libera con un tiro di Forza o di Astuzia riuscito.
+f: Segna uno Stress per infliggere 3d8 danni fisici diretti a un bersaglio Afferrato dalla Giant Octopus.
+
+@ GIANT RECRUIT
+d: Un guerriero gigante con un'armatura presa in prestito.
+m: Malmenare, guadagnarsi da vivere, sopraffare, terrorizzare
+a: Martello da Guerra
+f: =
+f: =
+
+@ GOBSTALKER
+d: Una palla di carne fluttuante piena di denti, con molti occhi e un fascio di tentacoli boccali che si agitano e sparano raggi magici.
+m: Tendere agguati ai rivali, cercare ricchezze, sparare raggi
+e: Magia +3
+a: Tentacoli Boccali
+f: =
+f: L'alito rancido della Gobstalker crea un miasma invisibile che annulla la magia. Un attacco, una capacità o un incantesimo che infligge danni magici o crea un effetto magico fallisce automaticamente se usato entro distanza Ravvicinata dalla Gobstalker.
+f: Segna uno Stress per attaccare un bersaglio entro distanza Lontana. Se riesce, tira un d8 per un raggio a caso, oppure spendi una Paura per sceglierlo: ¶ 1. **Ammaliare.** La Gobstalker Ammalia il bersaglio, che la vede come un'amica e non può attaccarla. Inoltre, quando un PG tira con Paura, un PG Ammaliato deve segnare uno Stress o attaccare un bersaglio scelto dalla Gobstalker. Per rimuovere la condizione deve riuscire in un tiro di Istinto (16). ¶ 2. **Corrodere.** Il bersaglio subisce 2d8 danni magici e deve segnare una Casella Armatura senza riceverne i benefici (può comunque usare l'armatura per ridurre i danni). Se non può, raddoppia i danni. ¶ 3. **Condannare.** Il bersaglio deve segnare tutti i PF, ma può spendere quante Speranze vuole per ridurre di altrettanto i PF segnati così. ¶ 4. **Ipnosi.** Il bersaglio cade in una Trance Profonda e non può agire se non per cercare di svegliarsi. La condizione dura finché non subisce danni o non si sveglia con un tiro di Presenza (16) riuscito. ¶ 5. **Paralizzare.** Il bersaglio si blocca sul posto, diventando Vulnerabile e Trattenuto finché non segna 2 Stress. ¶ 6. **Ustionare.** Il bersaglio subisce 2d8 danni magici diretti. ¶ 7. **Spaventare.** Il bersaglio è Spaventato: non può fare altro che fuggire dalla battaglia o cercare di scrollarsi di dosso il terrore, e deve segnare uno Stress ogni volta che spendi una Paura. Può rimuovere la condizione con un tiro di Presenza (16) riuscito. ¶ 8. **Rallentare.** Il bersaglio diventa Vulnerabile e deve segnare uno Stress per muoversi, finché non spende 2 Speranze.
+f: Con un attacco standard riuscito, puoi spendere una Paura per rimuovere tanti Stress quanti sono i PF segnati dal bersaglio.
+
+@ GORGON
+d: Un umanoide coperto di scaglie, con serpenti al posto dei capelli e un arco dorato, furioso perché qualcuno ha disturbato la sua pace.
+m: Mettere all'angolo, colpire e fuggire, pietrificare, cercare vendetta
+e: Furtività +3
+a: Arco Corto Bruciasole
+f: =
+f: Quando la Gorgon riesce in un attacco standard, il bersaglio Brilla fino alla fine della scena e non può diventare Nascosto. I tiri d'attacco contro un bersaglio che Brilla hanno vantaggio.
+f: Fai un tiro d'attacco contro un bersaglio in Mischia usando i serpenti protettivi della Gorgon. Se riesce, segna uno Stress per infliggere 2d10+4 danni fisici; il bersaglio deve anche segnare uno Stress.
+f: Quando la Gorgon subisce danni da un attacco entro distanza Ravvicinata, puoi spendere una Paura per costringere l'attaccante a fare un tiro reazione di Istinto. Se fallisce, comincia a trasformarsi in pietra: segna un PF e parte un Conto alla Rovescia della Pietrificazione (4), che scende quando la Gorgon viene attaccata. Quando si attiva, il bersaglio deve fare una mossa finale. Se la Gorgon viene sconfitta, tutti i conti alla rovescia di pietrificazione finiscono.
+f: =
+
+@ GUAHALAN ALEBRUJO
+d: Un'enorme bestia chimerica dai colori vivaci, fatta di molti animali.
+m: Distruggere, non dare tregua, devastare
+e: Brutale +2, Rapido +2
+a: Zanne e Artigli
+f: Il Guahalan Alebrujo ha un bonus ai tiri dei danni pari al numero di Paure che hai.
+f: Spendi una Paura perché il Guahalan Alebrujo divori un Minion entro distanza Prossima, poi rimuova un PF o uno Stress.
+f: Segna uno Stress perché il Guahalan Alebrujo lanci un ululato. Ogni PG entro distanza Lontana deve riuscire in un tiro reazione di Presenza o restare temporaneamente in Preda al Panico. Un PG in Preda al Panico deve segnare uno Stress quando va sotto i riflettori.
+f: Spendi una Paura per fare un attacco standard con vantaggio. Se riesce, puoi segnare uno Stress per fare un altro attacco standard contro un bersaglio diverso entro portata. Puoi continuare a segnare Stress per fare altri attacchi finché il Guahalan Alebrujo non fallisce un tiro d'attacco.
+f: Quando il Guahalan Alebrujo infligge danni Gravi, puoi spendere una Paura per costringere tutti i bersagli entro distanza Ravvicinata a segnare uno Stress.
+
+@ GUAHALAN FANG LORD
+d: Un signore della guerra mutaforma che guida in battaglia un gruppo di guerrieri.
+m: Rafforzare gli alleati, guidare il branco, radunare le truppe
+e: Conoscenze Antiche +2, Cacciatore +2
+a: Lancia
+f: Riserva. Quando il Guahalan Fang Lord della Zanna riesce in un attacco, aggiungi un segnalino alla Riserva di Guahala. Quando un alleato di Guahala entro distanza Ravvicinata fa un attacco, puoi spendere un segnalino della Riserva per dargli vantaggio al tiro.
+f: Spendi una Paura perché il Guahalan Fang Lord della Zanna assuma una forma bestiale. In questa forma ha un bonus ai tiri d'attacco e dei danni pari agli Stress che ha segnato, e prima di agire può muoversi fino a distanza Lontana invece che Ravvicinata.
+f: Spendi 2 Paure per mettere sotto i riflettori tutti i Guahalan Shifter entro distanza Ravvicinata. Ognuno fa un attacco standard contro un bersaglio entro portata. Se più attacchi riescono contro lo stesso bersaglio, somma i danni.
+f: Quando il Guahalan Fang Lord della Zanna segna il suo ultimo PF, sostituiscilo con il Guahalan Alebrujo e mettilo subito sotto i riflettori.
+
+@ GUAHALAN SHIFTER
+d: Un guerriero mascherato e mutaforma, dai tratti animaleschi.
+m: Fuggire, trarre profitto, lanciare fumo
+e: Cacciatore +2, Trappole +2
+a: Mazza da Guerra
+f: Spendi una Paura perché il Guahalan Shifter assuma una forma più bestiale. In questa forma ha un bonus ai tiri d'attacco e dei danni pari agli Stress che ha segnato, e prima di agire può muoversi fino a distanza Lontana invece che Ravvicinata.
+f: Segna uno Stress per fare un attacco standard. Se riesce, l'attacco ha un bonus ai danni pari al numero di altri Guahalan Shifter entro distanza Prossima dal bersaglio.
+
+@ GUAHALAN SPIRIT BEAST
+d: Uno spirito dai colori vivaci, in forma di animale.
+m: Proteggere, sacrificarsi, circondare
+a: Morso e Artigli
+f: =
+f: Il Guahalan Spirit Beast Bestia ha resistenza ai danni fisici.
+f: =
+f: Quando il Guahalan Spirit Beast Bestia viene sconfitto, esplode in una fiamma bianca e infligge 5 danni magici alle creature in Mischia.
+
+@ GUAHALAN SPIRIT SINGER
+d: Un evocatore mutaforma dai tratti animaleschi.
+m: Scacciare, rafforzare, evocare
+e: Rituali +3, Storia Antica +2
+a: Fiamma Spirituale
+f: Spendi una Paura perché il Guahalan Spirit Singer assuma una forma più bestiale. In questa forma ha un bonus ai tiri d'attacco e dei danni pari agli Stress che ha segnato, e prima di agire può muoversi fino a distanza Lontana invece che Ravvicinata.
+f: Spendi una Paura perché il Guahalan Spirit Singer evochi 2d4 Spiriti Bestia di Guahala entro distanza Prossima e ne metta subito uno sotto i riflettori.
+f: Segna uno Stress per mettere sotto i riflettori quanti Spiriti Bestia di Guahala vuoi entro distanza Prossima: ognuno entra in Mischia con il PG più vicino e fa un attacco standard. Se più attacchi riescono contro lo stesso bersaglio, somma i danni.
+f: Quando il Guahalan Spirit Singer sta per subire danni mentre è entro distanza Prossima da un Guahalan Spirit Beast, puoi spendere una Paura per sacrificare lo Spirito Bestia e annullare i danni.
+
+@ HILL TITAN
+d: Un colosso vestito di pelli d'animale, circondato da uno sciame di insetti.
+m: Mangiare, fare disastri, pattugliare il proprio territorio
+e: Sopravvivenza +3, Vendicativo +3
+a: Ceppo d'Albero
+f: =
+f: =
+f: I PG hanno vantaggio ai tiri azione per ingannare o manipolare emotivamente l'Hill Titan.
+f: I PG entro distanza Prossima sono Vulnerabili.
+f: Spendi una Paura per fare un attacco standard contro tutti i bersagli entro distanza Prossima.
+
+@ HIVE WALKER
+d: Un cadavere pieno di api necrofaghe, che lo muovono come una marionetta.
+m: Imprigionare le prede nel miele, proteggere l'alveare
+e: Carnivoro +2
+a: Pugno Putrefatto
+f: L'Hive Walker rigurgita un denso miele cremisi su tutti i bersagli tra sé e un punto entro distanza Ravvicinata. Ogni bersaglio su quella linea deve riuscire in un tiro reazione di Agilità o subire 2d8 danni magici e restare temporaneamente Trattenuto dal miele che gli si indurisce addosso.
+f: Quando l'Hive Walker segna PF, api vendicative erompono dal suo corpo per proteggerlo. Ogni bersaglio entro distanza Prossima deve riuscire in un tiro reazione di Istinto o subire 1d8 danni fisici diretti per ogni PF segnato dall'Hive Walker. I bersagli Trattenuti falliscono automaticamente il tiro reazione.
+
+@ JACK-O’-LANTERN
+d: Una zucca o un'altra cucurbitacea fluttuante con un volto intagliato. L'anima intrappolata dentro emana un bagliore inquietante.
+m: Mordere, fluttuare, ridere, raccontare storie di paura
+a: Morso
+f: =
+f: =
+f: Quando un PG entro distanza Prossima tira con Paura, puoi segnare uno Stress per ottenere una Paura in più.
+
+@ JUVENILE FLICKERFLY
+d: Un insetto grande come un cavallo, con scaglie iridescenti e ali di cristallo che si muovono più veloci dell'occhio.
+m: Collezionare oggetti luccicanti, cacciare, piombare sulle prede
+a: Sferzata d'Ala
+f: =
+f: Prima che il Juvenile Flickerfly faccia un attacco, tira un d6. Con 4 o più, l'Evasione del bersaglio è dimezzata contro questo attacco.
+f: Segna uno Stress per creare uno spettacolo magico abbagliante che cattura le menti dei nemici vicini. Tutti i bersagli entro distanza Ravvicinata fanno un tiro reazione di Istinto. Per ogni bersaglio che fallisce, ottieni una Paura e il Juvenile Flickerfly scopre una delle sue paure.
+f: Conto alla Rovescia (Ciclico 1d6). La prima volta che il Juvenile Flickerfly subisce danni, attiva il conto alla rovescia. Quando si attiva, il Juvenile Flickerfly soffia un gas allucinogeno su tutti i bersagli davanti a sé fino a distanza Lontana. I bersagli devono riuscire in un tiro reazione di Istinto o essere tormentati da allucinazioni spaventose; quelli di cui il Juvenile Flickerfly conosce le paure hanno svantaggio al tiro. Chi fallisce deve segnare uno Stress e perde una Speranza.
+
+@ KNIGHT OF THE REALM
+d: Un soldato decorato, con un'armatura pesante e un destriero possente.
+m: Travolgere, cercare la gloria, mostrare la propria superiorità
+e: Conoscenze Antiche +3, Alta Società +2, Tattica +2
+a: Spada Lunga
+f: Mentre è in sella, il Knight of the Realm ha +2 alla Difficoltà. Quando subisce danni Gravi viene disarcionato e perde questo beneficio fino alla prossima volta che va sotto i riflettori.
+f: Quando il Knight of the Realm subisce danni fisici, riducili di 3.
+f: Se il Knight of the Realm è in sella, si muove fino a distanza Lontana e fa un attacco standard contro un bersaglio. Se riesce, infligge 2d8+4 danni fisici e il bersaglio deve segnare uno Stress.
+f: Segna uno Stress per mettere sotto i riflettori 1d4+1 alleati. Gli attacchi che fanno mentre sono sotto i riflettori così infliggono metà dei danni.
+
+@ LANDSHARK
+d: Uno squalo a quattro zampe che nuota nel terreno.
+m: Scavare, sbucare dal terreno, girare intorno alle prede
+e: Sottosuolo +3, Sete di Sangue +2
+a: Fauci Dentate
+f: Il Landshark si muove nel terreno con la stessa facilità che sulla superficie. Quando si muove, può scegliere se scavare o riemergere. Sottoterra ha resistenza a tutti i danni, ma non può attaccare.
+f: Quando il Landshark sarebbe costretto a segnare PF, puoi fargli segnare invece altrettanti Stress.
+f: Quando il Landshark riesce in un attacco contro un PG in Mischia, puoi spendere una Paura per costringere il bersaglio a segnare una Casella Armatura senza riceverne i benefici (può comunque usare l'armatura per ridurre i danni).
+
+@ LANDSHARK BEHEMOTH
+d: Uno squalo di terra vissuto abbastanza a lungo da diventare una mostruosità scavatrice enorme, con la pelle d'acciaio e i denti affilati come rasoi.
+m: Mordere, scavare, sbucare dal terreno
+e: Sottosuolo +4, Sete di Sangue +3
+a: Fauci Dentate
+f: =
+f: Il Colosso si muove nel terreno con la stessa facilità che sulla superficie. Quando si muove, può scegliere se scavare o riemergere. Sottoterra è immune ai danni, ma non può attaccare.
+f: Tutti i danni inflitti al Colosso sono ridotti di una soglia.
+f: Il Colosso erompe dal terreno: ogni PG entro distanza Prossima deve riuscire in un tiro reazione di Agilità o finire a terra, diventando Vulnerabile fino al suo prossimo tiro azione. Per ogni PG reso Vulnerabile così, ottieni una Paura.
+
+@ MASKED THIEF
+d: Un ladro astuto, agile come un acrobata e con il gusto per il teatro.
+m: Sfuggire, nascondersi, rubacchiare, trarre profitto
+e: Acrobazia +3
+a: Spada a Un Filo
+f: Fai un attacco contro un bersaglio in Mischia. Se riesce, infliggi 1d8+2 danni fisici e il Masked Thief ruba un oggetto o un consumabile dall'inventario del bersaglio.
+f: Segna uno Stress per rivelare un laccio che il Masked Thief ha piazzato in un punto qualsiasi del campo di battaglia. Tutti i bersagli entro distanza Prossima dalla trappola devono riuscire in un tiro reazione di Agilità (13) o essere sollevati da terra e restare appesi a testa in giù. Il bersaglio è Trattenuto e Vulnerabile finché non si libera, togliendo entrambe le condizioni, con un tiro di Astuzia o di Forza (13) riuscito.
+
+@ MERCHANT BARON
+d: Un mercante di successo, a capo di una grande impresa.
+m: Abusare del potere, accumulare risorse, mobilitare i propri sottoposti
+e: Nobiltà +2, Commercio +2
+a: Stocco
+f: Spendi una Paura per offrire a un bersaglio un patto pericoloso in cambio di qualcosa che vuole o di cui ha bisogno. Se lo usi su un PG, deve fare un tiro reazione di Presenza (17): se fallisce, deve segnare 2 Stress o accettare il patto.
+f: Una volta per scena, segna uno Stress per evocare 1d4+1 avversari di Rango 1, che compaiono a distanza Lontana per far rispettare la volontà del Merchant Baron.
+
+@ MINOTAUR WRECKER
+d: Un enorme firbolg dalla testa di toro, che si arrabbia facilmente.
+m: Divorare, incornare, orientarsi, sopraffare, inseguire
+e: Orientamento +2
+a: Ascia da Battaglia
+f: Devi spendere una Paura per mettere il Minotaur Wrecker sotto i riflettori. Quando è sotto i riflettori, può fare il suo attacco standard contro tutti i bersagli entro portata.
+f: Segna uno Stress per caricare attraverso un gruppo entro distanza Ravvicinata e fare un attacco contro tutti i bersagli sul percorso del Minotaur Wrecker. I bersagli colpiti subiscono 2d6+8 danni fisici e vengono scagliati indietro fino a distanza Remota. Se un bersaglio sbatte contro un oggetto solido o un'altra creatura, subisce 1d6 danni in più (somma i danni).
+f: Fai un attacco contro un bersaglio entro distanza Prossima, portando il Minotaur Wrecker in Mischia con lui. Se riesce, infliggi 2d8 danni fisici diretti.
+
+@ MORTAL HUNTER
+d: Una figura non morta con un pesante soprabito di cuoio, lo sguardo indagatore e una crudeltà disinvolta.
+m: Divorare, cacciare, seguire le tracce
+e: Segugio +3
+a: Strappare la Carne
+f: Quando il Mortal Hunter riesce in un attacco, tutti i PG entro distanza Lontana perdono una Speranza e tu ottieni una Paura.
+f: Spendi una Paura per maledire un bersaglio entro distanza Prossima con un Sigillo di Morte necrotico, fino alla fine della scena. Gli attacchi del Mortal Hunter contro un bersaglio con il Sigillo di Morte infliggono danni diretti. Il Mortal Hunter può mantenere un solo Sigillo di Morte alla volta.
+f: Segna uno Stress per mettere sotto i riflettori 1d4 alleati. Gli attacchi che fanno mentre sono sotto i riflettori così infliggono metà dei danni.
+f: Conto alla Rovescia (Ciclico 1d6). La prima volta che il Mortal Hunter va sotto i riflettori, attiva il conto alla rovescia. Quando si attiva, muovi il Mortal Hunter in linea retta fino a un punto entro distanza Lontana e fai un attacco contro tutti i bersagli sul suo percorso. I bersagli colpiti subiscono 2d8+2 danni fisici.
+
+@ RAVENOUS MOCKERY
+d: Un predatore mutaforma che prende l'aspetto di oggetti inanimati per attirare le prede ignare a portata.
+m: Tendere agguati, stare in attesa, inghiottire senza masticare, assumere una forma innocua
+e: Imitazione +5, Affamata +3
+a: Denti Digrignanti
+f: Segna uno Stress per attaccare una creatura entro distanza Ravvicinata. Se riesce, il bersaglio viene tirato in Mischia con la Ravenous Mockery ed è Trattenuto finché non si libera con un tiro di Forza riuscito; inoltre puoi spendere una Paura per attivare contro di lui il privilegio "Devour" della Ravenous Mockery.
+f: Attacca un bersaglio in Mischia. Se riesce, la Ravenous Mockery Inghiotte il bersaglio. Un bersaglio Inghiottito è Trattenuto e segna un PF ogni volta che la Ravenous Mockery va sotto i riflettori. La Ravenous Mockery rigurgita tutte le creature Inghiottite quando subisce danni Maggiori o Gravi.
+f: Spendi una Paura per rivelare che un altro oggetto sul campo di battaglia era da sempre una Ravenous Mockery, poi mettila subito sotto i riflettori.
+
+@ ROYAL ADVISOR
+d: Un cortigiano d'alto rango che ha l'orecchio della nobiltà locale.
+m: Ingraziarsi i potenti, fabbricare prove, tramare
+e: Amministrazione +3, Cortigiano +3
+a: Bacchetta
+f: Un PG che ottiene meno di 17 a un tiro azione contro il Royal Advisor deve segnare uno Stress.
+f: Segna uno Stress per influenzare con parole sussurrate un PNG in Mischia. L'opinione del bersaglio su una questione si sposta verso quella preferita dal Royal Advisor, a meno che non sia in diretto contrasto con le sue motivazioni.
+f: Spendi una Paura per convincere una folla o una persona importante che una persona o un gruppo è responsabile di un problema che la affligge. Il bersaglio diventa ostile verso il capro espiatorio finché non viene convinto della sua innocenza con un tiro di Presenza (17) riuscito.
+
+@ RUST EATER
+d: Uno scarafaggio grande come un pony, coperto da una chitina corrosiva che trasforma il metallo in ruggine.
+m: Evitare di farsi notare, mangiare ruggine, fiutare il metallo
+e: Fiuto +3
+a: Morso
+f: Un PG che fa un tiro azione entro distanza Prossima dal Rust Eater deve riuscire in un tiro reazione di Istinto o segnare uno Stress.
+f: Il carapace del Rust Eater è coperto da un acido corrosivo che intacca e arrugginisce il metallo. Quando un PG in Mischia con il Rust Eater riesce in un attacco contro di lui con un'arma di metallo, il dado di danno dell'arma scende di un passo (per esempio da d8 a d6, o da d6 a d4). Se il dado scende sotto il d4, l'arma si sbriciola in ruggine; il Rust Eater divora il mucchietto di ruggine e rimuove un PF.
+
+@ SCARECROW
+d: Un fascio di paglia legato in forma umanoide, vestito di stracci e animato da un'anima intrappolata.
+m: Rimettersi insieme, graffiare e artigliare
+e: Uccelli +2, Campi +2
+a: Falcetto
+f: Lo Scarecrow ha resistenza ai danni fisici, ma subisce danni doppi dal fuoco.
+f: Spendi una Paura perché lo Scarecrow fissi negli occhi un PG entro distanza Prossima, infliggendogli 2d8 danni magici e rendendolo Vulnerabile finché non tira con Speranza.
+
+@ SECRET-KEEPER
+d: Un capo clandestino in contatto diretto con gli Dei Caduti.
+m: Accumulare grande potere, complottare, prendere il comando
+e: Coercizione +2, Sapere dei Caduti +2
+a: Bastone Coperto di Sigilli
+f: Spendi 2 Paure per mettere sotto i riflettori 1d4 alleati. Gli attacchi che fanno mentre sono sotto i riflettori così infliggono metà dei danni.
+f: Quando metti sotto i riflettori un alleato entro distanza Lontana, segna uno Stress per ottenere una Paura.
+f: Conto alla Rovescia (6). La prima volta che il Secret-Keeper va sotto i riflettori, attiva il conto alla rovescia. Quando segna PF, il conto scende di tanti passi quanti sono i PF segnati. Quando si attiva, evoca un Minor Demon, che compare a distanza Ravvicinata.
+f: Una volta per scena, quando il Secret-Keeper segna 2 o più PF, puoi segnare uno Stress per evocare un Demonic Hound Pack, che compare a distanza Ravvicinata e va subito sotto i riflettori.
+
+@ SHARK
+d: Un grosso predatore marino, sempre in movimento.
+m: Trovare il sangue, isolare le prede, colpire i deboli
+e: Olfatto +3
+a: Fauci Dentate
+f: Quando lo Shark riesce in un attacco, tutti i PG entro distanza Lontana perdono una Speranza e tu ottieni una Paura.
+f: Quando lo Shark riesce in un attacco, il bersaglio deve segnare una Casella Armatura senza riceverne i benefici (può comunque usare l'armatura per ridurre i danni). Se non può segnare una Casella Armatura, deve segnare un PF in più.
+f: Quando una creatura entro distanza Ravvicinata dallo Shark segna PF per l'attacco di un'altra creatura, puoi segnare uno Stress per mettere subito lo Shark sotto i riflettori: entra in Mischia con il bersaglio e fa un attacco standard.
+
+@ SIREN
+d: Una creatura per metà pesce, con scaglie scintillanti e una voce irresistibile.
+m: Divorare, attirare le prede, soggiogare con il canto
+e: Repertorio di Canti +3
+a: Morso a Fauci Spalancate
+f: Se la Siren fa un attacco standard contro un bersaglio Incantato dal suo canto, l'attacco infligge 2d10+1 danni invece dei suoi danni standard.
+f: Spendi una Paura per intonare un canto che colpisce tutti i bersagli entro distanza Ravvicinata. I bersagli devono riuscire in un tiro reazione di Istinto o restare Incantati finché non segnano 2 Stress. Le altre Siren entro distanza Ravvicinata dal bersaglio possono segnare uno Stress ciascuna per aggiungere +1 alla Difficoltà del tiro reazione. Un bersaglio Incantato non può agire ed è Vulnerabile.
+
+@ SPECTRAL ARCHER
+d: Un guerriero spettrale con un arco etereo, che non può trovare pace finché ciò che protegge è in pericolo.
+m: Attraversare gli oggetti solidi, tenersi fuori dalla mischia, rivivere antiche battaglie
+e: Conoscenze Antiche +2
+a: Arco Lungo
+f: Lo Spectral Archer ha resistenza ai danni fisici. Segna uno Stress per muoversi fino a distanza Ravvicinata attraverso gli oggetti solidi.
+f: Spendi una Paura per fare un attacco entro distanza Lontana contro un PG che si trova entro distanza Prossima da almeno altri due PG. Se riesce, il bersaglio subisce 2d8+12 danni fisici.
+
+@ SPECTRAL CAPTAIN
+d: Un comandante spettrale che guida le sue truppe oltre la morte.
+m: Attraversare gli oggetti solidi, radunare le truppe, rivivere antiche battaglie
+e: Conoscenze Antiche +3
+a: Arco Lungo
+f: Lo Spectral Captain ha resistenza ai danni fisici. Segna uno Stress per muoversi fino a distanza Ravvicinata attraverso gli oggetti solidi.
+f: Spendi 2 Paure per riportare in battaglia fino a 1d4+1 alleati Spettrali sconfitti, nei punti in cui sono comparsi la prima volta (senza PF né Stress segnati).
+f: Quando gli alleati Spettrali dello Spectral Captain devono fare un tiro reazione, puoi segnare uno Stress per dare loro +2 al tiro.
+f: =
+
+@ SPECTRAL GUARDIAN
+d: Un guerriero spettrale armato di lance e spade, legato a questo mondo dal dovere.
+m: Attraversare gli oggetti solidi, proteggere il tesoro, rivivere antiche battaglie
+e: Conoscenze Antiche +2
+a: Lancia
+f: Lo Spectral Guardian ha resistenza ai danni fisici. Segna uno Stress per muoversi fino a distanza Ravvicinata attraverso gli oggetti solidi.
+f: Spendi una Paura per fare un attacco contro un bersaglio entro distanza Prossima. Se riesce, infliggi 2d10+6 danni fisici e il bersaglio deve segnare uno Stress.
+
+@ SPRITE
+d: Un minuscolo guerriero alato che attacca gli intrusi con frecce dalla punta avvelenata.
+m: Evitare di farsi notare, lasciare che il veleno faccia il suo lavoro, proteggere le terre selvagge
+e: Furtività +2, Vendetta +2
+a: Frecce Aguzze come Aghi
+f: =
+f: Spendi una Paura per rendere lo Sprite Nascosto finché non attacca.
+f: Quando lo Sprite riesce in un attacco standard, puoi spendere una Paura per rendere il bersaglio Assonnato finché non subisce danni. Un bersaglio Assonnato deve fare un tiro reazione di Presenza prima di ogni tiro azione: se fallisce, deve segnare 2 Stress o addormentarsi finché non subisce danni.
+
+@ SPY
+d: Un abile agente di spionaggio, con il talento di trovarsi sempre nel posto giusto per carpire segreti.
+m: Tagliare la corda, travestirsi, origliare
+e: Spionaggio +3
+a: Pugnale
+f: Spendi una Paura per descrivere come la Spy conosce un segreto di un PG nella scena.
+f: Quando un PG o un gruppo parla di qualcosa di delicato, puoi segnare uno Stress per rivelare che la Spy è nella scena e li sta osservando. Se la Spy lascia la scena per riferire ciò che ha scoperto, ottieni 1d4 Paure.
+
+@ STONE TITAN
+d: Un colosso dalla pelle grigia che vive sottoterra ed è specializzato nel forgiare oggetti potenti intarsiati di rune magiche.
+m: Confondersi con le rocce, forgiare e meditare, cercare profezie e solitudine
+e: Artigianato +3, Rune +3
+a: Martello di Pietra
+f: =
+f: Prima che lo Stone Titan faccia un attacco, puoi segnare uno Stress e tirare un d6. Con 3 o più, l'Evasione del bersaglio è dimezzata contro questo attacco.
+f: La prima volta che lo Stone Titan compare in superficie, tira un d4 e segna tanti Stress quanto il risultato. Lo Stone Titan ha un bonus ai tiri d'attacco e dei danni pari agli Stress segnati così.
+f: Quando un PG segna PF per l'attacco standard dello Stone Titan, puoi spendere una Paura per costringere il bersaglio a segnare una Casella Armatura senza riceverne i benefici (può comunque usare l'armatura per ridurre i danni).
+
+@ STONEWRAITH
+d: Un cacciatore che si aggira furtivo come un puma, con un corpo di pietra grigio ardesia.
+m: Difendere il territorio, isolare le prede, pedinare
+e: Senso della Pietra +3
+a: Morso e Artigli
+f: Lo Stonewraith si muove attraverso la pietra e la terra con la stessa facilità che nell'aria. Dentro la pietra o la terra è Nascosto e immune a tutti i danni.
+f: Mentre è Nascosto, segna uno Stress per balzare in Mischia con un bersaglio entro distanza Prossima. Il bersaglio deve riuscire in un tiro reazione di Agilità o di Istinto (15) o subire 2d8 danni fisici e restare temporaneamente Trattenuto.
+f: Spendi una Paura perché lo Stonewraith ruggisca dentro una caverna e provochi un crollo. Tutti i bersagli entro distanza Ravvicinata devono riuscire in un tiro reazione di Agilità (14) o subire 2d10 danni fisici. Per sgomberare le macerie serve un Conto alla Rovescia di Progresso (8).
+f: =
+
+@ TRICERATOPS
+d: Un grosso dinosauro con un collare corazzato e tre corna.
+m: Mangiare felci, muoversi in branco per proteggersi, sorvegliare la pozza d'acqua
+e: Difensore +3
+a: Corna
+f: Quando il Triceratops sarebbe costretto a segnare PF, puoi fargli segnare invece quanti Stress vuoi al posto di altrettanti PF.
+f: Segna uno Stress per scegliere fino a tre bersagli entro distanza Prossima. Ognuno fa un tiro reazione di Agilità: chi fallisce subisce 5d6 danni fisici, chi riesce subisce metà dei danni.
+f: Segna uno Stress per scegliere un bersaglio entro distanza Ravvicinata. Il Triceratops entra in Mischia con lui e fa un attacco. Se riesce, infliggi 3d10 danni fisici diretti.
+
+@ TYRANNOSAURUS
+d: Un enorme dinosauro carnivoro che cammina su due zampe.
+m: Sfondare il margine della foresta, mangiare, calpestare tutto
+e: Predatore +3
+a: Fauci Possenti
+f: Spendi una Paura per costringere ogni PG entro distanza Ravvicinata a fare un tiro reazione di Presenza. Chi fallisce deve scegliere se perdere una Speranza o segnare 1d4 Stress.
+f: Segna uno Stress per attaccare un bersaglio in Mischia. Se riesce, il bersaglio subisce 3d12 danni fisici diretti.
+f: Quando il Tyrannosaurus riesce in un attacco standard, puoi spendere una Paura per costringere il bersaglio a segnare un PF in più.
+
+@ URCO
+d: Un segugio dal pelo nero, venuto da oltre il velo della morte, che annuncia la morte e si nutre di paura.
+m: Nutrirsi, spaventare, cacciare
+e: Presagi +3, Furtività +3
+a: Zanna Nera
+f: Quando un PG entro distanza Prossima fallisce con Speranza, ottieni una Paura.
+f: L'Urco ha un bonus ai tiri d'attacco e dei danni pari al numero di Paure che hai.
+f: Spendi quante Paure vuoi per rimuovere altrettanti Stress. Se l'Urco non ha Stress segnati, puoi spendere quante Paure vuoi per rimuovere altrettanti PF.
+f: Quando l'Urco subisce danni da un attacco, puoi spendere una Paura per dare −1 alle soglie di danno dell'attaccante fino alla fine della scena. L'effetto è cumulabile.
+
+@ VALDENHAX
+d: Una strega malvagia della foresta, dai lunghi capelli muschiosi, che vola su un mortaio enorme con il suo pestello.
+m: Collezionare anime, volare, tormentare gli intrusi
+e: Stregoneria +3
+a: Pestello di Pietra Gigante
+f: Una volta per scena, evoca 2d4 Horde di Rango 2, che compaiono a distanza Lontana. Ottieni una Paura per ogni Horde evocata così.
+f: Segna uno Stress per attaccare un bersaglio entro distanza Lontana. Se riesce, l'ombra della mano della Valdenhax si allunga sul terreno fino ad afferrare l'ombra del bersaglio e prosciugarne l'essenza. Il bersaglio segna 1d4 Stress e tu ottieni altrettante Paure.
+f: Spendi una Paura perché la Valdenhax chiami lo spirito ancora presente di un alleato caduto entro distanza Ravvicinata. Tira un d6. Con un risultato pari, la Valdenhax resuscita l'alleato, che rimuove metà dei suoi PF. Con un dispari, assorbe gli ultimi residui della sua forza vitale e rimuove uno Stress.
+f: Dopo che un PG ha fatto un tiro, puoi segnare uno Stress per costringerlo a ritirarlo. Non puoi usare questo privilegio se il PG ha ottenuto un successo critico.
+
+@ WAR WIZARD
+d: Un mago temprato dalle battaglie, addestrato nella magia distruttiva.
+m: Sviluppare nuovi incantesimi, cercare il potere, spezzare le formazioni
+e: Conoscenze Magiche +2, Strategia +2
+a: Bastone
+f: Prima o dopo un attacco standard, puoi segnare uno Stress per teletrasportarti in un punto entro distanza Lontana.
+f: Segna uno Stress per riattivare la reazione "Warding Sphere" del War Wizard.
+f: Spendi una Paura e scegli un punto entro distanza Lontana. Un'area Prossima intorno a quel punto erutta e diventa terreno invalicabile. Tutti i bersagli nell'area fanno un tiro reazione di Agilità (14): chi fallisce subisce 2d10 danni fisici e viene scagliato fuori dall'area; chi riesce subisce metà dei danni e non viene spostato.
+f: Spendi una Paura per scatenare una pioggia precisa di esplosioni magiche. Tutti i bersagli nella scena fanno un tiro reazione di Agilità: chi fallisce subisce 2d12 danni magici, chi riesce subisce metà dei danni.
+f: Quando il War Wizard subisce danni da un attacco entro distanza Ravvicinata, infliggi 2d6 danni magici all'attaccante. Non puoi usare di nuovo questa reazione finché il War Wizard non la riattiva con la sua azione "Refresh Warding Sphere".
