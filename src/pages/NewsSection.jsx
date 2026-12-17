@@ -19,9 +19,9 @@ export default function NewsSection() {
         "Dietro le quinte sta prendendo forma un tavolo virtuale pensato apposta per Daggerheart, da usare al tavolo e a distanza. Per ora non posso dire di più: le novità arriveranno qui.",
     },
     {
-      title: "Modulo Daggerheart SRD in italiano per Foundry VTT",
+      title: "Modulo per Foundry VTT: non più aggiornato",
       content:
-        "Disponibile il Modulo Compendio con tutte le regole, avversari, ambienti, abilità, SRD, tutto tradotto in italiano utilizzando il materiale presente in questo sito.",
+        "Il Modulo Compendio in italiano per Foundry VTT, basato sulla prima versione dell'SRD, non è più aggiornato: è uscita la versione ufficiale in inglese di Daggerheart per Foundry e al momento non ci sono piani per tradurla.",
     },
   ];
 
