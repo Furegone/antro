@@ -4,8 +4,7 @@ import styles from './HomepageFeatures/styles.module.css';
 const projects = [
   { name: 'Traduzione SRD', progress: 100 },
   { name: 'Revisione Carte', progress: 100 },
-  { name: 'Traduzione Homebrew', progress: 90 },
-  { name: 'Traduzione Void', progress: 10 },
+  { name: 'Schermo del GM', progress: 80 },
 ];
 
 function getColor(progress) {

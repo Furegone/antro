@@ -14,6 +14,11 @@ export default function NewsSection() {
         "Lo schermo del GM raccoglie in quattro pannelli le regole da tenere sott'occhio al tavolo (tiri, danni, condizioni, Paura, Punti Battaglia, riposi, conti alla rovescia) e si può stampare dal browser. Il glossario elenca ogni termine inglese con il nome usato nel sito, e si può cercare in tutte e due le lingue.",
     },
     {
+      title: "In lavorazione: un VTT per Daggerheart",
+      content:
+        "Dietro le quinte sta prendendo forma un tavolo virtuale pensato apposta per Daggerheart, da usare al tavolo e a distanza. Per ora non posso dire di più: le novità arriveranno qui.",
+    },
+    {
       title: "Modulo Daggerheart SRD in italiano per Foundry VTT",
       content:
         "Disponibile il Modulo Compendio con tutte le regole, avversari, ambienti, abilità, SRD, tutto tradotto in italiano utilizzando il materiale presente in questo sito.",
