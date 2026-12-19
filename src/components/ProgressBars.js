@@ -4,7 +4,7 @@ import styles from './HomepageFeatures/styles.module.css';
 const projects = [
   { name: 'Traduzione SRD', progress: 100 },
   { name: 'Revisione Carte', progress: 100 },
-  { name: 'Schermo del GM', progress: 80 },
+  { name: 'Schermo del GM', progress: 100 },
 ];
 
 function getColor(progress) {

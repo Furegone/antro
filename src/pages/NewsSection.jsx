@@ -11,7 +11,7 @@ export default function NewsSection() {
     {
       title: "Nuovi: schermo del GM e glossario",
       content:
-        "Lo schermo del GM raccoglie in quattro pannelli le regole da tenere sott'occhio al tavolo (tiri, danni, condizioni, Paura, Punti Battaglia, riposi, conti alla rovescia) e si può stampare dal browser. Il glossario elenca ogni termine inglese con il nome usato nel sito, e si può cercare in tutte e due le lingue.",
+        "Lo schermo del GM raccoglie in quattro pannelli le regole da tenere sott'occhio al tavolo (tiri, danni, condizioni, Paura, Punti Battaglia, riposi, conti alla rovescia) e si può scaricare in PDF da stampare (A4, un pannello per pagina). Il glossario elenca i termini tradotti con il loro nome inglese, e si può cercare in tutte e due le lingue.",
     },
     {
       title: "In lavorazione: un VTT per Daggerheart",

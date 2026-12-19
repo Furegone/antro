@@ -51,7 +51,6 @@ Sono anche un grande appassionato di informatica, tecnologia e cultura nerd in g
             <h3>Obiettivi</h3>
             <ul>
               <li>Aggiornare costantemente la raccolta con le novità del <a href="https://www.daggerheart.com/srd/" target="_blank" rel="noopener noreferrer">Daggerheart SRD</a> e le Errata ufficiali.</li>
-              <li>Completare lo <a href="/antro/schermo-gm">schermo del GM</a> in italiano: la versione digitale è online e si stampa dal browser; manca il PDF impaginato.</li>
             </ul>
 <p className={styles.editorNote}>
   Se ti va di supportare questo lavoro, puoi offrire un <a href="https://ko-fi.com/furegone" target="_blank" rel="noopener noreferrer">☕ Ko-fi a Furegone</a>!
