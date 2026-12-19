@@ -4,7 +4,8 @@
 Il glossario completo (con i nomi italiani del Manuale Base e di Hope & Fear
 anche per le voci che sul sito restano in inglese) è privato e non va nel
 repo. Questo script ne ricava la versione pubblica:
-- nelle righe con fonte "inglese" la colonna italiano diventa il nome inglese;
+- le righe con fonte "inglese" (voci che sul sito restano col nome originale)
+  non entrano: nella colonna italiano avrebbero solo il nome inglese;
 - nelle note, i nomi italiani di quelle voci diventano il nome inglese
   e spariscono i rimandi "nome ITA da ...".
 
@@ -65,14 +66,14 @@ def main(entrata, uscita):
         c = c + [''] * (5 - len(c))
         if 'solo nel manuale' in c[3]:
             continue  # voce che non è nell'SRD: non serve al sito
-        if c[4] == 'inglese' and c[2] != c[1]:
-            c[2] = c[1]
+        if c[4] == "inglese":
             cambiati += 1
+            continue  # resta in inglese sul sito: niente traduzione da mostrare
         c[2] = c[2].replace(' (Il Banchetto delle Bestie)', ' degli Eroi Comuni')
         c[3] = pulisci_nota(c[3])
         fuori.append('\t'.join(c))
     open(uscita, 'w', encoding='utf-8').write('\n'.join(fuori) + '\n')
-    print('righe:', len(dati), 'nomi riportati in inglese:', cambiati)
+    print('righe:', len(dati), 'voci in inglese tolte:', cambiati)
 
 
 if __name__ == '__main__':

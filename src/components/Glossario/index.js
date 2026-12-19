@@ -104,6 +104,14 @@ export default function Glossario({voci}) {
     [voci],
   );
 
+  // Nel filtro solo le categorie che hanno almeno una voce.
+  const gruppiPresenti = useMemo(() => {
+    const presenti = new Set(voci.map((v) => v.c));
+    return GRUPPI.map((g) => ({...g, categorie: g.categorie.filter(([c]) => presenti.has(c))})).filter(
+      (g) => g.categorie.length > 0,
+    );
+  }, [voci]);
+
   const risultati = useMemo(() => {
     const parole = normalizza(ricerca).split(/\s+/).filter(Boolean);
     const frase = parole.join(' ');
@@ -135,11 +143,12 @@ export default function Glossario({voci}) {
       <main className={styles.pagina}>
         <h1>Glossario inglese-italiano</h1>
         <p className={styles.intro}>
-          Qui trovi i termini dell'SRD di Daggerheart con il nome che hanno in Antro: regole,
-          classi, carte dominio, equipaggiamento, avversari e ambienti. Dove esiste, è il nome usato
-          nel materiale gratuito di Acheron Games; i nomi propri e gli elementi che quel materiale
-          non copre (avversari, ambienti, quasi tutto l'equipaggiamento, Hope &amp; Fear) restano in
-          inglese. Puoi cercare in italiano o in inglese; la ricerca guarda anche le note.
+          Qui trovi i termini dell'SRD di Daggerheart tradotti in Antro: regole, classi, carte
+          dominio, privilegi, forme bestiali e parte dell'equipaggiamento. Dove esiste, è il nome
+          usato nel materiale gratuito di Acheron Games. I nomi propri e gli elementi che quel
+          materiale non copre (avversari, ambienti, quasi tutto l'equipaggiamento, Hope &amp; Fear)
+          restano col nome originale inglese e per questo non sono elencati qui. Puoi cercare in
+          italiano o in inglese; la ricerca guarda anche le note.
         </p>
 
         <div className={styles.controlli}>
@@ -158,7 +167,7 @@ export default function Glossario({voci}) {
             onChange={(e) => setFiltro(e.target.value)}
             aria-label="Categoria">
             <option value="">Tutte le categorie</option>
-            {GRUPPI.map((g) => (
+            {gruppiPresenti.map((g) => (
               <optgroup key={g.nome} label={g.nome}>
                 {g.categorie.length > 1 && <option value={`gruppo:${g.nome}`}>{g.nome}: tutto</option>}
                 {g.categorie.map(([c, etichetta]) => (

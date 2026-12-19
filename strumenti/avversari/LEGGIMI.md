@@ -21,6 +21,9 @@ che li hanno ricavati da `Regole_ITA` sono nella cartella privata `Antro/privato
 `strumenti/glossario/pubblica.py`). `rinomina_testi.py`, che nei file di traduzione ha messo i nomi inglesi al posto
 di quelli italiani (con articoli e preposizioni sistemati, vedi `strumenti/glossario/rinomina.py`), si lancia con
 quei file privati.
+**Dal 19/12/2026** il glossario pubblico (`glossario/glossario.tsv`) non contiene più le voci con fonte `inglese`, quindi
+nemmeno i nomi di avversari e ambienti: gli script di questa cartella vanno lanciati col glossario completo
+(`~/tmp/antro-testi/glossario/glossario.tsv` sul fuserver, copia di `Antro/privato/glossario_completo.tsv`).
 
 Formato del file di traduzione (un blocco per profilo, privilegi nell'ordine dell'SRD):
 
