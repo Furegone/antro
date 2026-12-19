@@ -31,7 +31,7 @@ Istinto (Instinct)
 **Elementalista (Elementalist):** Quando crei il personaggio, scegli uno di questi elementi: aria, terra, fuoco, fulmine, acqua. Puoi plasmarlo per creare effetti innocui. Inoltre, puoi spendere una Speranza e descrivere come il controllo del tuo elemento ti aiuta nel tiro azione che stai per fare: ottieni un bonus di +2 al tiro oppure un bonus di +3 ai danni del tiro.
 
 #### SPECIALIZZAZIONE
-**Scudo della Natura (Natural Evasion):** Puoi richiamare il tuo elemento perché ti protegga. Quando un tiro attacco contro di te riesce, puoi marcare uno Stress e descrivere come il tuo elemento ti difende. Se lo fai, tira un d6 e aggiungi il risultato alla tua Evasione (Evasion) contro quell'attacco.
+**Scudo della Natura (Natural Evasion):** Puoi richiamare il tuo elemento perché ti protegga. Quando un tiro attacco contro di te riesce, puoi segnare uno Stress e descrivere come il tuo elemento ti difende. Se lo fai, tira un d6 e aggiungi il risultato alla tua Evasione (Evasion) contro quell'attacco.
 
 #### MAESTRIA
 **Trascendenza (Transcendence):** Una volta per riposo lungo, puoi trasformarti in una manifestazione fisica del tuo elemento. Descrivi la trasformazione e scegli due di questi benefici, che durano fino al tuo prossimo riposo:
@@ -48,7 +48,7 @@ Gioca il Potere Primordiale se vuoi rendere i tuoi incantesimi molto più versat
 Istinto (Instinct)
 
 #### PRIVILEGI BASE
-**Manipolare la Magia (Manipulate Magic):** La tua origine primordiale ti permette di modificare l'essenza stessa della magia. Dopo aver lanciato un incantesimo o fatto un attacco con un'arma che infligge danni magici, puoi marcare uno Stress per scegliere uno di questi effetti:
+**Manipolare la Magia (Manipulate Magic):** La tua origine primordiale ti permette di modificare l'essenza stessa della magia. Dopo aver lanciato un incantesimo o fatto un attacco con un'arma che infligge danni magici, puoi segnare uno Stress per scegliere uno di questi effetti:
 
 - la portata dell'incantesimo o dell'attacco aumenta di una distanza;
 - ottieni un bonus di +2 al risultato del tiro azione;

@@ -20,8 +20,8 @@ anche se è scritto in momenti diversi.
 - **Il repo è pubblico: i nomi italiani del manuale non ci vanno**, nemmeno nel glossario o negli script. Il glossario
   completo (con i nomi del manuale anche per le voci `inglese`, utile per riconoscerli), le tabelle e gli script che li
   hanno ricavati da `Regole_ITA` stanno in `Antro/privato/`, fuori da git. Dopo ogni modifica al glossario completo,
-  `strumenti/glossario/pubblica.py <completo> glossario/glossario.tsv` rifà la copia pubblica (nelle voci `inglese`
-  la colonna italiano diventa il nome inglese). `controlla_termini.py --privato <completo>` segnala i nomi del manuale
+  `strumenti/glossario/pubblica.py <completo> glossario/glossario.tsv` rifà la copia pubblica (dal 19/12/2026 senza
+  le voci `inglese`, che sul sito non hanno traduzione). `controlla_termini.py --privato <completo>` segnala i nomi del manuale
   rimasti nelle pagine (molti falsi allarmi su parole comuni: si guardano a occhio).
 - Le frasi già presenti in Antro si riusano se sono corrette e dicono la stessa cosa del 2.0.
 
@@ -39,6 +39,7 @@ anche se è scritto in momenti diversi.
   - nei termini di regola la prima volta che compaiono in una pagina: `distanza Ravvicinata (Close)`.
   - Dopo la prima volta, solo l'italiano.
 - **Rango**, mai "Tier". Distanze: Mischia, Prossima, Ravvicinata, Lontana, Remota.
+- Caselle, Stress, Punti Ferita: si **segnano** ("segna uno Stress", "segnare una Casella Armatura"), mai "marcare".
 - Maiuscole come nel manuale italiano: Speranza, Paura, Stress, Punti Ferita, Evasione, Soglie, condizioni
   (Nascosto, Trattenuto, Vulnerabile), nomi delle distanze, tratti (Agilità, Forza, Astuzia, Istinto, Presenza,
   Conoscenza). Plurali: "2 Speranze", "3 Paure", "2 Stress", "2 Punti Ferita" (PF).

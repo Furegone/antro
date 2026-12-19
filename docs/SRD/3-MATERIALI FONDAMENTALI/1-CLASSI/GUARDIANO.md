@@ -28,17 +28,17 @@ Gioca il Valoroso se vuoi incassare colpi durissimi e continuare a combattere.
 #### PRIVILEGI BASE
 **Saldo (Unwavering):** Ottieni un bonus permanente di +1 alle soglie di danno (damage thresholds).
 
-**Volontà di Ferro (Iron Will):** Quando subisci danni fisici, puoi marcare una Casella Armatura in più per ridurne la gravità.
+**Volontà di Ferro (Iron Will):** Quando subisci danni fisici, puoi segnare una Casella Armatura in più per ridurne la gravità.
 
 #### SPECIALIZZAZIONE
 **Implacabile (Unrelenting):** Ottieni un bonus permanente di +2 alle soglie di danno.
 
-**Compagni d'Arme (Partners-in-Arms):** Quando un alleato entro distanza Prossima (Very Close) subisce danni, puoi marcare una Casella Armatura per ridurne la gravità di una soglia.
+**Compagni d'Arme (Partners-in-Arms):** Quando un alleato entro distanza Prossima (Very Close) subisce danni, puoi segnare una Casella Armatura per ridurne la gravità di una soglia.
 
 #### MAESTRIA
 **Imperturbabile (Undaunted):** Ottieni un bonus permanente di +3 alle soglie di danno.
 
-**Protettore Fedele (Loyal Protector):** Quando un alleato entro distanza Ravvicinata (Close) ha 2 Punti Ferita o meno e sta per subire danni, puoi marcare uno Stress per scattare al suo fianco e subire tu quei danni al suo posto.
+**Protettore Fedele (Loyal Protector):** Quando un alleato entro distanza Ravvicinata (Close) ha 2 Punti Ferita o meno e sta per subire danni, puoi segnare uno Stress per scattare al suo fianco e subire tu quei danni al suo posto.
 
 ### VENDICATORE (VENGEANCE)
 Gioca il Vendicatore se vuoi abbattere i nemici che fanno del male a te o ai tuoi alleati.
@@ -46,7 +46,7 @@ Gioca il Vendicatore se vuoi abbattere i nemici che fanno del male a te o ai tuo
 #### PRIVILEGI BASE
 **A Suo Agio (At Ease):** Ottieni una casella Stress in più.
 
-**Vendetta (Revenge):** Quando un avversario entro distanza di Mischia (Melee) ti colpisce con un attacco, puoi marcare 2 Stress per costringerlo a marcare un Punto Ferita.
+**Vendetta (Revenge):** Quando un avversario entro distanza di Mischia (Melee) ti colpisce con un attacco, puoi segnare 2 Stress per costringerlo a segnare un Punto Ferita.
 
 #### SPECIALIZZAZIONE
 **Rappresaglia (Act of Reprisal):** Quando un avversario infligge danni a un alleato entro distanza di Mischia, ottieni un bonus di +1 alla Competenza (Proficiency) per il tuo prossimo attacco riuscito contro quell'avversario.

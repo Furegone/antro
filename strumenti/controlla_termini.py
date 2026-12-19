@@ -26,6 +26,7 @@ VIETATI = [
     (r"\bSerafin[oi]\b", "Consacrato (Seraph)"),
     (r"\bAscendenz[ae]\b", "Origine (Ancestry)"),
     (r"\b[Cc]ancell\w* (?:\d+ |uno |una |tutto lo |lo )?Stress\b", "rimuovi Stress"),
+    (r"\b[Mm]arc(a|are|arne|hi)\b", "segnare (segna, segni)"),
     (r"\b(Spendete|Ottenete|Potete|Effettuate|Marcate|Tirate)\b", "si dà del tu (forma del manuale ufficiale)"),
 ]
 

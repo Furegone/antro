@@ -21,7 +21,7 @@ Gioca l'Emissario Divino se vuoi dominare il campo di battaglia con un'arma legg
 Forza (Strength)
 
 #### PRIVILEGI BASE
-**Arma Animata (Spirit Weapon):** Se hai equipaggiata un'arma con portata Mischia (Melee) o Prossima (Very Close), puoi farla volare dalla tua mano per attaccare un avversario entro distanza Ravvicinata; poi torna da te. Puoi marcare uno Stress per colpire, con lo stesso tiro attacco, un altro avversario a portata.
+**Arma Animata (Spirit Weapon):** Se hai equipaggiata un'arma con portata Mischia (Melee) o Prossima (Very Close), puoi farla volare dalla tua mano per attaccare un avversario entro distanza Ravvicinata; poi torna da te. Puoi segnare uno Stress per colpire, con lo stesso tiro attacco, un altro avversario a portata.
 
 **Tocco Ristoratore (Sparing Touch):** Una volta per riposo lungo, tocca una creatura: recupera 2 Punti Ferita oppure rimuove 2 Stress.
 
@@ -40,7 +40,7 @@ Forza (Strength)
 #### PRIVILEGI BASE
 **Ali di Luce (Wings of Light):** Puoi volare. Mentre voli, puoi:
 
-- marcare uno Stress per sollevare e trasportare un'altra creatura consenziente grande più o meno quanto te, o più piccola;
+- segnare uno Stress per sollevare e trasportare un'altra creatura consenziente grande più o meno quanto te, o più piccola;
 - spendere una Speranza per infliggere 1d8 danni in più con un attacco riuscito.
 
 #### SPECIALIZZAZIONE

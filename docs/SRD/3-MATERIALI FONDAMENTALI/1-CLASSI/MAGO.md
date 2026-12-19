@@ -27,7 +27,7 @@ Conoscenza (Knowledge)
 #### PRIVILEGI BASE
 **Preparato (Prepared):** Prendi una Carta Dominio (domain card) in più, di livello pari o inferiore al tuo, da un dominio a cui hai accesso.
 
-**Iniziato (Adept):** Quando Utilizzi un'Esperienza (Utilize an Experience), puoi marcare uno Stress invece di spendere una Speranza. Se lo fai, il modificatore di Esperienza vale il doppio per quel tiro.
+**Iniziato (Adept):** Quando Utilizzi un'Esperienza (Utilize an Experience), puoi segnare uno Stress invece di spendere una Speranza. Se lo fai, il modificatore di Esperienza vale il doppio per quel tiro.
 
 #### SPECIALIZZAZIONE
 **Esperto (Accomplished):** Prendi una Carta Dominio in più, di livello pari o inferiore al tuo, da un dominio a cui hai accesso.
@@ -56,7 +56,7 @@ Conoscenza (Knowledge)
 **Alimentato dalla Paura (Fueled by Fear):** I danni magici in più di "Affronta la Tua Paura" salgono a 2d10.
 
 #### MAESTRIA
-**Prosperare nel Caos (Thrive in Chaos):** Quando un tuo attacco riesce, dopo aver tirato i danni puoi marcare uno Stress per costringere il bersaglio a marcare un Punto Ferita in più.
+**Prosperare nel Caos (Thrive in Chaos):** Quando un tuo attacco riesce, dopo aver tirato i danni puoi segnare uno Stress per costringere il bersaglio a segnare un Punto Ferita in più.
 
 **Non Conoscerai la Paura (Have No Fear):** I danni magici in più di "Affronta la Tua Paura" salgono a 3d10.
 

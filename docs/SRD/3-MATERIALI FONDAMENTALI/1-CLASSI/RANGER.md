@@ -12,7 +12,7 @@ I ranger sono cacciatori abilissimi che, pur avendo doti da combattenti, raramen
 **Focus del Ranger (Ranger's Focus):** Spendi una Speranza e attacca un bersaglio. Se riesci, infliggi i danni normali dell'attacco e il bersaglio diventa per un po' il tuo Focus. Finché il privilegio non termina o non scegli come Focus un'altra creatura, contro il tuo Focus ottieni questi benefici:
 
 - Sai esattamente in che direzione si trova.
-- Quando gli infliggi danni, deve marcare uno Stress.
+- Quando gli infliggi danni, deve segnare uno Stress.
 - Quando fallisci un attacco contro di lui, puoi porre fine a "Focus del Ranger" per ritirare i Dadi Dualità (Duality Dice).
 
 ## SOTTOCLASSI DEL RANGER
@@ -37,7 +37,7 @@ Prendi la scheda del Compagno del Ranger (Ranger Companion). Quando il tuo perso
 #### MAESTRIA
 **Addestramento Avanzato (Advanced Training):** Scegli due opzioni di avanzamento in più per il tuo compagno.
 
-**Amico Fedele (Loyal Friend):** Una volta per riposo lungo, quando i danni di un attacco farebbero marcare al tuo compagno il suo ultimo Stress, o a te il tuo ultimo Punto Ferita, e vi trovate entro distanza Ravvicinata (Close) l'uno dall'altro, uno di voi due può correre al fianco dell'altro e subire quei danni al suo posto.
+**Amico Fedele (Loyal Friend):** Una volta per riposo lungo, quando i danni di un attacco farebbero segnare al tuo compagno il suo ultimo Stress, o a te il tuo ultimo Punto Ferita, e vi trovate entro distanza Ravvicinata (Close) l'uno dall'altro, uno di voi due può correre al fianco dell'altro e subire quei danni al suo posto.
 
 ### APRIPISTA (WAYFINDER)
 Gioca l'Apripista se vuoi braccare la preda e colpirla con forza letale.
@@ -46,7 +46,7 @@ Gioca l'Apripista se vuoi braccare la preda e colpirla con forza letale.
 Agilità (Agility)
 
 #### PRIVILEGI BASE
-**Predatore Spietato (Ruthless Predator):** Quando fai un tiro di danno, puoi marcare uno Stress per ottenere un bonus di +1 alla Competenza (Proficiency). Inoltre, quando infliggi danni Gravi (Severe) a un avversario, questi deve marcare uno Stress.
+**Predatore Spietato (Ruthless Predator):** Quando fai un tiro di danno, puoi segnare uno Stress per ottenere un bonus di +1 alla Competenza (Proficiency). Inoltre, quando infliggi danni Gravi (Severe) a un avversario, questi deve segnare uno Stress.
 
 **La Via Prosegue (Path Forward):** Quando viaggi verso un luogo in cui sei già stato, o porti con te un oggetto che è già stato in quel luogo, sai individuare la strada più breve e diretta per arrivarci.
 
@@ -96,17 +96,17 @@ Per entrare in sintonia con il compagno e ordinargli di agire, fai un Tiro Incan
 Quando ordini al compagno di attaccare, ottiene tutti i benefici che di solito valgono solo per te (per esempio gli effetti di "Focus del Ranger"). Se l'attacco riesce, il tiro di danno usa la tua Competenza e il dado di danno del compagno.
 
 #### I DANNI DIVENTANO STRESS
-- Quando il compagno subisce danni, di qualunque entità, marca uno Stress. Quando marca il suo ultimo Stress, esce di scena (si nasconde, fugge o qualcosa di simile) e non è disponibile fino all'inizio del tuo prossimo riposo lungo, quando torna con 1 Stress rimosso.
+- Quando il compagno subisce danni, di qualunque entità, segna uno Stress. Quando segna il suo ultimo Stress, esce di scena (si nasconde, fugge o qualcosa di simile) e non è disponibile fino all'inizio del tuo prossimo riposo lungo, quando torna con 1 Stress rimosso.
 - Quando scegli una mossa di interludio (downtime move) che ti fa rimuovere Stress, anche il compagno rimuove altrettanti Stress.
 
 ### FAR SALIRE DI LIVELLO IL COMPAGNO
 Quando il tuo personaggio sale di livello, scegli per il compagno una delle opzioni ancora disponibili in questo elenco e segnala sulla scheda:
 
 - **Intelligente (Intelligent):** Il compagno ottiene un bonus permanente di +1 a un'Esperienza del compagno a tua scelta.
-- **Luce nell'Oscurità (Light in the Dark):** Il tuo personaggio ottiene una casella Speranza in più da poter marcare.
+- **Luce nell'Oscurità (Light in the Dark):** Il tuo personaggio ottiene una casella Speranza in più da poter segnare.
 - **Conforto (Creature Comfort):** Una volta per riposo, quando ti prendi un momento tranquillo per dare affetto e attenzioni al compagno, puoi ottenere una Speranza oppure rimuovere entrambi uno Stress.
-- **Corazzato (Armored):** Quando il compagno subisce danni, puoi marcare una delle tue Caselle Armatura (Armor Slots) invece di fargli marcare uno Stress.
+- **Corazzato (Armored):** Quando il compagno subisce danni, puoi segnare una delle tue Caselle Armatura (Armor Slots) invece di fargli segnare uno Stress.
 - **Feroce (Vicious):** Aumenta di un passo i dadi di danno o la portata del compagno (da d6 a d8, da Ravvicinata a Lontana e così via).
 - **Resistente (Resilient):** Il compagno ottiene una casella Stress in più.
-- **Legame (Bonded):** Quando marchi il tuo ultimo Punto Ferita, il compagno corre al tuo fianco per confortarti. Tira tanti d6 quante sono le sue caselle Stress non marcate, poi marcale. Se esce almeno un 6, il compagno ti aiuta a rialzarti: recuperi il tuo ultimo Punto Ferita e torni in scena.
+- **Legame (Bonded):** Quando segni il tuo ultimo Punto Ferita, il compagno corre al tuo fianco per confortarti. Tira tanti d6 quante sono le sue caselle Stress non segnate, poi segnale tutte. Se esce almeno un 6, il compagno ti aiuta a rialzarti: recuperi il tuo ultimo Punto Ferita e torni in scena.
 - **Consapevole (Aware):** Il compagno ottiene un bonus permanente di +2 all'Evasione.

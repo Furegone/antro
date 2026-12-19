@@ -9,7 +9,7 @@ Le streghe sono praticanti della magia che entrano in comunione con le forze del
 **Witch’s Charm:** Quando tu o un alleato entro distanza Lontana (Far) fallite un tiro azione, puoi spendere 3 Speranze (Hope) per trasformarlo invece in un successo con Paura (Fear).
 
 ### PRIVILEGI DI CLASSE
-**Hex:** Marca uno Stress per Maledire per un po' un bersaglio entro distanza Lontana. Finché è Hexed, il bersaglio subisce ai tiri di danno e alla Difficoltà una penalità pari al tuo Rango (Tier). Puoi Maledire al massimo tante creature alla volta quanto il tuo Tratto da Incantatore (Spellcast Trait).
+**Hex:** Segna uno Stress per Maledire per un po' un bersaglio entro distanza Lontana. Finché è Hexed, il bersaglio subisce ai tiri di danno e alla Difficoltà una penalità pari al tuo Rango (Tier). Puoi Maledire al massimo tante creature alla volta quanto il tuo Tratto da Incantatore (Spellcast Trait).
 
 **Commune:** Una volta per riposo lungo, in un momento di calma, puoi entrare in comunione con un antenato, una divinità, uno spirito o un essere ultraterreno. Fagli una domanda, poi tira tanti d6 quanto il tuo Tratto da Incantatore. Scegli uno dei risultati e guarda nella tabella che cosa succede.
 
@@ -31,10 +31,10 @@ Conoscenza (Knowledge)
 #### PRIVILEGI BASE
 **Herbal Remedies:** Quando tu o un alleato nella scena recuperate Punti Ferita o rimuovete Stress usando una scorta (consumable), il numero recuperato o rimosso aumenta di 1.
 
-**Enchanted Talisman:** Una volta per riposo, puoi infondere in un piccolo oggetto la tua essenza protettiva. Spendi quante Speranze vuoi per mettere altrettanti gettoni su questa carta. Quando chi porta il talismano subisce danni, spendi un gettone per fargli marcare un Punto Ferita in meno. Quando fai un riposo, togli tutti i gettoni da questa carta.
+**Enchanted Talisman:** Una volta per riposo, puoi infondere in un piccolo oggetto la tua essenza protettiva. Spendi quante Speranze vuoi per mettere altrettanti gettoni su questa carta. Quando chi porta il talismano subisce danni, spendi un gettone per fargli segnare un Punto Ferita in meno. Quando fai un riposo, togli tutti i gettoni da questa carta.
 
 #### SPECIALIZZAZIONE
-**Walk Between Worlds:** In un momento di calma, fai un Tiro Incantesimo (Spellcast Roll) (13). Se riesci, una volta per riposo puoi marcare uno Stress per oltrepassare il velo della morte e parlare con gli spiriti vicini. Metti su questa carta tanti gettoni quanto il tuo Tratto da Incantatore e togline uno ogni volta che uno spirito risponde a una domanda. Quando togli l'ultimo gettone, o alla fine della scena, torni nel Reame Mortale nello stesso punto da cui eri partita.
+**Walk Between Worlds:** In un momento di calma, fai un Tiro Incantesimo (Spellcast Roll) (13). Se riesci, una volta per riposo puoi segnare uno Stress per oltrepassare il velo della morte e parlare con gli spiriti vicini. Metti su questa carta tanti gettoni quanto il tuo Tratto da Incantatore e togline uno ogni volta che uno spirito risponde a una domanda. Quando togli l'ultimo gettone, o alla fine della scena, torni nel Reame Mortale nello stesso punto da cui eri partita.
 
 **Vexing Malison:** Hai vantaggio agli attacchi contro le creature Maledette.
 
@@ -48,14 +48,14 @@ Gioca la Moon se vuoi incarnare un potere celeste che amplifica la tua magia.
 Istinto (Instinct)
 
 #### PRIVILEGI BASE
-**Night’s Glamour:** Fai un Tiro Incantesimo (13) per avvolgerti in un Glamour, un aspetto ammaliante. Finché sei sotto il Glamour, hai vantaggio ai tiri che sfruttano il tuo aspetto illusorio. Inoltre, gli avversari entro distanza Ravvicinata (Close) devono marcare uno Stress per attaccarti.
+**Night’s Glamour:** Fai un Tiro Incantesimo (13) per avvolgerti in un Glamour, un aspetto ammaliante. Finché sei sotto il Glamour, hai vantaggio ai tiri che sfruttano il tuo aspetto illusorio. Inoltre, gli avversari entro distanza Ravvicinata (Close) devono segnare uno Stress per attaccarti.
 
-Il Glamour svanisce quando marchi un Punto Ferita o infliggi danni, a meno che tu non marchi uno Stress per mantenerlo.
+Il Glamour svanisce quando segni un Punto Ferita o infliggi danni, a meno che tu non segni uno Stress per mantenerlo.
 
 #### SPECIALIZZAZIONE
 **Moonbeam:** Una volta per sessione, puoi evocare una colonna di luce lunare che illumina l'area entro distanza Ravvicinata fino alla fine della scena. Finché siete immersi in quella luce, tu e i tuoi alleati ottenete un bonus di +1 ai Tiri Incantesimo e vedete attraverso le illusioni.
 
-**Ire of Pale Light:** Quando una creatura Maledetta entro distanza Remota (Very Far) fallisce un attacco, deve marcare uno Stress.
+**Ire of Pale Light:** Quando una creatura Maledetta entro distanza Remota (Very Far) fallisce un attacco, deve segnare uno Stress.
 
 #### MAESTRIA
 **Lunar Phases:** All'inizio di ogni sessione, tira un d6 e mettilo su questa carta. Fino alla fine della sessione ottieni l'effetto corrispondente.

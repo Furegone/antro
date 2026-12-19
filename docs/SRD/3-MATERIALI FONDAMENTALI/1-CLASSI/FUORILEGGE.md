@@ -28,7 +28,7 @@ Gioca l'Ombra Notturna se vuoi piegare le ombre per muoverti nell'ambiente.
 Astuzia (Finesse)
 
 #### PRIVILEGI BASE
-**Passo d'Ombra (Shadow Stepper):** Puoi muoverti da un'ombra all'altra. Quando entri in una zona buia o nell'ombra proiettata da un'altra creatura o da un oggetto, puoi marcare uno Stress per sparire da dove sei e ricomparire dentro un'altra ombra entro distanza Lontana (Far). Quando ricompari, sei Ammantato.
+**Passo d'Ombra (Shadow Stepper):** Puoi muoverti da un'ombra all'altra. Quando entri in una zona buia o nell'ombra proiettata da un'altra creatura o da un oggetto, puoi segnare uno Stress per sparire da dove sei e ricomparire dentro un'altra ombra entro distanza Lontana (Far). Quando ricompari, sei Ammantato.
 
 #### SPECIALIZZAZIONE
 **Nube di Tenebra (Dark Cloud):** Fai un Tiro Incantesimo (Spellcast Roll) (15). Se riesci, crei per un po' una nube scura che copre una qualsiasi area entro distanza Ravvicinata (Close). Chi è dentro la nube non vede fuori, e chi è fuori non vede dentro. Sei considerato Ammantato rispetto a ogni avversario a cui la nube blocca la visuale.
@@ -38,7 +38,7 @@ Astuzia (Finesse)
 #### MAESTRIA
 **Ombra Sfuggente (Fleeting Shadow):** Ottieni un bonus permanente di +1 all'Evasione. Puoi usare "Passo d'Ombra" per spostarti fino a distanza Remota (Very Far).
 
-**Svanire (Vanishing Act):** In qualsiasi momento puoi marcare uno Stress per diventare Ammantato. Quando diventi Ammantato grazie a questo privilegio, se sei Trattenuto (Restrained) la condizione si rimuove da sola. Resti Ammantato in questo modo finché non ottieni un risultato con Paura (Fear) o fino al tuo prossimo riposo.
+**Svanire (Vanishing Act):** In qualsiasi momento puoi segnare uno Stress per diventare Ammantato. Quando diventi Ammantato grazie a questo privilegio, se sei Trattenuto (Restrained) la condizione si rimuove da sola. Resti Ammantato in questo modo finché non ottieni un risultato con Paura (Fear) o fino al tuo prossimo riposo.
 
 ### LADRO (SYNDICATE)
 Gioca il Ladro se vuoi avere una rete di contatti ovunque tu vada.
@@ -65,7 +65,7 @@ Astuzia (Finesse)
 #### MAESTRIA
 **Supporto Fidato (Reliable Backup):** Puoi usare "Amici Ovunque" tre volte per sessione. All'elenco dei benefici tra cui scegliere si aggiungono questi:
 
-- Quando marchi 1 o più Punti Ferita, il contatto si precipita a farti da scudo e riduce di 1 i Punti Ferita marcati.
+- Quando segni 1 o più Punti Ferita, il contatto si precipita a farti da scudo e riduce di 1 i Punti Ferita segnati.
 - Quando fai un tiro di Presenza in una conversazione, il contatto ti spalleggia: puoi tirare un d20 come Dado Speranza.
 
 > **DOMANDE SUL BACKGROUND (BACKGROUND QUESTIONS)**

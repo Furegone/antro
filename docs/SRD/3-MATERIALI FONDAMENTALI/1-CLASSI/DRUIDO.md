@@ -6,19 +6,19 @@ Diventare druido è più di un mestiere: è una vocazione per chi vuole imparare
 **OGGETTI DI CLASSE (CLASS ITEMS)** - Un piccolo sacchetto di rocce e ossa o uno strano ciondolo trovato nella terra
 
 ### PRIVILEGIO DELLA SPERANZA DEL DRUIDO
-**Evoluzione (Evolution):** Spendi 3 Speranze (Hope) per assumere una Forma Bestiale (Beastform) senza marcare Stress. Quando lo fai, scegli un tratto: ottiene +1 finché non abbandoni quella Forma Bestiale.
+**Evoluzione (Evolution):** Spendi 3 Speranze (Hope) per assumere una Forma Bestiale (Beastform) senza segnare Stress. Quando lo fai, scegli un tratto: ottiene +1 finché non abbandoni quella Forma Bestiale.
 
 ### PRIVILEGI DI CLASSE
-**Forma Bestiale (Beastform):** Marca uno Stress per trasformarti magicamente in una creatura del tuo Rango (Tier) o di un Rango inferiore, scelta dall'elenco delle Forme Bestiali. Puoi abbandonare la forma quando vuoi.
+**Forma Bestiale (Beastform):** Segna uno Stress per trasformarti magicamente in una creatura del tuo Rango (Tier) o di un Rango inferiore, scelta dall'elenco delle Forme Bestiali. Puoi abbandonare la forma quando vuoi.
 
 Mentre sei trasformato:
 
 - non puoi usare armi né lanciare incantesimi delle Carte Dominio, ma puoi usare gli altri privilegi e le altre capacità a cui hai accesso;
 - gli incantesimi che hai lanciato prima di trasformarti restano attivi per la loro durata normale, e puoi parlare e comunicare come sempre;
 - ottieni i privilegi della Forma Bestiale, aggiungi il suo bonus all'Evasione (Evasion) e attacchi con il tratto indicato nelle sue statistiche;
-- la tua armatura diventa parte del tuo corpo e marchi le Caselle Armatura (Armor Slots) come al solito; quando abbandoni la forma, le caselle marcate restano marcate.
+- la tua armatura diventa parte del tuo corpo e segni le Caselle Armatura (Armor Slots) come al solito; quando abbandoni la forma, le caselle segnate restano segnate.
 
-Se marchi il tuo ultimo Punto Ferita, abbandoni subito la forma.
+Se segni il tuo ultimo Punto Ferita, abbandoni subito la forma.
 
 **Tocco della Natura (Wildtouch):** Puoi produrre a volontà piccoli effetti innocui legati alla natura, come far sbocciare all'istante un fiore, evocare un soffio di vento o accendere un fuoco da campo.
 
@@ -32,27 +32,27 @@ Gioca il Custode degli Elementi se vuoi incarnare gli elementi della natura selv
 Istinto (Instinct)
 
 #### PRIVILEGI BASE
-**Incarnazione Elementale (Elemental Incarnation):** Marca uno Stress per Incanalare (Channel) uno di questi elementi finché non subisci danni Gravi (Severe) o fino al tuo prossimo riposo:
+**Incarnazione Elementale (Elemental Incarnation):** Segna uno Stress per Incanalare (Channel) uno di questi elementi finché non subisci danni Gravi (Severe) o fino al tuo prossimo riposo:
 
 - **Fuoco (Fire):** Quando un avversario entro distanza di Mischia (Melee) ti infligge danni, subisce 1d10 danni magici.
 - **Terra (Earth):** Ottieni alle soglie di danno un bonus pari alla tua Competenza (Proficiency).
-- **Acqua (Water):** Quando infliggi danni a un avversario entro distanza di Mischia, tutti gli altri avversari entro distanza Prossima (Very Close) devono marcare uno Stress.
+- **Acqua (Water):** Quando infliggi danni a un avversario entro distanza di Mischia, tutti gli altri avversari entro distanza Prossima (Very Close) devono segnare uno Stress.
 - **Aria (Air):** Puoi librarti a mezz'aria e hai vantaggio ai tiri di Agilità.
 
 #### SPECIALIZZAZIONE
 **Aura Elementale (Elemental Aura):** Una volta per riposo, mentre stai Incanalando, puoi emanare un'aura del tuo elemento. L'aura influenza i bersagli entro distanza Ravvicinata (Close) finché l'Incanalamento non termina.
 
-- **Fuoco:** Quando un avversario marca 1 o più Punti Ferita, deve marcare anche uno Stress.
+- **Fuoco:** Quando un avversario segna 1 o più Punti Ferita, deve segnare anche uno Stress.
 - **Terra:** I tuoi alleati ottengono un bonus di +1 alla Forza.
-- **Acqua:** Quando un avversario ti infligge danni, puoi marcare uno Stress per spostarlo in un punto qualsiasi entro distanza Prossima da dove si trova.
+- **Acqua:** Quando un avversario ti infligge danni, puoi segnare uno Stress per spostarlo in un punto qualsiasi entro distanza Prossima da dove si trova.
 - **Aria:** Quando tu o un alleato subite danni da un attacco portato da oltre la distanza di Mischia, riduci quei danni di 1d8.
 
 #### MAESTRIA
 **Dominio Elementale (Elemental Dominion):** Incarni ancora più a fondo il tuo elemento. Mentre stai Incanalando ottieni questo beneficio:
 
 - **Fuoco:** Ottieni un bonus di +1 alla Competenza per gli attacchi e gli incantesimi che infliggono danni.
-- **Terra:** Quando stai per marcare Punti Ferita, tira un d6 per ciascuno. Per ogni 6, marca un Punto Ferita in meno.
-- **Acqua:** Quando un attacco contro di te riesce, puoi marcare uno Stress per rendere per un po' Vulnerabile (Vulnerable) chi ti ha attaccato.
+- **Terra:** Quando stai per segnare Punti Ferita, tira un d6 per ciascuno. Per ogni 6, segna un Punto Ferita in meno.
+- **Acqua:** Quando un attacco contro di te riesce, puoi segnare uno Stress per rendere per un po' Vulnerabile (Vulnerable) chi ti ha attaccato.
 - **Aria:** Ottieni un bonus di +1 all'Evasione e puoi volare.
 
 ### CUSTODE DEL RINNOVAMENTO (WARDEN OF RENEWAL)
@@ -72,7 +72,7 @@ Istinto (Instinct)
 **Protezione del Guardiano (Warden's Protection):** Una volta per riposo lungo, spendi 2 Speranze per far recuperare 2 Punti Ferita a 1d4 alleati entro distanza Ravvicinata.
 
 #### MAESTRIA
-**Difensore (Defender):** La tua forma animale incarna uno spirito guardiano guaritore. Quando sei in Forma Bestiale e un alleato entro distanza Ravvicinata marca 2 o più Punti Ferita, puoi marcare uno Stress per fargliene marcare uno in meno.
+**Difensore (Defender):** La tua forma animale incarna uno spirito guardiano guaritore. Quando sei in Forma Bestiale e un alleato entro distanza Ravvicinata segna 2 o più Punti Ferita, puoi segnare uno Stress per fargliene segnare uno in meno.
 
 > **DOMANDE SUL BACKGROUND (BACKGROUND QUESTIONS)**
 > Rispondi a una o più di queste domande, oppure inventane di tue.
@@ -126,7 +126,7 @@ Le categorie sono divise per Rango. Ogni voce riporta:
 **Attacco:** Mischia, Agilità, d6 fisici
 **Vantaggio a:** saltare, muoverti furtivamente, scattare
 
-**Preda Sfuggente (Elusive Prey):** Quando un tiro attacco contro di te sta per riuscire, puoi marcare uno Stress e tirare un d4: aggiungi il risultato alla tua Evasione contro quell'attacco.
+**Preda Sfuggente (Elusive Prey):** Quando un tiro attacco contro di te sta per riuscire, puoi segnare uno Stress e tirare un d4: aggiungi il risultato alla tua Evasione contro quell'attacco.
 **Fragile (Fragile):** Quando subisci danni Maggiori o superiori, abbandoni la Forma Bestiale.
 
 #### CACCIATORE IN BRANCO (PACK PREDATOR)
@@ -135,7 +135,7 @@ Le categorie sono divise per Rango. Ogni voce riporta:
 **Attacco:** Mischia, Forza, d8+2 fisici
 **Vantaggio a:** attaccare, scattare, seguire tracce
 
-**Colpo Azzoppante (Hobbling Strike):** Quando un tuo attacco contro un bersaglio entro distanza di Mischia riesce, puoi marcare uno Stress per renderlo per un po' Vulnerabile.
+**Colpo Azzoppante (Hobbling Strike):** Quando un tuo attacco contro un bersaglio entro distanza di Mischia riesce, puoi segnare uno Stress per renderlo per un po' Vulnerabile.
 **Caccia del Branco (Pack Hunting):** Quando un tuo attacco riesce contro lo stesso bersaglio di un alleato che ha agito subito prima di te, aggiungi un d8 al tiro di danno.
 
 #### ESPLORATORE ACQUATICO (AQUATIC SCOUT)
@@ -164,8 +164,8 @@ Le categorie sono divise per Rango. Ogni voce riporta:
 **Attacco:** Mischia, Forza, d8+2 fisici
 **Vantaggio a:** scavare, localizzare, proteggere
 
-**Guscio Corazzato (Armored Shell):** Il tuo corpo indurito ti dà resistenza ai danni fisici. Inoltre puoi marcare una Casella Armatura per ritirarti nel guscio: lì dentro i danni fisici si riducono di un valore pari al tuo Punteggio di Armatura (Armor Score), dopo aver applicato la resistenza, ma non puoi compiere altre azioni senza uscire dal guscio.
-**Palla di Cannone (Cannonball):** Marca uno Stress per farti lanciare da un alleato contro un avversario. L'alleato fa un tiro attacco con Agilità o Forza, a sua scelta, contro un bersaglio entro distanza Ravvicinata. Se riesce, l'avversario subisce d12+2 danni fisici calcolati con la Competenza di chi lancia. Puoi spendere una Speranza per colpire anche un secondo avversario entro distanza Prossima dal primo: subisce metà dei danni inflitti al primo.
+**Guscio Corazzato (Armored Shell):** Il tuo corpo indurito ti dà resistenza ai danni fisici. Inoltre puoi segnare una Casella Armatura per ritirarti nel guscio: lì dentro i danni fisici si riducono di un valore pari al tuo Punteggio di Armatura (Armor Score), dopo aver applicato la resistenza, ma non puoi compiere altre azioni senza uscire dal guscio.
+**Palla di Cannone (Cannonball):** Segna uno Stress per farti lanciare da un alleato contro un avversario. L'alleato fa un tiro attacco con Agilità o Forza, a sua scelta, contro un bersaglio entro distanza Ravvicinata. Se riesce, l'avversario subisce d12+2 danni fisici calcolati con la Competenza di chi lancia. Puoi spendere una Speranza per colpire anche un secondo avversario entro distanza Prossima dal primo: subisce metà dei danni inflitti al primo.
 
 #### BESTIA POSSENTE (POWERFUL BEAST)
 *Orso, toro, alce, ecc.*
@@ -173,7 +173,7 @@ Le categorie sono divise per Rango. Ogni voce riporta:
 **Attacco:** Mischia, Forza, d10+4 fisici
 **Vantaggio a:** orientarti, proteggere, spaventare
 
-**Furia Belluina (Rampage):** Quando su un dado di danno esce 1, puoi tirare un d10 e aggiungerne il risultato al tiro di danno. Inoltre, prima di fare un tiro attacco, puoi marcare uno Stress per ottenere +1 alla Competenza per quell'attacco.
+**Furia Belluina (Rampage):** Quando su un dado di danno esce 1, puoi tirare un d10 e aggiungerne il risultato al tiro di danno. Inoltre, prima di fare un tiro attacco, puoi segnare uno Stress per ottenere +1 alla Competenza per quell'attacco.
 **Pelle Coriacea (Thick Hide):** Ottieni un bonus di +2 alle soglie di danno.
 
 #### CORRIDORE POTENTE (MIGHTY STRIDER)
@@ -183,7 +183,7 @@ Le categorie sono divise per Rango. Ogni voce riporta:
 **Vantaggio a:** saltare, orientarti, scattare
 
 **Animale da Sella (Carrier):** Quando ti sposti puoi portare con te fino a due alleati consenzienti.
-**Travolgere (Trample):** Marca uno Stress per spostarti in linea retta fino a distanza Ravvicinata e attaccare tutti i bersagli entro distanza di Mischia dalla linea. Quelli contro cui riesci subiscono d8+1 danni fisici con la tua Competenza e diventano per un po' Vulnerabili.
+**Travolgere (Trample):** Segna uno Stress per spostarti in linea retta fino a distanza Ravvicinata e attaccare tutti i bersagli entro distanza di Mischia dalla linea. Quelli contro cui riesci subiscono d8+1 danni fisici con la tua Competenza e diventano per un po' Vulnerabili.
 
 #### SERPE SCATTANTE (STRIKING SERPENT)
 *Cobra, serpente a sonagli, vipera, ecc.*
@@ -192,7 +192,7 @@ Le categorie sono divise per Rango. Ogni voce riporta:
 **Vantaggio a:** arrampicarti, ingannare, scattare
 
 **Colpo Velenoso (Venomous Strike):** Attacca quanti bersagli vuoi entro distanza Prossima. Ogni bersaglio contro cui riesci diventa per un po' Avvelenato. Una creatura Avvelenata subisce 1d10 danni fisici diretti ogni volta che agisce.
-**Sibilo Minaccioso (Warning Hiss):** Marca uno Stress per costringere quanti bersagli vuoi entro distanza di Mischia ad arretrare fino a distanza Prossima.
+**Sibilo Minaccioso (Warning Hiss):** Segna uno Stress per costringere quanti bersagli vuoi entro distanza di Mischia ad arretrare fino a distanza Prossima.
 
 #### PREDATORE FELINO (POUNCING PREDATOR)
 *Ghepardo, leone, pantera, ecc.*
@@ -201,7 +201,7 @@ Le categorie sono divise per Rango. Ogni voce riporta:
 **Vantaggio a:** attaccare, arrampicarti, muoverti furtivamente
 
 **Fuga (Fleet):** Spendi una Speranza per spostarti fino a distanza Lontana senza tirare.
-**Bloccare la Fuga (Takedown):** Marca uno Stress per portarti entro distanza di Mischia da un bersaglio e fare un tiro attacco contro di lui. Se riesci, ottieni +2 alla Competenza per questo attacco e il bersaglio deve marcare uno Stress.
+**Bloccare la Fuga (Takedown):** Segna uno Stress per portarti entro distanza di Mischia da un bersaglio e fare un tiro attacco contro di lui. Se riesci, ottieni +2 alla Competenza per questo attacco e il bersaglio deve segnare uno Stress.
 
 #### BESTIA ALATA (WINGED BEAST)
 *Falco, gufo, corvo, ecc.*
@@ -264,7 +264,7 @@ Le categorie sono divise per Rango. Ogni voce riporta:
 **Forza +2 | Evasione +3**
 **Attacco:** Mischia, Forza, d10+8 fisici
 
-**Privilegio dell'Ibrido (Hybrid Features):** Per trasformarti in questa creatura, marca uno Stress in più. Scegli due Forme Bestiali qualsiasi di Rango 1 o 2, poi prendi da quelle forme quattro vantaggi e due privilegi in tutto.
+**Privilegio dell'Ibrido (Hybrid Features):** Per trasformarti in questa creatura, segna uno Stress in più. Scegli due Forme Bestiali qualsiasi di Rango 1 o 2, poi prendi da quelle forme quattro vantaggi e due privilegi in tutto.
 
 ### RANGO 4
 
@@ -284,7 +284,7 @@ Le categorie sono divise per Rango. Ogni voce riporta:
 **Attacco:** Mischia, Forza, d12+10 fisici
 **Vantaggio a:** attaccare, ingannare, spaventare, seguire tracce
 
-**Colpi Devastanti (Devastating Strikes):** Quando infliggi danni Gravi a un bersaglio entro distanza di Mischia, puoi marcare uno Stress per costringerlo a marcare un Punto Ferita in più.
+**Colpi Devastanti (Devastating Strikes):** Quando infliggi danni Gravi a un bersaglio entro distanza di Mischia, puoi segnare uno Stress per costringerlo a segnare un Punto Ferita in più.
 **Passo Massiccio (Massive Stride):** Puoi spostarti fino a distanza Lontana senza tirare. Grazie alla tua mole ignori il terreno accidentato (a discrezione del GM).
 
 #### SIGNORE DEI CIELI (MYTHIC AERIAL HUNTER)
@@ -303,7 +303,7 @@ Le categorie sono divise per Rango. Ogni voce riporta:
 **Vantaggio a:** localizzare, proteggere, spaventare, seguire tracce
 
 **Signore dell'Oceano (Ocean Master):** Respiri e ti muovi sott'acqua con naturalezza. Quando un tuo attacco contro un bersaglio entro distanza di Mischia riesce, puoi Trattenerlo per un po'.
-**Inflessibile (Unyielding):** Quando stai per marcare una Casella Armatura, tira un d6. Con 5 o più, riduci la gravità di una soglia senza marcare la casella.
+**Inflessibile (Unyielding):** Quando stai per segnare una Casella Armatura, tira un d6. Con 5 o più, riduci la gravità di una soglia senza segnare la casella.
 
 #### BESTIA MITICA (MYTHIC BEAST)
 *Versioni potenziate delle forme di Rango 1 o 2*
@@ -320,4 +320,4 @@ Le categorie sono divise per Rango. Ogni voce riporta:
 **Forza +3 | Evasione +2**
 **Attacco:** Mischia, Forza, d12+10 fisici
 
-**Privilegio dell'Ibrido (Hybrid Features):** Per trasformarti in questa creatura, marca 2 Stress in più. Scegli tre Forme Bestiali qualsiasi dei Ranghi da 1 a 3, poi prendi da quelle forme cinque vantaggi e tre privilegi in tutto.
+**Privilegio dell'Ibrido (Hybrid Features):** Per trasformarti in questa creatura, segna 2 Stress in più. Scegli tre Forme Bestiali qualsiasi dei Ranghi da 1 a 3, poi prendi da quelle forme cinque vantaggi e tre privilegi in tutto.

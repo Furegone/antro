@@ -66,6 +66,8 @@ Se al tuo tavolo si usano mappe e miniature per gli scontri, puoi rappresentare 
 #### SALIRE DI LIVELLO
 Di base, i PG salgono di livello quando sconfiggono un colosso. Dopo aver sconfitto nove colossi, il gruppo sarà al livello 10, pronto ad affrontare un **colosso finale**. La potenza del colosso finale dipende in parte dal numero di riposi che il gruppo fa durante la campagna.
 
-Durante la campagna, segui la crescita del colosso finale con un **Dado di Accumulo** (d10) che parte da 1 e un **Dado del Potere** (d100) che parte da 0. Fai salire il Dado del Potere di uno quando i PG fanno un riposo breve e di due quando fanno un riposo lungo. Quando il gruppo sconfigge un colosso, tira tanti d12 quanto il valore del Dado di Accumulo, fai salire il Dado del Potere del risultato più alto, poi riporta il Dado di Accumulo a 1.
+Durante la campagna, segui la crescita del colosso finale con un **Dado di Accumulo** (d10) che parte da 1 e un **Dado del Potere** (d100) che parte da 0. Fai salire il Dado di Accumulo di uno quando i PG fanno un riposo breve e di due quando fanno un riposo lungo. Quando il gruppo sconfigge un colosso, tira tanti d12 quanto il valore del Dado di Accumulo, fai salire il Dado del Potere del risultato più alto, poi riporta il Dado di Accumulo a 1.
+
+*Nota della traduzione: l'SRD inglese dice di far salire con i riposi il Dado del Potere, ma così il Dado di Accumulo resterebbe sempre a 1. Seguiamo la regola del manuale base, in cui i riposi fanno crescere l'accumulo.*
 
 Quando sono stati sconfitti nove colossi, oppure quando il Dado del Potere arriva a 100, il colosso finale si rivela. Costruiscilo come un avversario Colosso con una soglia dei danni Gravi pari al valore del Dado del Potere e una soglia dei danni Maggiori pari alla metà di quel valore (arrotondata per eccesso).

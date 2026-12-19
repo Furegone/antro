@@ -29,7 +29,7 @@ Gioca la Chiamata del Coraggio se vuoi trasformare la potenza dei tuoi nemici ne
 **Riti di Battaglia (Battle Ritual):** Una volta per riposo lungo, prima di tentare qualcosa di estremamente pericoloso o di affrontare un nemico chiaramente più forte di te, descrivi il rituale che compi o i preparativi che fai. Quando lo fai, rimuovi 2 Stress e ottieni 2 Speranze.
 
 #### SPECIALIZZAZIONE
-**Raccogliere la Sfida (Rise to the Challenge):** Più il pericolo cresce, più sei all'erta. Finché hai 2 Punti Ferita non marcati o meno, puoi tirare un d20 come Dado Speranza.
+**Raccogliere la Sfida (Rise to the Challenge):** Più il pericolo cresce, più sei all'erta. Finché hai 2 Punti Ferita non segnati o meno, puoi tirare un d20 come Dado Speranza.
 
 #### MAESTRIA
 **Commilitoni (Camaraderie):** Il tuo coraggio incrollabile è un punto di riferimento per i tuoi alleati. Puoi avviare un Tiro Combinato (Tag Team Roll) una volta in più per sessione. Inoltre, quando un alleato avvia un Tiro Combinato con te, gli bastano 2 Speranze per farlo.

@@ -9,7 +9,7 @@ Gli assassini sono maestri nell'infliggere ferite mortali con colpi precisi. A d
 **Deadly Determination:** Spendi 3 Speranze (Hope) per rimuovere 2 Stress.
 
 ### PRIVILEGI DI CLASSE
-**Marked for Death:** Quando un tuo attacco con un'arma riesce, puoi marcare uno Stress per rendere il bersaglio Marked for Death. Quando infliggi danni a un bersaglio Marked for Death, aggiungi al tiro di danno tanti d4 quanto il tuo Rango (Tier).
+**Marked for Death:** Quando un tuo attacco con un'arma riesce, puoi segnare uno Stress per rendere il bersaglio Marked for Death. Quando infliggi danni a un bersaglio Marked for Death, aggiungi al tiro di danno tanti d4 quanto il tuo Rango (Tier).
 
 Puoi avere un solo avversario Marked for Death alla volta. La condizione dura finché non fai un riposo, finché l'avversario Marked for Death non viene sconfitto, oppure finché il GM non spende tante Paure quanto il tuo Rango per toglierla.
 
@@ -30,7 +30,7 @@ Agilità (Agility)
 **Ambush:** "Marked for Death" usa d6 invece di d4.
 
 #### SPECIALIZZAZIONE
-**Death Strike:** Quando infliggi danni Gravi (Severe) a una creatura, puoi marcare uno Stress per costringerla a marcare un Punto Ferita in più.
+**Death Strike:** Quando infliggi danni Gravi (Severe) a una creatura, puoi segnare uno Stress per costringerla a segnare un Punto Ferita in più.
 
 **Scorpion’s Poise:** Ottieni un bonus di +2 all'Evasione (Evasion) contro gli attacchi di una creatura che hai Marked for Death.
 
@@ -46,10 +46,10 @@ Gioca la Poisoners Guild se vuoi indebolire i tuoi bersagli con afflizioni spiet
 Conoscenza (Knowledge)
 
 #### PRIVILEGI BASE
-**Toxic Concoctions:** Marca uno Stress per mettere 1d4+1 gettoni su questa carta. Quando un tuo attacco con un'arma riesce, puoi spendere un gettone per colpire il bersaglio con un veleno. Conosci questi veleni:
+**Toxic Concoctions:** Segna uno Stress per mettere 1d4+1 gettoni su questa carta. Quando un tuo attacco con un'arma riesce, puoi spendere un gettone per colpire il bersaglio con un veleno. Conosci questi veleni:
 
 - **Ghost Petal:** Il bersaglio diventa per un po' Vulnerabile (Vulnerable).
-- **Grave Spore:** Il bersaglio deve anche marcare uno Stress.
+- **Grave Spore:** Il bersaglio deve anche segnare uno Stress.
 - **Leech Weed:** Con questo attacco infliggi 1d6 danni in più.
 
 Quando fai un riposo lungo, togli tutti i gettoni non spesi.
@@ -57,7 +57,7 @@ Quando fai un riposo lungo, togli tutti i gettoni non spesi.
 #### SPECIALIZZAZIONE
 **Poison Compendium:** Conosci anche questi veleni:
 
-- **Midnight Vine:** Il bersaglio ha svantaggio ai tiri attacco finché non marca uno Stress per togliersi questa condizione.
+- **Midnight Vine:** Il bersaglio ha svantaggio ai tiri attacco finché non segna uno Stress per togliersi questa condizione.
 - **Gorgon Root:** Il bersaglio diventa per un po' Trattenuto (Restrained).
 
 **Twin Fang:** Quando colpisci con un veleno che conosci un bersaglio Marked for Death, puoi spendere un gettone in più per infliggergli anche l'effetto di un secondo veleno che conosci.

@@ -29,7 +29,9 @@ Quando sconfiggono un animale commestibile, i PG possono ricavarne ingredienti. 
 | 1–4 | 1 |
 | 5–7 | 2 |
 | 8–10 | 3 |
-| 11+ | 4 |
+| 11 o più | 4 |
+
+*Nota della traduzione: l'SRD inglese scrive "12+" e lascia scoperto il valore 11; qui lo includiamo nell'ultima fascia.*
 
 Il GM decide quali ingredienti si ottengono in base alla storia. Di solito gli avversari meno potenti hanno soprattutto sapori Dolci, Salati e Amari, mentre quelli più potenti tendono all'Acido, al Saporito e al Bizzarro.
 

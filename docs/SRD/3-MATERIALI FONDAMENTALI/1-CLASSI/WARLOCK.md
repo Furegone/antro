@@ -35,14 +35,14 @@ Presenza (Presence)
 **Deathless Embrace:** Una volta per riposo, spendi quanti Favor vuoi per tirare altrettanti Patron Die. Per ogni risultato di 4 o più, recuperi un Punto Ferita.
 
 #### SPECIALIZZAZIONE
-**Harrowing Invocation:** Quando un avversario attacca te o un alleato entro distanza Prossima (Very Close), puoi spendere un Favor per dargli svantaggio a quel tiro. Se l'avversario fallisce il tiro, deve anche marcare uno Stress.
+**Harrowing Invocation:** Quando un avversario attacca te o un alleato entro distanza Prossima (Very Close), puoi spendere un Favor per dargli svantaggio a quel tiro. Se l'avversario fallisce il tiro, deve anche segnare uno Stress.
 
 **Damage Sink:** Una volta per riposo, puoi spendere un Favor per dimezzare i danni in arrivo.
 
 #### MAESTRIA
-**Dark Aegis:** Una volta per riposo lungo, quando stai per subire danni, puoi spendere un Favor invece di marcare Punti Ferita.
+**Dark Aegis:** Una volta per riposo lungo, quando stai per subire danni, puoi spendere un Favor invece di segnare Punti Ferita.
 
-**Draining Bane:** Quando un avversario attacca te o un alleato entro distanza Prossima, puoi spendere un Favor per Prosciugarlo: deve marcare uno Stress e tu puoi rimuovere uno Stress. Finché è Drained, il bersaglio usa un d12 invece di un d20 per i tiri attacco (anche quando ha vantaggio o svantaggio), finché non fallisce un tiro.
+**Draining Bane:** Quando un avversario attacca te o un alleato entro distanza Prossima, puoi spendere un Favor per Prosciugarlo: deve segnare uno Stress e tu puoi rimuovere uno Stress. Finché è Drained, il bersaglio usa un d12 invece di un d20 per i tiri attacco (anche quando ha vantaggio o svantaggio), finché non fallisce un tiro.
 
 ### PACT OF THE WRATHFUL
 Gioca il Pact of the Wrathful se vuoi distruggere chi agisce contro di te.
@@ -53,17 +53,17 @@ Presenza (Presence)
 #### PRIVILEGI BASE
 **Patron’s Fury:** Spendi un Favor per infondere nei tuoi attacchi il potere del tuo patrono, finché non infliggi danni Gravi o finché la scena non finisce. Finché l'effetto è attivo, quando tiri i danni tiri anche tanti Patron Die quanto il tuo Rango e aggiungi il loro totale ai danni inflitti.
 
-**Deadly Vengeance:** Quando un attacco ti fa marcare dei Punti Ferita, puoi spendere un Favor per tirare tanti Patron Die quanti sono i Punti Ferita marcati. Per ogni risultato di 4 o più, chi ti ha attaccato marca un Punto Ferita.
+**Deadly Vengeance:** Quando un attacco ti fa segnare dei Punti Ferita, puoi spendere un Favor per tirare tanti Patron Die quanti sono i Punti Ferita segnati. Per ogni risultato di 4 o più, chi ti ha attaccato segna un Punto Ferita.
 
 #### SPECIALIZZAZIONE
 **Menacing Reach:** Spendi un Favor per aumentare di un passo la portata della tua arma primaria (per esempio da Mischia a Prossima, o da Prossima a Ravvicinata), fino a un massimo di Remota (Very Far). L'effetto termina quando fai un attacco riuscito con quell'arma.
 
-**Diminish My Foes:** Quando un tuo tiro azione contro un bersaglio riesce con Speranza, puoi spendere quanti Favor vuoi per costringerlo a marcare altrettanti Stress.
+**Diminish My Foes:** Quando un tuo tiro azione contro un bersaglio riesce con Speranza, puoi spendere quanti Favor vuoi per costringerlo a segnare altrettanti Stress.
 
 #### MAESTRIA
 **Fearsome Attack:** Spendi un Favor per ritirare quanti vuoi dei tuoi dadi di danno. Puoi continuare a spendere Favor per usare di nuovo questo privilegio sullo stesso tiro di danno.
 
-**Otherworldly Ire:** Una volta per riposo, quando subisci danni, puoi spendere quanti Favor vuoi per tirare altrettanti Patron Die e scegliere, entro distanza Ravvicinata (Close), tante creature quanto il risultato più alto. Ognuna deve marcare un Punto Ferita.
+**Otherworldly Ire:** Una volta per riposo, quando subisci danni, puoi spendere quanti Favor vuoi per tirare altrettanti Patron Die e scegliere, entro distanza Ravvicinata (Close), tante creature quanto il risultato più alto. Ognuna deve segnare un Punto Ferita.
 
 > **DOMANDE SUL BACKGROUND (BACKGROUND QUESTIONS)**
 > Rispondi a una o più di queste domande, oppure inventane di tue.
